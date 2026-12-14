@@ -16,13 +16,11 @@ My portfolio work includes independent software projects, technical writing and 
 
 ## Education and professional qualifications
 
-My academic background is in software engineering. The following educational and technical qualifications are self-reported; current credential validity and degree completion should be verified with the issuing institutions.
+My academic background is in software engineering. My degree completion should be verified with the issuing institutions.
 
 | Programme or qualification | Status |
 | --- | --- |
 | BEng (Hons) Software Engineering | Undergraduate studies through Informatics Institute of Technology (IIT Sri Lanka) and the University of Westminster; degree award is not claimed here. |
-| AWS Certified Cloud Practitioner | Previously earned; current validity and credential link are not asserted here. |
-| Microsoft Certified: Azure Administrator Associate | Previously earned; current validity and credential link are not asserted here. |
 
 ## Engineering interests and technical focus
 
