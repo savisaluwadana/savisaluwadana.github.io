@@ -8,6 +8,7 @@ if (root) {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const DOWN_MS = 7000;
   let nodes = [], packets = [], cols = 0, rows = 0, w = 0, h = 0, hover = null;
+  let ink = '#fff', paper = '#000';
   let sent = 0, delivered = 0, rerouted = 0, last = 0, spawnIn = 0, visible = true, shown = '';
 
   const at = (c, r) => nodes[c * rows + r];
@@ -74,10 +75,11 @@ if (root) {
     packets = packets.filter(p => !p.done);
   };
 
+  const readTheme = () => { const css = getComputedStyle(root); ink = css.getPropertyValue('--ink').trim(); paper = css.getPropertyValue('--bg').trim(); draw(); };
   const line = (a, b, alpha, width) => { ctx.globalAlpha = alpha; ctx.lineWidth = width; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); };
   const draw = () => {
     ctx.clearRect(0, 0, w, h);
-    ctx.strokeStyle = ctx.fillStyle = '#fff';
+    ctx.strokeStyle = ctx.fillStyle = ink;
     for (const n of nodes) for (const m of next(n)) if (!n.down && !m.down) line(n, m, n.open && m.open ? 0.2 : 0.07, 1);
     for (const p of packets) {
       if (!p.to) continue;
@@ -93,10 +95,10 @@ if (root) {
         line({ x: n.x - 9, y: n.y - 9 }, { x: n.x + 9, y: n.y + 9 }, 1, 2.5);
         line({ x: n.x + 9, y: n.y - 9 }, { x: n.x - 9, y: n.y + 9 }, 1, 2.5);
       } else {
-        ctx.fillStyle = n === hover ? '#fff' : '#000';
+        ctx.fillStyle = n === hover ? ink : paper;
         ctx.fillRect(n.x - s, n.y - s, s * 2, s * 2);
         ctx.strokeRect(n.x - s, n.y - s, s * 2, s * 2);
-        ctx.fillStyle = '#fff';
+        ctx.fillStyle = ink;
       }
     }
     ctx.globalAlpha = 1;
@@ -127,6 +129,8 @@ if (root) {
 
   new ResizeObserver(layout).observe(canvas);
   layout();
+  readTheme();
+  new MutationObserver(readTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   if (still) report();
   else {
     for (let i = 0; i < 260; i++) step(33); // start mid-flow rather than empty

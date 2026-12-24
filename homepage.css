@@ -5,9 +5,11 @@
 .home h2 { margin: 0; font-size: clamp(2rem, 4.4vw, 3.6rem); line-height: 1; font-weight: 600; letter-spacing: -0.05em; text-wrap: balance; }
 .home .section-head { align-items: baseline; margin-bottom: clamp(1.75rem, 3.5vw, 3rem); }
 
-/* Fixed black or white areas, whatever the theme. */
-.home .site-header, .hero, .tile--black { --bg: #000; --surface: #000; --header-bg: #000; --ink: #fff; --ink-soft: #c4c4c4; --muted: #9c9c9c; --border: #2e2e2e; --border-strong: #707070; --accent: #fff; --on-accent: #000; background: #000; color: #fff; }
-.tile--white { --bg: #fff; --ink: #000; --ink-soft: #404040; --muted: #636363; --border: #ddd; --border-strong: #999; background: #fff; color: #000; }
+/* Every second tile is the reverse of the current theme, so switching theme flips the whole board. */
+.tile--black { --bg: #000; --ink: #fff; --ink-soft: #c4c4c4; --muted: #9c9c9c; --border: #2e2e2e; --border-strong: #707070; }
+:root:not([data-theme="light"]) .tile--black { --bg: #fff; --ink: #000; --ink-soft: #404040; --muted: #636363; --border: #ddd; --border-strong: #999; }
+.tile { background: var(--bg); color: var(--ink); }
+.board { border-block: 1px solid var(--border); }
 
 /* Opening: the claim, then the network that has to live up to it. */
 .hero { display: flex; flex-direction: column; min-height: min(100svh, 1080px); padding-top: clamp(6.5rem, 12vh, 8.5rem); }
@@ -27,8 +29,8 @@
 .mesh canvas { flex: 1; display: block; width: 100%; min-height: 0; height: 0; touch-action: manipulation; }
 .mesh-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding: 14px 0 26px; }
 .mesh-bar p { margin: 0; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
-.mesh-bar button { min-height: 44px; padding: 0 20px; border: 0; background: #fff; color: #000; font-weight: 600; cursor: pointer; }
-.mesh-bar button:hover { background: #d4d4d4; }
+.mesh-bar button { min-height: 44px; padding: 0 20px; border: 0; background: var(--ink); color: var(--bg); font-weight: 600; cursor: pointer; }
+.mesh-bar button:hover { background: var(--accent-strong); }
 
 /* Work: a checkerboard. Each drawing shows what the product does. */
 .board { display: grid; grid-template-columns: 1fr 1fr; margin: 0; padding: 0; list-style: none; }
@@ -89,6 +91,7 @@
 .portfolio-faq details { border-top: 1px solid var(--border); }
 .portfolio-faq summary { cursor: pointer; padding: 14px 0; font-weight: 500; }
 .portfolio-faq p { margin: 0 0 12px; max-width: 70ch; color: var(--ink-soft); }
+.portfolio-faq p a { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
 .portfolio-faq .text-link { margin-bottom: 18px; }
 
 .home .contact h2 { font-size: clamp(2.4rem, 6vw, 5rem); line-height: 1; letter-spacing: -0.055em; }

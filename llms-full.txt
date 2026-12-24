@@ -1,6 +1,6 @@
 # Savi Saluwadana
 
-Savi Saluwadana is a software engineer based in Sri Lanka interested in system architecture, backend and mobile development, distributed systems, cloud-native platforms and agentic AI. His portfolio explores software products across industries, technical writing and engineering experiments.
+Savi Saluwadana is a software engineer in Sri Lanka who builds backend systems, multi-tenant products and tools that AI agents can use safely, mostly in Go, TypeScript and Rust. Projects include Blu.lk, a professional network for blue-collar workers, Travrenzo, WhatsApp AI agents for businesses, and Parallel, an open-source business simulation.
 
 Website: https://savisaluwadana.github.io/
 GitHub: https://github.com/savisaluwadana
@@ -67,6 +67,8 @@ Email: savisaluwadana@gmail.com
 - [Architecture reference](https://savisaluwadana.github.io/engineering/): Inspect project architecture decisions on APIs, data authority, local-first workflows, tenancy and transactions in Savi Saluwadana's software.
 - [Agentic systems architecture](https://savisaluwadana.github.io/engineering/agentic-systems/): Inspect agent tool boundaries, application permissions and local research workflows documented in Savi Saluwadana's projects.
 - [Public repositories and design notes](https://savisaluwadana.github.io/open-source/): Inspect public software repositories, licensing status, local setup, architecture, design trade-offs and unfinished work.
+- [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/): Travrenzo is a customer platform for businesses: WhatsApp AI agents that answer enquiries, qualify leads and hand over to staff. In pre-release pilot.
+- [Parallel](https://savisaluwadana.github.io/projects/parallel/): Parallel is an open-source business simulation in Go and Next.js. Run a shop in a Black Friday crisis, rewind, fork and compete with an AI manager.
 - [Saelior](https://savisaluwadana.github.io/projects/saelior/): Explore Saelior, an agentic business platform in development, with department workflows, tool access and human oversight.
 - [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/): Explore EventMesh, an event discovery and matching project with a Go backend, web interface and transaction-aware booking architecture.
 - [Engineering Lab](https://savisaluwadana.github.io/lab/): Run interactive models of idempotent retries, concurrent reservations and agent authorization. Inspect invariants, traces and limitations.
@@ -82,8 +84,10 @@ Reviewed: 2026-11-12
 
 ## Featured development projects
 
-Two active development projects have dedicated architecture and scope summaries. They are separate from the documented product directory below.
+These projects have their own architecture and scope summaries, separate from the product directory below.
 
+- [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/) — WhatsApp AI agents for businesses, in pre-release pilot.
+- [Parallel](https://savisaluwadana.github.io/projects/parallel/) — a business simulation you can rewind and fork, with public source.
 - [Saelior](https://savisaluwadana.github.io/projects/saelior/) — agentic business operating platform in development.
 - [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/) — event discovery and matching software in development.
 
@@ -266,8 +270,8 @@ The [product directory](https://savisaluwadana.github.io/products/) includes 15 
 
 | Selected project | Engineering focus and scope |
 | --- | --- |
-| [Travrenzo](https://www.travrenzo.com/) | Pre-release multi-tenant business AI platform: WhatsApp agents, FastAPI gateway, Next.js dashboard, PostgreSQL, Redis, tenant MCP tools and human handover; private source. |
-| [Parallel](https://github.com/savisaluwadana/KiroFrankenstein) | Kiroween 2026 project: deterministic Go simulation, Next.js studio, replay, scenario branching, ledger-backed outcomes and fair human-versus-AI comparisons; synthetic simulation. |
+| [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/) | Pre-release multi-tenant business AI platform: WhatsApp agents, FastAPI gateway, Next.js dashboard, PostgreSQL, Redis, tenant MCP tools and human handover; private source. |
+| [Parallel](https://savisaluwadana.github.io/projects/parallel/) | Kiroween 2026 project: deterministic Go simulation, Next.js studio, replay, scenario branching, ledger-backed outcomes and fair human-versus-AI comparisons; synthetic simulation. |
 | [RETRACT](https://github.com/savisaluwadana/RETRACT) | Graph-native causal recovery for agents using Python and embedded Relate: stale-action blocking, repair planning, replay and verifiable recovery evidence; research preview. |
 | [NOEMA](https://github.com/savisaluwadana/Book-club) | Draft knowledge-community foundation using Next.js and Supabase: private graph capture, membership isolation, relationship proposals and deterministic discovery; not production-ready. |
 | [Saelior](https://savisaluwadana.github.io/projects/saelior/) | Agentic business platform exploring team coordination, workflows and human review; in development. |
@@ -514,6 +518,83 @@ These references help identify the service and rule affected by a change. Produc
 ## Discuss code or documentation work
 
 For a specific change, start with the repository's README and issue tracker. You can also [contact me](https://savisaluwadana.github.io/contact.html) with the relevant repository and a reproducible problem.
+
+
+---
+
+# Travrenzo
+
+Travrenzo is a customer-engagement platform for businesses, starting with WhatsApp. An AI agent answers product questions and collects lead or booking details, then hands the conversation to a person when it needs judgement.
+
+By: Savi Saluwadana
+Canonical page: https://savisaluwadana.github.io/projects/travrenzo/
+Reviewed: 2026-12-24
+
+## The problem
+
+Small businesses take orders, questions and bookings over chat. The same questions repeat all day, good leads wait too long, and a generic bot guesses when it should ask a person.
+
+## How it is built
+
+| Part | Responsibility |
+| --- | --- |
+| WhatsApp agents | Answer enquiries using the business’s own catalogue and policies. |
+| FastAPI gateway | Receives messages and runs the agent for the right business. |
+| Tenant MCP tools | Give each business’s agent access only to the tools approved for that business. |
+| PostgreSQL and Redis | Store business data and conversation state. |
+| Next.js dashboard | Lets staff follow conversations and take over. |
+
+## When a person takes over
+
+Uncertain or sensitive conversations go to staff with the context they need to continue. The business decides what the agent may do alone and what needs a person.
+
+Related reading: [MCP permission boundaries](https://savisaluwadana.github.io/insights/mcp-permission-boundaries/) and [bounded agent loops](https://savisaluwadana.github.io/insights/bounded-agent-loop/).
+
+## Current status and evidence
+
+Travrenzo is in pre-release, with WhatsApp pilots scoped individually. Instagram and website chat are planned, not available. The source code is private.
+
+Visit the [Travrenzo website](https://www.travrenzo.com/) for the product overview.
+
+
+---
+
+# Parallel
+
+Parallel is a playable simulation of an online shop in a Black Friday crisis. You can rewind to any hour, fork a new reality, and compete against an AI manager under identical conditions. It was built for the Kiroween 2026 hackathon.
+
+By: Savi Saluwadana
+Canonical page: https://savisaluwadana.github.io/projects/parallel/
+Reviewed: 2026-12-24
+
+## The problem
+
+People ask what would happen if they made a different decision now, in a business where every decision affects the next. Spreadsheets struggle with queues and delays, and a language model gives plausible text rather than a computed result. Parallel runs a model instead: the same inputs always produce the same outcome.
+
+## Architecture
+
+A modular monolith: one Go API, one command-line tool, one Next.js app and one PostgreSQL database.
+
+| Part | Responsibility |
+| --- | --- |
+| Simulation engine | A pure Go package that advances the business one hour at a time, using whole-number arithmetic so results are repeatable. |
+| Go API | Manages worlds, forks and duels, and streams updates to the browser. |
+| PostgreSQL | Stores an append-only log of decisions. All other state can be rebuilt from it. |
+| Next.js studio | Shows the warehouse and results. It never calculates them. |
+| AI manager | Proposes decisions, using rules or an optional language model. It never computes outcomes. |
+
+## Engineering decisions
+
+- Rewinding only reads the past. Changing it creates a fork, and the original run is never altered.
+- Demand, supplier failures and staff shortages arrive identically for the person and the AI manager, so the comparison is fair.
+- Every state has a hash, so a result can be recomputed and checked.
+- Profit and service figures trace back to entries in a double-entry ledger.
+
+## Current status and evidence
+
+Parallel is a teaching and exploration tool based on synthetic assumptions. It does not predict how a real business will perform.
+
+The [source code is on GitHub](https://github.com/savisaluwadana/KiroFrankenstein) under the MIT licence.
 
 
 ---

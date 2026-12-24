@@ -4,13 +4,15 @@
 
 .product-breadcrumb {
   display: flex;
-  flex-wrap: wrap;
+  white-space: nowrap;
   align-items: center;
   gap: 8px;
   margin: 0 0 28px;
   font-size: 0.88rem;
   color: var(--muted);
 }
+.product-breadcrumb > * { flex: none; }
+.product-breadcrumb > [aria-current] { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .product-breadcrumb a:hover { color: var(--accent); }
 
 .product-header { max-width: 920px; }

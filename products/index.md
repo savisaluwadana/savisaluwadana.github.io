@@ -8,8 +8,10 @@ Reviewed: 2026-11-12
 
 ## Featured development projects
 
-Two active development projects have dedicated architecture and scope summaries. They are separate from the documented product directory below.
+These projects have their own architecture and scope summaries, separate from the product directory below.
 
+- [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/) — WhatsApp AI agents for businesses, in pre-release pilot.
+- [Parallel](https://savisaluwadana.github.io/projects/parallel/) — a business simulation you can rewind and fork, with public source.
 - [Saelior](https://savisaluwadana.github.io/projects/saelior/) — agentic business operating platform in development.
 - [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/) — event discovery and matching software in development.
 

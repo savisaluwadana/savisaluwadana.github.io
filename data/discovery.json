@@ -310,11 +310,11 @@
               ],
               "rows": [
                 [
-                  "[Travrenzo](https://www.travrenzo.com/)",
+                  "[Travrenzo](/projects/travrenzo/)",
                   "Pre-release multi-tenant business AI platform: WhatsApp agents, FastAPI gateway, Next.js dashboard, PostgreSQL, Redis, tenant MCP tools and human handover; private source."
                 ],
                 [
-                  "[Parallel](https://github.com/savisaluwadana/KiroFrankenstein)",
+                  "[Parallel](/projects/parallel/)",
                   "Kiroween 2026 project: deterministic Go simulation, Next.js studio, replay, scenario branching, ledger-backed outcomes and fair human-versus-AI comparisons; synthetic simulation."
                 ],
                 [
@@ -820,6 +820,183 @@
             {
               "type": "p",
               "text": "For a specific change, start with the repository's README and issue tracker. You can also [contact me](/contact.html) with the relevant repository and a reproducible problem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/projects/travrenzo/",
+      "name": "Travrenzo",
+      "breadcrumb": "Travrenzo",
+      "title": "Travrenzo | WhatsApp AI Agents for Business",
+      "heading": "Travrenzo",
+      "label": "Project / Business AI",
+      "description": "Travrenzo is a customer platform for businesses: WhatsApp AI agents that answer enquiries, qualify leads and hand over to staff. In pre-release pilot.",
+      "intro": "Travrenzo is a customer-engagement platform for businesses, starting with WhatsApp. An AI agent answers product questions and collects lead or booking details, then hands the conversation to a person when it needs judgement.",
+      "reviewed": "2026-12-24",
+      "sections": [
+        {
+          "id": "problem",
+          "title": "The problem",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Small businesses take orders, questions and bookings over chat. The same questions repeat all day, good leads wait too long, and a generic bot guesses when it should ask a person."
+            }
+          ]
+        },
+        {
+          "id": "architecture",
+          "title": "How it is built",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Part",
+                "Responsibility"
+              ],
+              "rows": [
+                [
+                  "WhatsApp agents",
+                  "Answer enquiries using the business’s own catalogue and policies."
+                ],
+                [
+                  "FastAPI gateway",
+                  "Receives messages and runs the agent for the right business."
+                ],
+                [
+                  "Tenant MCP tools",
+                  "Give each business’s agent access only to the tools approved for that business."
+                ],
+                [
+                  "PostgreSQL and Redis",
+                  "Store business data and conversation state."
+                ],
+                [
+                  "Next.js dashboard",
+                  "Lets staff follow conversations and take over."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "handover",
+          "title": "When a person takes over",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Uncertain or sensitive conversations go to staff with the context they need to continue. The business decides what the agent may do alone and what needs a person."
+            },
+            {
+              "type": "p",
+              "text": "Related reading: [MCP permission boundaries](/insights/mcp-permission-boundaries/) and [bounded agent loops](/insights/bounded-agent-loop/)."
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "title": "Current status and evidence",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Travrenzo is in pre-release, with WhatsApp pilots scoped individually. Instagram and website chat are planned, not available. The source code is private."
+            },
+            {
+              "type": "p",
+              "text": "Visit the [Travrenzo website](https://www.travrenzo.com/) for the product overview."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/projects/parallel/",
+      "name": "Parallel",
+      "breadcrumb": "Parallel",
+      "title": "Parallel | Business Simulation You Can Rewind and Fork",
+      "heading": "Parallel",
+      "label": "Project / Simulation",
+      "description": "Parallel is an open-source business simulation in Go and Next.js. Run a shop in a Black Friday crisis, rewind, fork and compete with an AI manager.",
+      "intro": "Parallel is a playable simulation of an online shop in a Black Friday crisis. You can rewind to any hour, fork a new reality, and compete against an AI manager under identical conditions. It was built for the Kiroween 2026 hackathon.",
+      "reviewed": "2026-12-24",
+      "sections": [
+        {
+          "id": "problem",
+          "title": "The problem",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "People ask what would happen if they made a different decision now, in a business where every decision affects the next. Spreadsheets struggle with queues and delays, and a language model gives plausible text rather than a computed result. Parallel runs a model instead: the same inputs always produce the same outcome."
+            }
+          ]
+        },
+        {
+          "id": "architecture",
+          "title": "Architecture",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "A modular monolith: one Go API, one command-line tool, one Next.js app and one PostgreSQL database."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "Part",
+                "Responsibility"
+              ],
+              "rows": [
+                [
+                  "Simulation engine",
+                  "A pure Go package that advances the business one hour at a time, using whole-number arithmetic so results are repeatable."
+                ],
+                [
+                  "Go API",
+                  "Manages worlds, forks and duels, and streams updates to the browser."
+                ],
+                [
+                  "PostgreSQL",
+                  "Stores an append-only log of decisions. All other state can be rebuilt from it."
+                ],
+                [
+                  "Next.js studio",
+                  "Shows the warehouse and results. It never calculates them."
+                ],
+                [
+                  "AI manager",
+                  "Proposes decisions, using rules or an optional language model. It never computes outcomes."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "engineering",
+          "title": "Engineering decisions",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Rewinding only reads the past. Changing it creates a fork, and the original run is never altered.",
+                "Demand, supplier failures and staff shortages arrive identically for the person and the AI manager, so the comparison is fair.",
+                "Every state has a hash, so a result can be recomputed and checked.",
+                "Profit and service figures trace back to entries in a double-entry ledger."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "title": "Current status and evidence",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Parallel is a teaching and exploration tool based on synthetic assumptions. It does not predict how a real business will perform."
+            },
+            {
+              "type": "p",
+              "text": "The [source code is on GitHub](https://github.com/savisaluwadana/KiroFrankenstein) under the MIT licence."
             }
           ]
         }

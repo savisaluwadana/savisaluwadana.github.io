@@ -83,8 +83,8 @@ The [product directory](https://savisaluwadana.github.io/products/) includes 15 
 
 | Selected project | Engineering focus and scope |
 | --- | --- |
-| [Travrenzo](https://www.travrenzo.com/) | Pre-release multi-tenant business AI platform: WhatsApp agents, FastAPI gateway, Next.js dashboard, PostgreSQL, Redis, tenant MCP tools and human handover; private source. |
-| [Parallel](https://github.com/savisaluwadana/KiroFrankenstein) | Kiroween 2026 project: deterministic Go simulation, Next.js studio, replay, scenario branching, ledger-backed outcomes and fair human-versus-AI comparisons; synthetic simulation. |
+| [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/) | Pre-release multi-tenant business AI platform: WhatsApp agents, FastAPI gateway, Next.js dashboard, PostgreSQL, Redis, tenant MCP tools and human handover; private source. |
+| [Parallel](https://savisaluwadana.github.io/projects/parallel/) | Kiroween 2026 project: deterministic Go simulation, Next.js studio, replay, scenario branching, ledger-backed outcomes and fair human-versus-AI comparisons; synthetic simulation. |
 | [RETRACT](https://github.com/savisaluwadana/RETRACT) | Graph-native causal recovery for agents using Python and embedded Relate: stale-action blocking, repair planning, replay and verifiable recovery evidence; research preview. |
 | [NOEMA](https://github.com/savisaluwadana/Book-club) | Draft knowledge-community foundation using Next.js and Supabase: private graph capture, membership isolation, relationship proposals and deterministic discovery; not production-ready. |
 | [Saelior](https://savisaluwadana.github.io/projects/saelior/) | Agentic business platform exploring team coordination, workflows and human review; in development. |
