@@ -74,7 +74,7 @@ const featured = [
 
 const pageTitle = 'Savi Saluwadana | Software Engineer & Agentic AI';
 const pageDescription = 'Software engineer in Sri Lanka exploring platform engineering, DevOps, distributed systems and agentic AI. Explore projects and technical articles.';
-const homeUpdated = '2026-11-28';
+const homeUpdated = '2026-12-24';
 const selectedList = {
   '@type': 'ItemList', '@id': base + '/#work', name: 'Selected work',
   itemListElement: featured.map(({ product, answer }, index) => ({
