@@ -17,6 +17,7 @@ Canonical: https://savisaluwadana.github.io/insights/
 
 - [Medium](https://medium.com/@savisaluwadana): Long-form technical articles.
 - [daily.dev](https://daily.dev/savisaluwadana): Developer community and activity.
+- [Substack](https://savisaluwadana.substack.com): Newsletter.
 - [DEV Community](https://dev.to/savi_saluwadana): Developer articles and discussions.
 - [Site feed](https://savisaluwadana.github.io/feed.xml)
 

@@ -31,7 +31,7 @@
     {
       "id": "home-services",
       "title": "Home & professional services",
-      "description": "Service discovery, bookings and fulfillment.",
+      "description": "Skilled-worker discovery, profiles and careers.",
       "products": [
         "blu"
       ]
@@ -223,8 +223,8 @@
                   "Scheduling, secure patient-facing experiences, care coordination and accessible communication. Examples: [TimelyHelp](/products/timelyhelp/) and [MediCare](/products/medicare/)."
                 ],
                 [
-                  "Home services and marketplaces",
-                  "Service discovery, booking, worker coordination, trust and marketplace operations. Example: [Blu](/products/blu/)."
+                  "Skilled trades and professional networks",
+                  "Worker profiles, proof of work, verified qualifications, talent discovery and jobs. Example: [Blu](/products/blu/)."
                 ],
                 [
                   "Financial technology",
@@ -310,7 +310,7 @@
               ],
               "rows": [
                 [
-                  "Travenzo",
+                  "[Travrenzo](https://www.travrenzo.com/)",
                   "Pre-release multi-tenant business AI platform: WhatsApp agents, FastAPI gateway, Next.js dashboard, PostgreSQL, Redis, tenant MCP tools and human handover; private source."
                 ],
                 [
@@ -343,7 +343,7 @@
                 ],
                 [
                   "[Blu](/products/blu/)",
-                  "Home-services marketplace and customer, provider and worker workflows."
+                  "Professional network and discovery platform for blue-collar workers in Sri Lanka, built end to end."
                 ],
                 [
                   "[Advance HRIS](/products/advance-hris/)",
@@ -419,7 +419,8 @@
                 "[LinkedIn](https://www.linkedin.com/in/savi-saluwadana-3911331b2/) — professional profile.",
                 "[Medium](https://medium.com/@savisaluwadana) — technical writing.",
                 "[DEV Community](https://dev.to/savi_saluwadana) — developer articles and discussion.",
-                "[daily.dev](https://daily.dev/savisaluwadana) — developer community and activity."
+                "[daily.dev](https://daily.dev/savisaluwadana) — developer community and activity.",
+                "[Substack](https://savisaluwadana.substack.com) — newsletter."
               ]
             }
           ]
@@ -474,7 +475,7 @@
             {
               "type": "qa",
               "question": "Where are the public profiles and source repositories?",
-              "answer": "My official profiles are [GitHub](https://github.com/savisaluwadana), [LinkedIn](https://www.linkedin.com/in/savi-saluwadana-3911331b2/), [Medium](https://medium.com/@savisaluwadana), [DEV Community](https://dev.to/savi_saluwadana) and [daily.dev](https://daily.dev/savisaluwadana). Product pages link to public repository documentation when available."
+              "answer": "My official profiles are [GitHub](https://github.com/savisaluwadana), [LinkedIn](https://www.linkedin.com/in/savi-saluwadana-3911331b2/), [Substack](https://savisaluwadana.substack.com), [Medium](https://medium.com/@savisaluwadana), [DEV Community](https://dev.to/savi_saluwadana) and [daily.dev](https://daily.dev/savisaluwadana). Product pages link to public repository documentation when available."
             },
             {
               "type": "qa",

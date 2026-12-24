@@ -4,7 +4,7 @@ Static GitHub Pages portfolio: public source, project architecture, design decis
 
 Visit [Savi Saluwadana’s portfolio](https://savisaluwadana.github.io/), [engineering profile](https://savisaluwadana.github.io/about/), [agentic systems architecture](https://savisaluwadana.github.io/engineering/agentic-systems/) and [public source index](https://savisaluwadana.github.io/open-source/).
 
-The homepage uses a neutral editorial design, real project highlights, and a separate, clearly labelled research lab. Proposed projects are not featured in the selected work grid. Existing source-backed case studies and permanent product pages are preserved. Product cards link to permanent overview pages with workflows, source-grounded SVG diagrams, component responsibilities and current-scope notes. The site currently contains 15 product pages across ten industry categories.
+The site is strictly black and white. The homepage opens with a live network simulation (`home.mjs`) where visitors take servers down and requests reroute, followed by a checkerboard of selected projects. Proposed projects are not featured in the selected work grid. Existing source-backed case studies and permanent product pages are preserved. Product cards link to permanent overview pages with workflows, source-grounded SVG diagrams, component responsibilities and current-scope notes. The site currently contains 15 product pages across ten industry categories.
 
 ## Develop and verify
 
@@ -19,7 +19,7 @@ python -m http.server 8000
 
 Open `http://localhost:8000/`. Edit product source data in `data/products.json`, canonical profile data in `data/profile.json`, directory/reference content in `data/discovery.json` and verified repository records in `data/public-work.json`, then regenerate and check the static output before committing. GitHub Pages serves the committed files directly.
 
-Shared neutral theme tokens are in `base-styles.css`; the editorial homepage additions are in `engineering-portfolio.css`. Existing contact forms, architecture tabs and responsive navigation remain, with a native quick-navigation dialog added. `product-details.css` adds the requested larger wordmark, product links and matching detail-page styles. Product content and the technology stack are present in the initial HTML.
+The colour palette, type and shared header/footer styles are in `base-styles.css`. `homepage.css` styles the homepage only, `product-details.css` styles every inner page (section links sit beside the content on wide screens), and `engineering-portfolio.css` holds the writing hub's publication links. The header and footer markup is defined once in `scripts/build-discovery.mjs` and written into every page by the build, so edit it there. Product content and the technology stack are present in the initial HTML.
 
 ## Discovery
 
