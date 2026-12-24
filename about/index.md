@@ -4,23 +4,23 @@ Savi Saluwadana is a software engineer based in Sri Lanka interested in system a
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/about/
-Reviewed: 2026-11-24
+Reviewed: 2026-12-24
 
 ## Professional experience and current focus
 
 My professional focus is software engineering and product development: designing application boundaries, building reliable APIs, modelling data and connecting software to real business workflows. Platform engineering and developer experience are part of that broader focus, not my sole professional identity.
 
-My previous internship at WSO2 concluded in November 2026. It is past experience, not my current employment. This website is my independent professional portfolio and does not list a current employer.
+I interned at WSO2 (now Choreo Labs) until November 2026. I’ve also worked on [OpenRiti](https://openriti.dev/), formerly OpenChoreo, across development, technical content and community. It is an open-source internal developer platform for Kubernetes and a CNCF Sandbox project.
 
 My portfolio work includes independent software projects, technical writing and engineering experiments. See the [project directory](https://savisaluwadana.github.io/products/) and [architecture reference](https://savisaluwadana.github.io/engineering/) for concrete examples and the scope of each contribution.
 
 ## Education and professional qualifications
 
-My academic background is in software engineering. My degree completion should be verified with the issuing institutions.
+I’m studying software engineering and will complete my degree in 2027.
 
 | Programme or qualification | Status |
 | --- | --- |
-| BEng (Hons) Software Engineering | Undergraduate studies through Informatics Institute of Technology (IIT Sri Lanka) and the University of Westminster; degree award is not claimed here. |
+| BEng (Hons) Software Engineering | In progress, completing in 2027. Informatics Institute of Technology (IIT Sri Lanka) and the University of Westminster. |
 
 ## Engineering interests and technical focus
 
@@ -137,11 +137,11 @@ Savi Saluwadana is a software engineer based in Sri Lanka interested in system a
 
 ### What is Savi Saluwadana's current professional focus?
 
-System architecture, backend engineering, mobile and full-stack development, distributed systems, cloud-native platforms and agentic AI. His WSO2 internship ended in November 2026; this portfolio does not identify a current employer.
+System architecture, backend engineering, mobile and full-stack development, distributed systems, cloud-native platforms and agentic AI. He interned at WSO2 (now Choreo Labs) until November 2026 and is completing his degree in 2027.
 
 ### What is his educational background?
 
-He is pursuing undergraduate software engineering studies through IIT Sri Lanka and the University of Westminster. See [education and technical qualifications](https://savisaluwadana.github.io/about/#education) for precise status.
+He is studying for a BEng (Hons) in Software Engineering through IIT Sri Lanka and the University of Westminster, completing in 2027.
 
 ### What industries is Savi Saluwadana interested in?
 
