@@ -136,10 +136,12 @@ if (root) {
     for (let i = 0; i < 260; i++) step(33); // start mid-flow rather than empty
     new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; }).observe(canvas);
     const frame = now => {
+      if (now - last < 22) return void requestAnimationFrame(frame); // about 40 frames a second is plenty
       const dt = Math.min(now - last, 50); last = now;
       if (visible) { step(dt); draw(); report(); }
       requestAnimationFrame(frame);
     };
-    requestAnimationFrame(frame);
+    const start = () => setTimeout(() => requestAnimationFrame(frame), 300); // let the page finish loading first
+    if (document.readyState === 'complete') start(); else addEventListener('load', start, { once: true });
   }
 }

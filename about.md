@@ -63,7 +63,7 @@ Email: savisaluwadana@gmail.com
 ## Profile and architecture references
 
 - [Product directory](https://savisaluwadana.github.io/products/): Explore 15 software project overviews across 10 industry categories, including architecture decisions, source references and contribution boundaries.
-- [About Savi Saluwadana](https://savisaluwadana.github.io/about/): Explore Savi Saluwadana's interests in system architecture, mobile and backend engineering, agentic AI, industry software, research and projects.
+- [About Savi Saluwadana](https://savisaluwadana.github.io/about/): Savi Saluwadana is a software engineer in Sri Lanka. Read about the products built, engineering strengths, experience, education and writing.
 - [Architecture reference](https://savisaluwadana.github.io/engineering/): Inspect project architecture decisions on APIs, data authority, local-first workflows, tenancy and transactions in Savi Saluwadana's software.
 - [Agentic systems architecture](https://savisaluwadana.github.io/engineering/agentic-systems/): Inspect agent tool boundaries, application permissions and local research workflows documented in Savi Saluwadana's projects.
 - [Public repositories and design notes](https://savisaluwadana.github.io/open-source/): Inspect public software repositories, licensing status, local setup, architecture, design trade-offs and unfinished work.

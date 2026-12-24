@@ -21,7 +21,7 @@ This is a public portfolio with product-level architecture summaries. It does no
 
 - [Product directory](https://savisaluwadana.github.io/products/): Explore 15 software project overviews across 10 industry categories, including architecture decisions, source references and contribution boundaries.
 - [Product directory in Markdown](https://savisaluwadana.github.io/products/index.md): Text equivalent of the same reference.
-- [About Savi Saluwadana](https://savisaluwadana.github.io/about/): Explore Savi Saluwadana's interests in system architecture, mobile and backend engineering, agentic AI, industry software, research and projects.
+- [About Savi Saluwadana](https://savisaluwadana.github.io/about/): Savi Saluwadana is a software engineer in Sri Lanka. Read about the products built, engineering strengths, experience, education and writing.
 - [About Savi Saluwadana in Markdown](https://savisaluwadana.github.io/about/index.md): Text equivalent of the same reference.
 - [Architecture reference](https://savisaluwadana.github.io/engineering/): Inspect project architecture decisions on APIs, data authority, local-first workflows, tenancy and transactions in Savi Saluwadana's software.
 - [Architecture reference in Markdown](https://savisaluwadana.github.io/engineering/index.md): Text equivalent of the same reference.

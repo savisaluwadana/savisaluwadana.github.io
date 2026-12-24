@@ -319,3 +319,7 @@
   .product-nav { flex-wrap: nowrap; overflow-x: auto; }
   .product-nav a { flex: none; }
 }
+
+.project-links .btn { border-bottom: 0; color: var(--bg); }
+.project-directory #featured-development .profile-card-grid { margin-top: 0; }
+.profile-interest-card h3 { font-size: 1.2rem; }

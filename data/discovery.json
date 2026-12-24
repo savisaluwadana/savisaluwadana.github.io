@@ -89,398 +89,197 @@
   "pages": [
     {
       "path": "/about/",
-      "title": "About Savi Saluwadana | Professional Biography",
+      "title": "About Savi Saluwadana | Software Engineer, Sri Lanka",
       "heading": "Savi Saluwadana",
-      "label": "About / Professional biography",
-      "description": "Explore Savi Saluwadana's interests in system architecture, mobile and backend engineering, agentic AI, industry software, research and projects.",
-      "intro": "Savi Saluwadana is a software engineer based in Sri Lanka interested in system architecture, backend and mobile development, distributed systems, cloud-native platforms and agentic AI. His portfolio explores software products across industries, technical writing and engineering experiments.",
+      "label": "About",
+      "description": "Savi Saluwadana is a software engineer in Sri Lanka. Read about the products built, engineering strengths, experience, education and writing.",
+      "intro": "I’m a software engineer in Sri Lanka. I build backend systems, multi-tenant products and tools that AI agents can use safely, and I like owning them end to end: the data model, the API, the client and the deployment.",
       "sections": [
         {
-          "id": "experience",
-          "title": "Professional experience and current focus",
+          "id": "product-work",
+          "title": "What I’ve built",
           "blocks": [
-            {
-              "type": "p",
-              "text": "My professional focus is software engineering and product development: designing application boundaries, building reliable APIs, modelling data and connecting software to real business workflows. Platform engineering and developer experience are part of that broader focus, not my sole professional identity."
-            },
-            {
-              "type": "p",
-              "text": "I interned at WSO2 (now Choreo Labs) until November 2026. I’ve also worked on [OpenRiti](https://openriti.dev), formerly OpenChoreo, across development, technical content and community. It is an open-source internal developer platform for Kubernetes and a CNCF Sandbox project."
-            },
-            {
-              "type": "p",
-              "text": "My portfolio work includes independent software projects, technical writing and engineering experiments. See the [project directory](/products/) and [architecture reference](/engineering/) for concrete examples and the scope of each contribution."
-            }
-          ]
-        },
-        {
-          "id": "education",
-          "title": "Education and professional qualifications",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "I’m studying software engineering and will complete my degree in 2027."
-            },
             {
               "type": "table",
               "headers": [
-                "Programme or qualification",
-                "Status"
+                "Project",
+                "What it is"
               ],
               "rows": [
                 [
-                  "BEng (Hons) Software Engineering",
-                  "In progress, completing in 2027. Informatics Institute of Technology (IIT Sri Lanka) and the University of Westminster."
+                  "[Blu.lk](/products/blu/)",
+                  "A professional network where Sri Lanka’s blue-collar workers build a profile, get discovered and find jobs. I built the whole system with Next.js, Laravel and MySQL. Live at [blu.lk](https://blu.lk/)."
+                ],
+                [
+                  "[Travrenzo](/projects/travrenzo/)",
+                  "WhatsApp AI agents that answer business enquiries and hand over to staff. FastAPI, Next.js, PostgreSQL and Redis. In pre-release pilot."
+                ],
+                [
+                  "[Parallel](/projects/parallel/)",
+                  "A business simulation you can rewind, fork and play against an AI manager. Go and Next.js, open source."
+                ],
+                [
+                  "[Saelior](/projects/saelior/)",
+                  "A platform where teams and AI agents share work and people review it. In development."
+                ],
+                [
+                  "[FreshPick](/products/freshpick/)",
+                  "Grocery commerce for Colombo with recurring deliveries and business ordering."
+                ],
+                [
+                  "[Property Management OS](/products/property-os/)",
+                  "Rental operations on a Go backend, with AI agents working through the same permissions as people."
+                ],
+                [
+                  "[Advance HRIS](/products/advance-hris/)",
+                  "HR software with a desktop app that keeps working offline and syncs later."
+                ],
+                [
+                  "[EventMesh](/projects/eventmesh/)",
+                  "Event discovery and bookings on a Go backend. Local pilot."
                 ]
               ]
+            },
+            {
+              "type": "p",
+              "text": "See [all projects](/products/) or the [public source code](/open-source/)."
             }
           ]
         },
         {
           "id": "engineering-focus",
-          "title": "Engineering interests and technical focus",
+          "title": "What I’m good at",
           "blocks": [
-            {
-              "type": "p",
-              "text": "I am interested in the complete lifecycle of software systems: understanding a problem, designing an architecture, building backend services and client applications, and operating reliable systems. My interests span the following areas; they are not claims of expertise in every technology or of production-scale outcomes."
-            },
             {
               "type": "table",
               "headers": [
                 "Area",
-                "What I am interested in"
+                "Detail"
               ],
               "rows": [
                 [
-                  "System architecture and design",
-                  "Domain-driven design, modular monoliths, microservices, event-driven systems, architecture trade-offs, integration boundaries and designing systems for maintainability. Explore the [architecture reference](/engineering/)."
+                  "Backend systems",
+                  "APIs in Go, TypeScript and Rust: authentication, transactions, background work and data that stays consistent when requests collide."
                 ],
                 [
-                  "Backend engineering",
-                  "Go, Rust and TypeScript services; API design, authentication, authorization, concurrency, background workers, transactions, data consistency and caching. Examples: [Property Management OS](/products/property-os/) and [Advance HRIS](/products/advance-hris/)."
+                  "Multi-tenant products",
+                  "Keeping each customer’s data separate from the database up. See [PostgreSQL multi-tenancy](/insights/postgres-multitenancy-boundaries/)."
                 ],
                 [
-                  "Mobile application development",
-                  "Cross-platform applications with Flutter and React Native, mobile-first product design, offline-first data, notifications, synchronization and secure integration with backend services. These are development interests, not a claim that every technology is used in a shipped app."
+                  "Safe AI agents",
+                  "Agents that use tools through real permissions, know when to stop and ask a person when it matters. See [agentic systems](/engineering/agentic-systems/)."
                 ],
                 [
-                  "Distributed systems and reliability",
-                  "Fault tolerance, distributed coordination, messaging, idempotency, observability, performance testing and recovery from partial failures. See [durable agentic workflows](/insights/durable-agentic-workflows/)."
+                  "Failure and recovery",
+                  "Retries that don’t charge twice, offline sync and workflows that survive a crash. Try it in the [lab](/lab/)."
                 ],
                 [
-                  "Full-stack and product engineering",
-                  "Building web and mobile experiences around real user workflows, from prototypes to maintainable products. Explore [Avara](/products/avara/) and [FreshPick](/products/freshpick/)."
+                  "Full-stack delivery",
+                  "Next.js, React and Flutter clients on top of the APIs I design."
                 ],
                 [
-                  "Cloud-native and platform engineering",
-                  "Containers, Kubernetes, infrastructure automation, CI/CD, developer platforms, deployment reliability and developer experience. See [platform engineering paved roads](/insights/platform-engineering-paved-road/)."
-                ],
-                [
-                  "Data engineering and persistence",
-                  "Relational modelling, PostgreSQL, data pipelines, event processing, search and retrieval, storage and multi-tenant data isolation. See [PostgreSQL multi-tenancy](/insights/postgres-multitenancy-boundaries/)."
-                ],
-                [
-                  "Agentic AI and applied intelligence",
-                  "Tool-using agents, MCP, orchestration, retrieval, agent evaluation, permissions and human-in-the-loop systems. Explore [agentic systems architecture](/engineering/agentic-systems/)."
-                ],
-                [
-                  "Open-source engineering",
-                  "Understanding real implementations, contributing to public projects, improving documentation and sharing reproducible engineering experiments. Browse the [public repository index](/open-source/)."
+                  "Platform engineering",
+                  "Containers, Kubernetes, CI/CD and tools that help other developers ship. See [paved roads](/insights/platform-engineering-paved-road/)."
                 ]
               ]
             }
           ]
         },
         {
-          "id": "industries",
-          "title": "Industries and software problems of interest",
+          "id": "experience",
+          "title": "Experience",
           "blocks": [
-            {
-              "type": "p",
-              "text": "I am interested in how software engineering can solve operational problems across industries, rather than focusing on one product category. The areas below include both existing portfolio projects and problems I would like to explore."
-            },
             {
               "type": "table",
               "headers": [
-                "Industry",
-                "Software opportunities and examples"
+                "Where",
+                "What I did"
               ],
               "rows": [
                 [
-                  "Enterprise software and automation",
-                  "Business operating systems, workflow automation, integrations and agent-assisted operations. Example: [Saelior](/projects/saelior/)."
+                  "WSO2 (now Choreo Labs)",
+                  "Intern, until November 2026."
                 ],
                 [
-                  "Real estate and property technology",
-                  "Property discovery, tenant management, maintenance, payments and operational workflows. Examples: [Avara](/products/avara/) and [Property Management OS](/products/property-os/)."
-                ],
-                [
-                  "Retail, commerce and food technology",
-                  "Inventory, ordering, supplier coordination, recurring deliveries, POS and commerce agents. Examples: [FreshPick](/products/freshpick/) and [NexusPOS](/products/nexus-pos/)."
-                ],
-                [
-                  "Healthcare and accessibility",
-                  "Scheduling, secure patient-facing experiences, care coordination and accessible communication. Examples: [TimelyHelp](/products/timelyhelp/) and [MediCare](/products/medicare/)."
-                ],
-                [
-                  "Skilled trades and professional networks",
-                  "Worker profiles, proof of work, verified qualifications, talent discovery and jobs. Example: [Blu](/products/blu/)."
-                ],
-                [
-                  "Financial technology",
-                  "Transaction integrity, invoicing, reconciliation, financial workflows and dependable systems of record. Example: [Acme Accounting](/products/acme-accounting/)."
-                ],
-                [
-                  "Human resources and education",
-                  "Employee operations, attendance, institutional workflows and learning tools. Examples: [Advance HRIS](/products/advance-hris/) and [Academix](/products/academix/)."
-                ],
-                [
-                  "Events and intelligent matching",
-                  "Event discovery, supplier coordination, recommendations and real-time matching. Examples: [EventOS](/products/eventos/) and [EventMesh](/projects/eventmesh/)."
-                ],
-                [
-                  "Developer tools and AI infrastructure",
-                  "Developer productivity, platform tooling, agent runtimes, evidence-backed research and software delivery. Example: [Pain Intelligence Lab](/products/pain-intelligence/)."
-                ],
-                [
-                  "Logistics and supply chains",
-                  "Shipment visibility, supplier coordination, inventory planning and operational optimization; an area of future exploration."
+                  "[OpenRiti](https://openriti.dev)",
+                  "Development, technical content and community for an open-source developer platform on Kubernetes, a CNCF Sandbox project formerly called OpenChoreo."
                 ]
               ]
-            },
-            {
-              "type": "p",
-              "text": "Browse the [project directory by industry](/products/) for implemented features, architectural decisions and current scope."
             }
           ]
         },
         {
-          "id": "agentic-systems",
-          "title": "Agentic AI and intelligent systems",
+          "id": "education",
+          "title": "Education",
           "blocks": [
-            {
-              "type": "p",
-              "text": "I’m interested in agents that use tools, retrieval and workflow state to help people complete real business and developer tasks. I want to explore systems where the model’s reasoning connects to reliable APIs, explicit permissions, useful evaluation and observable execution."
-            },
-            {
-              "type": "list",
-              "items": [
-                "Tool-using agents and MCP interfaces that respect domain rules and the permissions of the person using them.",
-                "Durable workflow orchestration, retries and recovery for tasks that span multiple services or take time to complete.",
-                "Multi-agent collaboration with clear responsibilities, shared evidence and human review for consequential actions.",
-                "Retrieval-augmented generation, evidence provenance and agent evaluation that make results inspectable and useful.",
-                "Agent infrastructure and gateways: tool discovery, identity, policy enforcement, auditability and safe execution.",
-                "Agent evaluation: task success, tool selection, groundedness, reliability, cost and latency, with reproducible tests.",
-                "Business automation: agents that coordinate workflows across departments while applications remain the authority for business rules and transactions."
-              ]
-            },
-            {
-              "type": "p",
-              "text": "My current product work includes [Pain Intelligence Lab](/products/pain-intelligence/) and [Property Management OS](/products/property-os/). Follow their requests and state changes in the [agentic systems architecture walkthroughs](/engineering/agentic-systems/). The broader topics above describe my development interests."
-            }
-          ]
-        },
-        {
-          "id": "open-source",
-          "title": "Code and design decisions in public",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "My [public repository index](/open-source/) links to the code, local setup instructions, licence status and open work behind seven of the projects listed here."
-            },
-            {
-              "type": "p",
-              "text": "I keep a separate summary for products without confirmed public source. [Browse all projects](/products/) for their scope and architecture."
-            }
-          ]
-        },
-        {
-          "id": "product-work",
-          "title": "Products I’ve built and worked on",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "The [product directory](/products/) includes 15 projects across ten industries, from real estate and healthcare to finance, education and technology. Each overview explains the users, workflow, architecture and current scope."
-            },
             {
               "type": "table",
               "headers": [
-                "Selected project",
-                "Engineering focus and scope"
+                "Programme",
+                "Details"
               ],
               "rows": [
                 [
-                  "[Travrenzo](/projects/travrenzo/)",
-                  "Pre-release multi-tenant business AI platform: WhatsApp agents, FastAPI gateway, Next.js dashboard, PostgreSQL, Redis, tenant MCP tools and human handover; private source."
-                ],
-                [
-                  "[Parallel](/projects/parallel/)",
-                  "Kiroween 2026 project: deterministic Go simulation, Next.js studio, replay, scenario branching, ledger-backed outcomes and fair human-versus-AI comparisons; synthetic simulation."
-                ],
-                [
-                  "[RETRACT](https://github.com/savisaluwadana/RETRACT)",
-                  "Graph-native causal recovery for agents using Python and embedded Relate: stale-action blocking, repair planning, replay and verifiable recovery evidence; research preview."
-                ],
-                [
-                  "[NOEMA](https://github.com/savisaluwadana/Book-club)",
-                  "Draft knowledge-community foundation using Next.js and Supabase: private graph capture, membership isolation, relationship proposals and deterministic discovery; not production-ready."
-                ],
-                [
-                  "[Saelior](/projects/saelior/)",
-                  "Agentic business platform exploring team coordination, workflows and human review; in development."
-                ],
-                [
-                  "[EventMesh](/projects/eventmesh/)",
-                  "Event discovery and matching, with a Go-backed architecture and reliable booking workflows; in development."
-                ],
-                [
-                  "[Property Management OS](/products/property-os/)",
-                  "Go backend, PostgreSQL, authenticated MCP interfaces and outbox processing."
-                ],
-                [
-                  "[FreshPick](/products/freshpick/)",
-                  "Grocery commerce, recurring orders and business ordering."
-                ],
-                [
-                  "[Blu](/products/blu/)",
-                  "Professional network and discovery platform for blue-collar workers in Sri Lanka, built end to end."
-                ],
-                [
-                  "[Advance HRIS](/products/advance-hris/)",
-                  "HR workflows, tenant-scoped access and offline synchronization."
-                ],
-                [
-                  "[Pain Intelligence Lab](/products/pain-intelligence/)",
-                  "Local research application with evidence-linked analysis; community alpha."
+                  "BEng (Hons) Software Engineering",
+                  "Informatics Institute of Technology (IIT Sri Lanka) and the University of Westminster. Completing in 2027."
                 ]
               ]
             },
             {
               "type": "p",
-              "text": "Contribution and maturity vary by project. For example, [TimelyHelp](/products/timelyhelp/) describes my product and frontend work; and the [Ad Performance Analysis Agent](/products/ad-performance-agent/) is a prototype with mocked account connectors. The scope notes make those distinctions explicit."
+              "text": "My undergraduate research explores sign-language communication using a 3D animated avatar that responds to how well it is being understood."
             }
           ]
         },
         {
           "id": "research",
-          "title": "Research, technical writing and experiments",
+          "title": "Writing",
           "blocks": [
             {
               "type": "p",
-              "text": "My interests include distributed-system reliability, explicit authorization boundaries, durable agentic workflows and practical software architecture. I publish engineering notes rather than presenting untested ideas as measured research results."
-            },
-            {
-              "type": "table",
-              "headers": [
-                "Topic",
-                "Existing material or research direction"
-              ],
-              "rows": [
-                [
-                  "Agent tool authorization",
-                  "[MCP permission boundaries](/insights/mcp-permission-boundaries/) and the [agentic systems walkthrough](/engineering/agentic-systems/)."
-                ],
-                [
-                  "Workflow reliability",
-                  "[Durable agentic workflows](/insights/durable-agentic-workflows/) covers state, retries, idempotency and human approval."
-                ],
-                [
-                  "Backend architecture",
-                  "[Go modular monolith for SaaS](/insights/go-modular-monolith-saas/) and [PostgreSQL multi-tenancy](/insights/postgres-multitenancy-boundaries/)."
-                ],
-                [
-                  "Platform engineering",
-                  "[Platform engineering paved roads](/insights/platform-engineering-paved-road/) covers delivery contracts and developer visibility."
-                ],
-                [
-                  "Academic research in progress",
-                  "Undergraduate project exploring comprehension-aware 3D sign-language communication using an animated avatar. This is ongoing research, not a completed publication or validated outcome."
-                ]
-              ]
-            },
-            {
-              "type": "p",
-              "text": "Browse the [writing hub](/insights/) for published notes and clearly labelled proposed topics. No peer-reviewed papers or benchmark results are claimed without supporting references."
+              "text": "I write about the problems I run into: agent permissions, durable workflows, tenant isolation and offline sync. Start with [AI agent harness architecture](/insights/ai-agent-harness-architecture/), [durable agentic workflows](/insights/durable-agentic-workflows/) or [Go modular monoliths](/insights/go-modular-monolith-saas/), or read [all notes](/insights/)."
             }
           ]
         },
         {
           "id": "official-profiles",
-          "title": "Official profiles and writing",
+          "title": "Find me elsewhere",
           "blocks": [
-            {
-              "type": "p",
-              "text": "This website is my own professional biography and portfolio. Other public profiles connect the same professional identity across platforms."
-            },
             {
               "type": "list",
               "items": [
-                "[GitHub](https://github.com/savisaluwadana) — repositories and engineering work.",
-                "[LinkedIn](https://www.linkedin.com/in/savi-saluwadana-3911331b2/) — professional profile.",
-                "[Medium](https://medium.com/@savisaluwadana) — technical writing.",
-                "[DEV Community](https://dev.to/savi_saluwadana) — developer articles and discussion.",
-                "[daily.dev](https://daily.dev/savisaluwadana) — developer community and activity.",
-                "[Substack](https://savisaluwadana.substack.com) — newsletter."
+                "[GitHub](https://github.com/savisaluwadana)",
+                "[LinkedIn](https://www.linkedin.com/in/savi-saluwadana-3911331b2/)",
+                "[Medium](https://medium.com/@savisaluwadana)",
+                "[Substack](https://savisaluwadana.substack.com)",
+                "[daily.dev](https://daily.dev/savisaluwadana)",
+                "[DEV](https://dev.to/savi_saluwadana)"
               ]
-            }
-          ]
-        },
-        {
-          "id": "media-kit",
-          "title": "Short professional biography and media references",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Savi Saluwadana is a software engineer based in Sri Lanka interested in system architecture, backend and mobile development, distributed systems, cloud-native platforms and agentic AI. His portfolio explores software products across industries, technical writing and engineering experiments."
             },
             {
               "type": "p",
-              "text": "For a longer profile use [this biography](/about/); for engineering examples use the [architecture reference](/engineering/), [project directory](/products/) and [writing hub](/insights/). A [public profile portrait](https://avatars.githubusercontent.com/u/82082138?v=4) and [machine-readable profile](/profile.json) are available for reference."
-            },
-            {
-              "type": "p",
-              "text": "For interviews, technical collaboration or questions about attribution, use the [contact page](/contact.html). Confirm time-sensitive credentials and employment details directly before republishing."
+              "text": "For work or collaboration, use the [contact page](/contact.html) or email savisaluwadana@gmail.com."
             }
           ]
         },
         {
           "id": "profile-questions",
-          "title": "Profile questions",
+          "title": "Quick answers",
           "blocks": [
             {
               "type": "qa",
               "question": "Who is Savi Saluwadana?",
-              "answer": "Savi Saluwadana is a software engineer based in Sri Lanka interested in system architecture, backend and mobile development, distributed systems, cloud-native platforms and agentic AI. His portfolio explores software products across industries, technical writing and engineering experiments."
+              "answer": "Savi Saluwadana is a software engineer in Sri Lanka who builds backend systems, multi-tenant products and tools that AI agents can use safely, mostly in Go, TypeScript and Rust."
             },
             {
               "type": "qa",
-              "question": "What is Savi Saluwadana's current professional focus?",
-              "answer": "System architecture, backend engineering, mobile and full-stack development, distributed systems, cloud-native platforms and agentic AI. He interned at WSO2 (now Choreo Labs) until November 2026 and is completing his degree in 2027."
-            },
-            {
-              "type": "qa",
-              "question": "What is his educational background?",
-              "answer": "He is studying for a BEng (Hons) in Software Engineering through IIT Sri Lanka and the University of Westminster, completing in 2027."
-            },
-            {
-              "type": "qa",
-              "question": "What industries is Savi Saluwadana interested in?",
-              "answer": "Enterprise software, real estate, retail and commerce, healthcare, service marketplaces, financial technology, HR, education, events, developer tools, AI infrastructure and logistics. See [industries of interest](/about/#industries) for examples and research directions."
-            },
-            {
-              "type": "qa",
-              "question": "Where can I see the engineering behind the products?",
-              "answer": "Start with the [product directory](/products/) for component diagrams and workflows, or the [architecture reference](/engineering/) for comparisons of agent access, local-first data, tenancy and transaction boundaries."
-            },
-            {
-              "type": "qa",
-              "question": "Where are the public profiles and source repositories?",
-              "answer": "My official profiles are [GitHub](https://github.com/savisaluwadana), [LinkedIn](https://www.linkedin.com/in/savi-saluwadana-3911331b2/), [Substack](https://savisaluwadana.substack.com), [Medium](https://medium.com/@savisaluwadana), [DEV Community](https://dev.to/savi_saluwadana) and [daily.dev](https://daily.dev/savisaluwadana). Product pages link to public repository documentation when available."
+              "question": "What has Savi Saluwadana built?",
+              "answer": "Projects include [Blu.lk](/products/blu/), a professional network for blue-collar workers, [Travrenzo](/projects/travrenzo/), WhatsApp AI agents for businesses, and [Parallel](/projects/parallel/), an open-source business simulation."
             },
             {
               "type": "qa",
               "question": "How can I contact Savi about engineering work?",
-              "answer": "Use the [contact page](/contact.html) or email savisaluwadana@gmail.com. I’m interested in product, software architecture, agentic systems, platform, DevOps, AI infrastructure and open-source development and collaboration."
+              "answer": "Email savisaluwadana@gmail.com or use the [contact page](/contact.html)."
             }
           ]
         }
@@ -909,7 +708,11 @@
             }
           ]
         }
-      ]
+      ],
+      "external": {
+        "label": "Visit travrenzo.com",
+        "url": "https://www.travrenzo.com/"
+      }
     },
     {
       "path": "/projects/parallel/",
@@ -1000,7 +803,11 @@
             }
           ]
         }
-      ]
+      ],
+      "external": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/savisaluwadana/KiroFrankenstein"
+      }
     },
     {
       "path": "/projects/saelior/",
@@ -1091,7 +898,11 @@
             }
           ]
         }
-      ]
+      ],
+      "external": {
+        "label": "Visit saelior.com",
+        "url": "https://saelior.com/"
+      }
     },
     {
       "path": "/projects/eventmesh/",
