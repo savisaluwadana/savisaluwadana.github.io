@@ -8,8 +8,7 @@
   align-items: center;
   gap: 8px;
   margin: 0 0 28px;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.88rem;
   color: var(--muted);
 }
 .product-breadcrumb a:hover { color: var(--accent); }
@@ -41,10 +40,7 @@
 }
 .product-spec-item span {
   display: block;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  font-size: 0.88rem;
   color: var(--muted);
   margin-bottom: 4px;
 }
@@ -59,7 +55,6 @@
 .product-header .project-links { margin-bottom: 32px; }
 
 .product-source {
-  font-family: var(--font-mono);
   font-size: 0.8rem !important;
   color: var(--muted) !important;
   margin: 0 0 18px;
@@ -78,19 +73,17 @@
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: var(--surface);
-  font-family: var(--font-mono);
   font-size: 0.8rem;
   font-weight: 550;
 }
 .product-nav a { color: var(--ink-soft); transition: color 0.16s ease; }
 .product-nav a:hover { color: var(--accent); }
 
-.product-content { max-width: 960px; padding-bottom: 40px; }
-.product-section { padding-top: 52px; scroll-margin-top: 92px; }
+.product-content { min-width: 0; padding-bottom: 40px; }
+.product-section > p, .product-section > ul, .product-section > ol { max-width: 74ch; }
+.product-section { padding-top: 48px; scroll-margin-top: 56px; }
 .product-section h2 {
   margin: 0 0 18px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid var(--border);
   font-size: clamp(1.45rem, 2.8vw, 2rem);
   letter-spacing: -0.03em;
   font-weight: 680;
@@ -127,10 +120,7 @@
   background: var(--surface);
 }
 .product-facts dt {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  font-size: 0.88rem;
   color: var(--accent);
   font-weight: 600;
   margin-bottom: 6px;
@@ -163,8 +153,7 @@
 }
 .product-diagram figcaption {
   padding: 14px 18px;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.88rem;
   line-height: 1.55;
   color: var(--muted);
   border-top: 1px solid var(--border);
@@ -194,10 +183,7 @@
 .product-table tbody tr:last-child td { border-bottom: 0; }
 .product-table thead {
   background: var(--surface-2);
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  font-size: 0.88rem;
   color: var(--muted);
 }
 .product-table th { font-weight: 600; color: var(--ink); }
@@ -207,8 +193,7 @@
 .product-boundary {
   padding: 18px 20px;
   border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius);
   background: var(--accent-soft);
   color: var(--ink) !important;
 }
@@ -227,10 +212,7 @@
 }
 .contributor-card h3 {
   margin: 0 0 8px;
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  font-size: 0.88rem;
   color: var(--accent);
 }
 .contributor-card p {
@@ -275,7 +257,6 @@
   display: flex;
   flex-wrap: wrap;
   gap: 18px;
-  font-family: var(--font-mono);
   font-size: 0.82rem;
 }
 
@@ -295,10 +276,6 @@
 }
 
 /* Professional interests and industry cards; native HTML, no scripts required. */
-.profile-content { max-width: 1080px; }
-.profile-quicklinks { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
-.profile-quicklinks a { border: 1px solid var(--border); border-radius: var(--radius); padding: 9px 13px; font-size: .86rem; color: var(--ink); background: var(--surface); }
-.profile-quicklinks a:hover, .profile-quicklinks a:focus-visible { border-color: var(--accent); text-decoration: underline; }
 .profile-card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px; margin: 20px 0; }
 .profile-interest-card { padding: 18px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); min-width: 0; }
 .profile-interest-card h3 { margin: 0 0 9px; line-height: 1.4; }
@@ -316,3 +293,27 @@
 .lab-control pre { max-height:260px; overflow:auto; white-space:pre-wrap; font-size:.8rem; }
 
 @media(max-width:700px){body .product-diagram-scroll svg{min-width:620px;max-width:none}body .product-diagram-scroll{overflow-x:auto}}
+
+/* Biography header: photo beside the introduction. */
+.profile-header { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 8px 36px; max-width: 980px; align-items: start; }
+.profile-header img { width: 168px; height: 168px; object-fit: cover; filter: grayscale(1) contrast(1.08); }
+@media (max-width: 720px) { .profile-header { grid-template-columns: 1fr; gap: 20px; } .profile-header img { width: 112px; height: 112px; } }
+
+/* Directory rows: the column headings are still read by screen readers. */
+.project-directory .product-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.project-directory .product-section { padding-top: 36px; }
+.project-directory .product-section > p { margin: -8px 0 14px; }
+
+/* Wide screens: section links sit beside the content and stay in view. */
+@media (min-width: 1040px) {
+  .product-page :is(.shell, article):has(> .product-nav) { display: grid; grid-template-columns: 220px minmax(0, 1fr); column-gap: clamp(2.5rem, 5vw, 4.5rem); }
+  .product-page :is(.shell, article):has(> .product-nav) > * { grid-column: 1 / -1; min-width: 0; }
+  .product-page :is(.shell, article) > .product-nav { grid-column: 1; align-self: start; position: sticky; top: 92px; display: grid; gap: 2px; max-height: calc(100vh - 116px); margin-top: 44px; padding: 0; overflow-y: auto; border: 0; background: none; font-size: 0.92rem; }
+  .product-page .product-nav a { padding: 7px 10px; border-radius: 0; line-height: 1.4; }
+  .product-page .product-nav a:hover { background: var(--surface-2); }
+  .product-page :is(.shell, article):has(> .product-nav) > .product-content { grid-column: 2; }
+}
+@media (max-width: 1039px) {
+  .product-nav { flex-wrap: nowrap; overflow-x: auto; }
+  .product-nav a { flex: none; }
+}

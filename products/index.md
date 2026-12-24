@@ -43,11 +43,11 @@ Food commerce, checkout, inventory and restaurant operations.
 
 ## Home & professional services
 
-Service discovery, bookings and fulfillment.
+Skilled-worker discovery, profiles and careers.
 
 | Product | Purpose and architecture |
 | --- | --- |
-| [Blu.lk](https://savisaluwadana.github.io/products/blu/) | Home-service discovery, booking and fulfillment in Sri Lanka. Customer + provider experiences → Laravel API → MySQL |
+| [Blu.lk](https://savisaluwadana.github.io/products/blu/) | A professional network, talent directory and job board for skilled workers in Sri Lanka. Next.js web platform → Laravel API → MySQL |
 
 ## Finance & accounting
 

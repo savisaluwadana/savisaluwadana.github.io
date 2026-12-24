@@ -7,7 +7,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const origin = 'https://savisaluwadana.github.io';
 const products = JSON.parse(await readFile(path.join(root, 'data/products.json'), 'utf8'));
 const person = JSON.parse(await readFile(path.join(root, 'data/profile.json'), 'utf8'));
-for (const url of ['https://dev.to/savi_saluwadana','https://medium.com/@savisaluwadana','https://daily.dev/savisaluwadana']) assert.ok(person.sameAs.includes(url), 'Missing canonical writing profile: '+url);
+for (const url of ['https://dev.to/savi_saluwadana','https://medium.com/@savisaluwadana','https://daily.dev/savisaluwadana','https://savisaluwadana.substack.com']) assert.ok(person.sameAs.includes(url), 'Missing canonical writing profile: '+url);
 const sitemap = await readFile(path.join(root, 'sitemap.xml'), 'utf8');
 const sitemapUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
 assert.equal(new Set(sitemapUrls).size, sitemapUrls.length, 'Duplicate sitemap URLs');
@@ -86,17 +86,13 @@ for (const file of pages.filter(p => p !== 'index.html')) {
   assert.ok(reachable.has(file), `${file}: not reachable from homepage links`);
 }
 const home = cache.get('index.html');
-const stack = home.match(/<svg class="hero-topology"[\s\S]*?<\/svg>/)?.[0];
-assert.ok(stack, 'Homepage requires a single static SVG stack');
-assert.deepEqual([...stack.matchAll(/data-stack-layer="([^"]+)"/g)].map(m=>m[1]), ['experience','application','infrastructure'], 'All three layers must remain in the initial SVG');
-assert.equal([...stack.matchAll(/class="hero-layer-title"/g)].length,3,'Each layer requires a visible label');
-assert.ok(stack.includes('aria-labelledby="hero-diagram-title hero-diagram-desc"') && stack.includes('<desc id="hero-diagram-desc">'), 'SVG must have an accessible text equivalent');
+assert.ok(home.includes('data-mesh-status') && home.includes('data-mesh-break'), 'Homepage network requires a text status and a keyboard-accessible control');
 assert.ok(!home.includes('data-stack-explorer'), 'Obsolete disclosure stack must not return');
 assert.ok(home.includes('id="portfolio-overview"'), 'Missing answer-oriented portfolio summary');
-const featuredGrid = home.match(/<section class="section editorial-selected"[\s\S]*?<\/section>/)?.[0];
+const featuredGrid = home.match(/<section class="editorial-selected"[\s\S]*?<\/section>/)?.[0];
 assert.ok(featuredGrid, 'Missing selected project grid');
 assert.ok(!/Design concept|Research direction|<h3>Relay<\/h3>|<h3>Systems Lab<\/h3>/.test(featuredGrid), 'Unbuilt concepts must not be presented as selected projects');
-for (const id of ['avara', 'pain-intelligence']) assert.ok(featuredGrid.includes(`href="/products/${id}/"`), `Missing selected project: ${id}`);
+for (const href of ['/products/freshpick/', 'https://blu.lk/', 'https://www.travrenzo.com/']) assert.ok(featuredGrid.includes(`href="${href}"`), `Missing selected project: ${href}`);
 for (const p of products) {
   const html = cache.get(`products/${p.id}/index.html`);
   assert.ok(html.includes('<svg ') && html.includes('<table '), `${p.id}: missing accessible architecture`);
@@ -113,7 +109,7 @@ for (const route of entryPaths) {
   assert.ok((await readFile(path.join(root, 'llms.txt'), 'utf8')).includes(`${origin}${route}`), `${route}: missing from agent discovery index`);
 }
 for (const route of ['/projects/saelior/', '/projects/eventmesh/']) {
-  assert.ok(featuredGrid.includes('href="' + route + '"'), 'Missing featured project profile: ' + route);
+  assert.ok(home.includes('href="' + route + '"'), 'Missing homepage project profile: ' + route);
   assert.ok(directory.includes('href="' + route + '"'), 'Missing project directory link: ' + route);
   assert.ok(cache.get('about/index.html').includes('href="' + route + '"'), 'Missing biography project link: ' + route);
   const project = cache.get(route.slice(1) + 'index.html');

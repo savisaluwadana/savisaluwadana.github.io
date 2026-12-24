@@ -45,7 +45,7 @@ Email: savisaluwadana@gmail.com
 ## Products and engineering work
 
 - [Avara Real Estate](https://savisaluwadana.github.io/products/avara/): A Sri Lankan property platform evolving toward account-optional discovery, neighbourhood information and living-cost estimates, alongside existing listings, bookings and host workflows.
-- [Blu.lk](https://savisaluwadana.github.io/products/blu/): A Sri Lankan home-services platform connecting customers with skilled professionals across electrical, plumbing, cleaning, AC, carpentry and other services, with customer, provider and worker-facing workflows.
+- [Blu.lk](https://savisaluwadana.github.io/products/blu/): A professional network and discovery platform for Sri Lanka’s blue-collar workers. Tradespeople build a public profile, show their work and find jobs, and employers search for them by trade and district. Built end to end by Savi Saluwadana.
 - [FreshPick / FreshOnTime](https://savisaluwadana.github.io/products/freshpick/): A premium food-commerce platform for Colombo bringing together fresh groceries, local products, prepared meals, recurring delivery and business ordering in one customer experience.
 - [TimelyHelp.lk](https://savisaluwadana.github.io/products/timelyhelp/): A mental-healthcare platform for discovering licensed practitioners, booking secure consultations and managing digital care journeys. I worked on the product and frontend experience across practitioner discovery, account flows, checkout, dashboards and consultation surfaces.
 - [Property Management OS](https://savisaluwadana.github.io/products/property-os/): A rental operations platform covering properties, units, tenants, leases, rent, maintenance, documents, notifications and controlled agent-assisted operations.
@@ -117,11 +117,11 @@ Food commerce, checkout, inventory and restaurant operations.
 
 ## Home & professional services
 
-Service discovery, bookings and fulfillment.
+Skilled-worker discovery, profiles and careers.
 
 | Product | Purpose and architecture |
 | --- | --- |
-| [Blu.lk](https://savisaluwadana.github.io/products/blu/) | Home-service discovery, booking and fulfillment in Sri Lanka. Customer + provider experiences → Laravel API → MySQL |
+| [Blu.lk](https://savisaluwadana.github.io/products/blu/) | A professional network, talent directory and job board for skilled workers in Sri Lanka. Next.js web platform → Laravel API → MySQL |
 
 ## Finance & accounting
 
@@ -231,7 +231,7 @@ I am interested in how software engineering can solve operational problems acros
 | Real estate and property technology | Property discovery, tenant management, maintenance, payments and operational workflows. Examples: [Avara](https://savisaluwadana.github.io/products/avara/) and [Property Management OS](https://savisaluwadana.github.io/products/property-os/). |
 | Retail, commerce and food technology | Inventory, ordering, supplier coordination, recurring deliveries, POS and commerce agents. Examples: [FreshPick](https://savisaluwadana.github.io/products/freshpick/) and [NexusPOS](https://savisaluwadana.github.io/products/nexus-pos/). |
 | Healthcare and accessibility | Scheduling, secure patient-facing experiences, care coordination and accessible communication. Examples: [TimelyHelp](https://savisaluwadana.github.io/products/timelyhelp/) and [MediCare](https://savisaluwadana.github.io/products/medicare/). |
-| Home services and marketplaces | Service discovery, booking, worker coordination, trust and marketplace operations. Example: [Blu](https://savisaluwadana.github.io/products/blu/). |
+| Skilled trades and professional networks | Worker profiles, proof of work, verified qualifications, talent discovery and jobs. Example: [Blu](https://savisaluwadana.github.io/products/blu/). |
 | Financial technology | Transaction integrity, invoicing, reconciliation, financial workflows and dependable systems of record. Example: [Acme Accounting](https://savisaluwadana.github.io/products/acme-accounting/). |
 | Human resources and education | Employee operations, attendance, institutional workflows and learning tools. Examples: [Advance HRIS](https://savisaluwadana.github.io/products/advance-hris/) and [Academix](https://savisaluwadana.github.io/products/academix/). |
 | Events and intelligent matching | Event discovery, supplier coordination, recommendations and real-time matching. Examples: [EventOS](https://savisaluwadana.github.io/products/eventos/) and [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/). |
@@ -266,7 +266,7 @@ The [product directory](https://savisaluwadana.github.io/products/) includes 15 
 
 | Selected project | Engineering focus and scope |
 | --- | --- |
-| Travenzo | Pre-release multi-tenant business AI platform: WhatsApp agents, FastAPI gateway, Next.js dashboard, PostgreSQL, Redis, tenant MCP tools and human handover; private source. |
+| [Travrenzo](https://www.travrenzo.com/) | Pre-release multi-tenant business AI platform: WhatsApp agents, FastAPI gateway, Next.js dashboard, PostgreSQL, Redis, tenant MCP tools and human handover; private source. |
 | [Parallel](https://github.com/savisaluwadana/KiroFrankenstein) | Kiroween 2026 project: deterministic Go simulation, Next.js studio, replay, scenario branching, ledger-backed outcomes and fair human-versus-AI comparisons; synthetic simulation. |
 | [RETRACT](https://github.com/savisaluwadana/RETRACT) | Graph-native causal recovery for agents using Python and embedded Relate: stale-action blocking, repair planning, replay and verifiable recovery evidence; research preview. |
 | [NOEMA](https://github.com/savisaluwadana/Book-club) | Draft knowledge-community foundation using Next.js and Supabase: private graph capture, membership isolation, relationship proposals and deterministic discovery; not production-ready. |
@@ -274,7 +274,7 @@ The [product directory](https://savisaluwadana.github.io/products/) includes 15 
 | [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/) | Event discovery and matching, with a Go-backed architecture and reliable booking workflows; in development. |
 | [Property Management OS](https://savisaluwadana.github.io/products/property-os/) | Go backend, PostgreSQL, authenticated MCP interfaces and outbox processing. |
 | [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | Grocery commerce, recurring orders and business ordering. |
-| [Blu](https://savisaluwadana.github.io/products/blu/) | Home-services marketplace and customer, provider and worker workflows. |
+| [Blu](https://savisaluwadana.github.io/products/blu/) | Professional network and discovery platform for blue-collar workers in Sri Lanka, built end to end. |
 | [Advance HRIS](https://savisaluwadana.github.io/products/advance-hris/) | HR workflows, tenant-scoped access and offline synchronization. |
 | [Pain Intelligence Lab](https://savisaluwadana.github.io/products/pain-intelligence/) | Local research application with evidence-linked analysis; community alpha. |
 
@@ -303,6 +303,7 @@ This website is my own professional biography and portfolio. Other public profil
 - [Medium](https://medium.com/@savisaluwadana) — technical writing.
 - [DEV Community](https://dev.to/savi_saluwadana) — developer articles and discussion.
 - [daily.dev](https://daily.dev/savisaluwadana) — developer community and activity.
+- [Substack](https://savisaluwadana.substack.com/) — newsletter.
 
 ## Short professional biography and media references
 
@@ -336,7 +337,7 @@ Start with the [product directory](https://savisaluwadana.github.io/products/) f
 
 ### Where are the public profiles and source repositories?
 
-My official profiles are [GitHub](https://github.com/savisaluwadana), [LinkedIn](https://www.linkedin.com/in/savi-saluwadana-3911331b2/), [Medium](https://medium.com/@savisaluwadana), [DEV Community](https://dev.to/savi_saluwadana) and [daily.dev](https://daily.dev/savisaluwadana). Product pages link to public repository documentation when available.
+My official profiles are [GitHub](https://github.com/savisaluwadana), [LinkedIn](https://www.linkedin.com/in/savi-saluwadana-3911331b2/), [Substack](https://savisaluwadana.substack.com/), [Medium](https://medium.com/@savisaluwadana), [DEV Community](https://dev.to/savi_saluwadana) and [daily.dev](https://daily.dev/savisaluwadana). Product pages link to public repository documentation when available.
 
 ### How can I contact Savi about engineering work?
 
@@ -1325,40 +1326,43 @@ Source: https://github.com/RealEstateSassApplication/AvaraRealEstate/blob/main/R
 
 By / portfolio contribution: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/products/blu/
-Reviewed: 2026-10-04
+Reviewed: 2026-12-24
 
-A Sri Lankan home-services platform connecting customers with skilled professionals across electrical, plumbing, cleaning, AC, carpentry and other services, with customer, provider and worker-facing workflows.
+A professional network and discovery platform for Sri Lanka’s blue-collar workers. Tradespeople build a public profile, show their work and find jobs, and employers search for them by trade and district. Built end to end by Savi Saluwadana.
 
 ## Users and purpose
 
-Customers, service providers, workers and operations teams.
+Tradespeople and technicians, employers and platform administrators.
 
-Home-service discovery, booking and fulfillment in Sri Lanka.
+A professional network, talent directory and job board for skilled workers in Sri Lanka.
 
 ## Capabilities
 
-- Service categories and customer booking journeys.
-- Provider and worker coordination around scheduled jobs.
-- Administrative management of services, users and operational status.
+- Public worker profiles at blu.lk/in/ with skills, qualifications and past projects.
+- A shareable Blu Card with a QR code and contact details.
+- A directory of professionals, searchable by trade and district.
+- Company pages, job listings and applications using a Blu profile.
+- Identity and qualification checks, shown separately from self-declared details.
+- Free trade tools, including quotes, invoices, warranty certificates and wire sizing.
 
 ## Workflow
 
-1. A customer discovers a service and supplies booking details.
-2. The Laravel platform records the request and its status in MySQL.
-3. Providers and workers coordinate assignment and fulfillment through their product experiences.
-4. Operations teams manage service records and follow the booking lifecycle.
+1. A worker creates a profile with their trade, district, qualifications and project photos.
+2. Blu reviews submitted identity and qualification documents and marks what has been verified.
+3. The worker shares their profile link or Blu Card, and appears in the directory.
+4. Employers register a company, publish jobs and review applicants’ profiles.
 
 ## Architecture
 
-Customer + provider experiences → Laravel API → MySQL
+Next.js web platform → Laravel API → MySQL
 
-- Customer interfaces: Service discovery and booking requests.
-- Laravel platform: Booking, provider, worker and administrative workflows.
-- MySQL: Persistent service and operational records.
+- Next.js web platform: Public profiles, directory, job listings, employer portal and trade tools.
+- Laravel API: Accounts, profiles, verification, companies, jobs and administration.
+- MySQL: Profile, company, job and verification records.
 
 ## Current scope
 
-This diagram covers the core service platform. Payment-provider availability depends on integration configuration; no specific online payment launch is claimed here.
+This summary covers the web platform. It describes the main parts of the system, not usage figures or every service it connects to.
 
 Source: https://blu.lk/
 

@@ -48,7 +48,7 @@ I am interested in how software engineering can solve operational problems acros
 | Real estate and property technology | Property discovery, tenant management, maintenance, payments and operational workflows. Examples: [Avara](https://savisaluwadana.github.io/products/avara/) and [Property Management OS](https://savisaluwadana.github.io/products/property-os/). |
 | Retail, commerce and food technology | Inventory, ordering, supplier coordination, recurring deliveries, POS and commerce agents. Examples: [FreshPick](https://savisaluwadana.github.io/products/freshpick/) and [NexusPOS](https://savisaluwadana.github.io/products/nexus-pos/). |
 | Healthcare and accessibility | Scheduling, secure patient-facing experiences, care coordination and accessible communication. Examples: [TimelyHelp](https://savisaluwadana.github.io/products/timelyhelp/) and [MediCare](https://savisaluwadana.github.io/products/medicare/). |
-| Home services and marketplaces | Service discovery, booking, worker coordination, trust and marketplace operations. Example: [Blu](https://savisaluwadana.github.io/products/blu/). |
+| Skilled trades and professional networks | Worker profiles, proof of work, verified qualifications, talent discovery and jobs. Example: [Blu](https://savisaluwadana.github.io/products/blu/). |
 | Financial technology | Transaction integrity, invoicing, reconciliation, financial workflows and dependable systems of record. Example: [Acme Accounting](https://savisaluwadana.github.io/products/acme-accounting/). |
 | Human resources and education | Employee operations, attendance, institutional workflows and learning tools. Examples: [Advance HRIS](https://savisaluwadana.github.io/products/advance-hris/) and [Academix](https://savisaluwadana.github.io/products/academix/). |
 | Events and intelligent matching | Event discovery, supplier coordination, recommendations and real-time matching. Examples: [EventOS](https://savisaluwadana.github.io/products/eventos/) and [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/). |
@@ -83,7 +83,7 @@ The [product directory](https://savisaluwadana.github.io/products/) includes 15 
 
 | Selected project | Engineering focus and scope |
 | --- | --- |
-| Travenzo | Pre-release multi-tenant business AI platform: WhatsApp agents, FastAPI gateway, Next.js dashboard, PostgreSQL, Redis, tenant MCP tools and human handover; private source. |
+| [Travrenzo](https://www.travrenzo.com/) | Pre-release multi-tenant business AI platform: WhatsApp agents, FastAPI gateway, Next.js dashboard, PostgreSQL, Redis, tenant MCP tools and human handover; private source. |
 | [Parallel](https://github.com/savisaluwadana/KiroFrankenstein) | Kiroween 2026 project: deterministic Go simulation, Next.js studio, replay, scenario branching, ledger-backed outcomes and fair human-versus-AI comparisons; synthetic simulation. |
 | [RETRACT](https://github.com/savisaluwadana/RETRACT) | Graph-native causal recovery for agents using Python and embedded Relate: stale-action blocking, repair planning, replay and verifiable recovery evidence; research preview. |
 | [NOEMA](https://github.com/savisaluwadana/Book-club) | Draft knowledge-community foundation using Next.js and Supabase: private graph capture, membership isolation, relationship proposals and deterministic discovery; not production-ready. |
@@ -91,7 +91,7 @@ The [product directory](https://savisaluwadana.github.io/products/) includes 15 
 | [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/) | Event discovery and matching, with a Go-backed architecture and reliable booking workflows; in development. |
 | [Property Management OS](https://savisaluwadana.github.io/products/property-os/) | Go backend, PostgreSQL, authenticated MCP interfaces and outbox processing. |
 | [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | Grocery commerce, recurring orders and business ordering. |
-| [Blu](https://savisaluwadana.github.io/products/blu/) | Home-services marketplace and customer, provider and worker workflows. |
+| [Blu](https://savisaluwadana.github.io/products/blu/) | Professional network and discovery platform for blue-collar workers in Sri Lanka, built end to end. |
 | [Advance HRIS](https://savisaluwadana.github.io/products/advance-hris/) | HR workflows, tenant-scoped access and offline synchronization. |
 | [Pain Intelligence Lab](https://savisaluwadana.github.io/products/pain-intelligence/) | Local research application with evidence-linked analysis; community alpha. |
 
@@ -120,6 +120,7 @@ This website is my own professional biography and portfolio. Other public profil
 - [Medium](https://medium.com/@savisaluwadana) — technical writing.
 - [DEV Community](https://dev.to/savi_saluwadana) — developer articles and discussion.
 - [daily.dev](https://daily.dev/savisaluwadana) — developer community and activity.
+- [Substack](https://savisaluwadana.substack.com/) — newsletter.
 
 ## Short professional biography and media references
 
@@ -153,7 +154,7 @@ Start with the [product directory](https://savisaluwadana.github.io/products/) f
 
 ### Where are the public profiles and source repositories?
 
-My official profiles are [GitHub](https://github.com/savisaluwadana), [LinkedIn](https://www.linkedin.com/in/savi-saluwadana-3911331b2/), [Medium](https://medium.com/@savisaluwadana), [DEV Community](https://dev.to/savi_saluwadana) and [daily.dev](https://daily.dev/savisaluwadana). Product pages link to public repository documentation when available.
+My official profiles are [GitHub](https://github.com/savisaluwadana), [LinkedIn](https://www.linkedin.com/in/savi-saluwadana-3911331b2/), [Substack](https://savisaluwadana.substack.com/), [Medium](https://medium.com/@savisaluwadana), [DEV Community](https://dev.to/savi_saluwadana) and [daily.dev](https://daily.dev/savisaluwadana). Product pages link to public repository documentation when available.
 
 ### How can I contact Savi about engineering work?
 

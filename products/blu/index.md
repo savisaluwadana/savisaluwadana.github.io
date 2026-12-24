@@ -2,39 +2,42 @@
 
 By / portfolio contribution: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/products/blu/
-Reviewed: 2026-10-04
+Reviewed: 2026-12-24
 
-A Sri Lankan home-services platform connecting customers with skilled professionals across electrical, plumbing, cleaning, AC, carpentry and other services, with customer, provider and worker-facing workflows.
+A professional network and discovery platform for Sri Lanka’s blue-collar workers. Tradespeople build a public profile, show their work and find jobs, and employers search for them by trade and district. Built end to end by Savi Saluwadana.
 
 ## Users and purpose
 
-Customers, service providers, workers and operations teams.
+Tradespeople and technicians, employers and platform administrators.
 
-Home-service discovery, booking and fulfillment in Sri Lanka.
+A professional network, talent directory and job board for skilled workers in Sri Lanka.
 
 ## Capabilities
 
-- Service categories and customer booking journeys.
-- Provider and worker coordination around scheduled jobs.
-- Administrative management of services, users and operational status.
+- Public worker profiles at blu.lk/in/ with skills, qualifications and past projects.
+- A shareable Blu Card with a QR code and contact details.
+- A directory of professionals, searchable by trade and district.
+- Company pages, job listings and applications using a Blu profile.
+- Identity and qualification checks, shown separately from self-declared details.
+- Free trade tools, including quotes, invoices, warranty certificates and wire sizing.
 
 ## Workflow
 
-1. A customer discovers a service and supplies booking details.
-2. The Laravel platform records the request and its status in MySQL.
-3. Providers and workers coordinate assignment and fulfillment through their product experiences.
-4. Operations teams manage service records and follow the booking lifecycle.
+1. A worker creates a profile with their trade, district, qualifications and project photos.
+2. Blu reviews submitted identity and qualification documents and marks what has been verified.
+3. The worker shares their profile link or Blu Card, and appears in the directory.
+4. Employers register a company, publish jobs and review applicants’ profiles.
 
 ## Architecture
 
-Customer + provider experiences → Laravel API → MySQL
+Next.js web platform → Laravel API → MySQL
 
-- Customer interfaces: Service discovery and booking requests.
-- Laravel platform: Booking, provider, worker and administrative workflows.
-- MySQL: Persistent service and operational records.
+- Next.js web platform: Public profiles, directory, job listings, employer portal and trade tools.
+- Laravel API: Accounts, profiles, verification, companies, jobs and administration.
+- MySQL: Profile, company, job and verification records.
 
 ## Current scope
 
-This diagram covers the core service platform. Payment-provider availability depends on integration configuration; no specific online payment launch is claimed here.
+This summary covers the web platform. It describes the main parts of the system, not usage figures or every service it connects to.
 
 Source: https://blu.lk/

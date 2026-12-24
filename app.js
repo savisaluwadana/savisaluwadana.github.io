@@ -19,7 +19,6 @@
     const isLight = root.dataset.theme === 'light';
     document.querySelectorAll('[data-theme-toggle]').forEach((button) => {
       button.setAttribute('aria-pressed', String(isLight));
-      button.textContent = isLight ? 'Dark' : 'Light';
     });
   };
 

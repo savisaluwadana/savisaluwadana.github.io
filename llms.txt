@@ -39,7 +39,7 @@ This is a public portfolio with product-level architecture summaries. It does no
 ## Product overview and architecture
 
 - [Avara Real Estate](https://savisaluwadana.github.io/products/avara/): Sri Lankan property discovery and intelligence, with existing transaction and host workflows.
-- [Blu.lk](https://savisaluwadana.github.io/products/blu/): Home-service discovery, booking and fulfillment in Sri Lanka.
+- [Blu.lk](https://savisaluwadana.github.io/products/blu/): A professional network, talent directory and job board for skilled workers in Sri Lanka.
 - [FreshPick / FreshOnTime](https://savisaluwadana.github.io/products/freshpick/): Food commerce, producer onboarding and scheduled recurring deliveries in Colombo.
 - [TimelyHelp.lk](https://savisaluwadana.github.io/products/timelyhelp/): Product and frontend work for practitioner discovery and consultation journeys.
 - [Property Management OS](https://savisaluwadana.github.io/products/property-os/): Multi-tenant rental operations and controlled agent-assisted work.
@@ -58,6 +58,7 @@ This is a public portfolio with product-level architecture summaries. It does no
 
 - [Medium](https://medium.com/@savisaluwadana): Long-form technical articles.
 - [daily.dev](https://daily.dev/savisaluwadana): Developer community and activity.
+- [Substack](https://savisaluwadana.substack.com): Newsletter.
 - [DEV Community](https://dev.to/savi_saluwadana): Developer articles and discussions.
 
 ## Engineering insights

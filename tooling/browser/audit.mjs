@@ -18,14 +18,9 @@ try {
       const response = await page.goto(base + route, {waitUntil:'domcontentloaded'});
       await page.locator('h1').first().waitFor();
       if(route==='/'){
-        const stack=page.locator('svg.hero-topology');
-        if(await stack.count()!==1||!await stack.isVisible())throw new Error('Expected a single visible SVG architecture');
-        const geometry=await stack.evaluate(svg=>{
-          const bounds=svg.getBoundingClientRect(), layers=[...svg.querySelectorAll('[data-stack-layer]')];
-          return {bounds:{left:bounds.left,right:bounds.right}, rows:layers.map(g=>{const r=g.getBoundingClientRect();return {top:r.top,bottom:r.bottom,left:r.left,right:r.right}}), labels:[...svg.querySelectorAll('.hero-layer-title,.hero-layer-sub')].map(n=>{const r=n.getBoundingClientRect();return {left:r.left,right:r.right,top:r.top,bottom:r.bottom}})};
-        });
-        const {bounds,rows,labels}=geometry;
-        if(rows.length!==3||labels.length!==6||rows.some((r,i)=>i>0&&r.top<rows[i-1].bottom-1)||labels.some(r=>r.left<bounds.left||r.right>bounds.right)||bounds.left<0||bounds.right>viewport.width+1)throw new Error('SVG architecture layers overlap or labels are clipped');
+        await page.locator('[data-mesh-break]').click();
+        const status=await page.locator('[data-mesh-status]').textContent();
+        if(!/delivered, \d+ rerouted, 0 lost|No route left/.test(status))throw new Error('Homepage network lost requests: '+status);
       }
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 2);
       const scan = await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();

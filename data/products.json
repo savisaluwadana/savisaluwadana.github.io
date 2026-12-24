@@ -116,71 +116,74 @@
   {
     "id": "blu",
     "name": "Blu.lk",
-    "category": "Service marketplace",
-    "type": "Home services platform",
-    "description": "A Sri Lankan home-services platform connecting customers with skilled professionals across electrical, plumbing, cleaning, AC, carpentry and other services, with customer, provider and worker-facing workflows.",
-    "architecture": "Customer + provider experiences → Laravel API → MySQL",
+    "category": "Professional network",
+    "type": "Professional network and talent discovery",
+    "description": "A professional network and discovery platform for Sri Lanka’s blue-collar workers. Tradespeople build a public profile, show their work and find jobs, and employers search for them by trade and district. Built end to end by Savi Saluwadana.",
+    "architecture": "Next.js web platform → Laravel API → MySQL",
     "tags": [
-      "Flutter",
+      "Next.js",
       "Laravel",
       "MySQL",
-      "Bookings",
-      "Providers",
-      "Service operations"
+      "Professional network",
+      "Talent discovery",
+      "Digital identity"
     ],
-    "footer": "The product problem is trust plus operations: service discovery, scheduling, pricing, status, worker assignment and fulfillment all need to remain visible and manageable.",
+    "footer": "Skilled workers rarely have a CV that shows what they can do. Blu gives them a public profile with proof of work, and gives employers a way to find them.",
     "href": "https://blu.lk/",
     "linkLabel": "Visit Blu.lk ↗",
     "classes": "project-card project-card--product",
-    "users": "Customers, service providers, workers and operations teams.",
-    "scope": "Home-service discovery, booking and fulfillment in Sri Lanka.",
+    "users": "Tradespeople and technicians, employers and platform administrators.",
+    "scope": "A professional network, talent directory and job board for skilled workers in Sri Lanka.",
     "features": [
-      "Service categories and customer booking journeys.",
-      "Provider and worker coordination around scheduled jobs.",
-      "Administrative management of services, users and operational status."
+      "Public worker profiles at blu.lk/in/ with skills, qualifications and past projects.",
+      "A shareable Blu Card with a QR code and contact details.",
+      "A directory of professionals, searchable by trade and district.",
+      "Company pages, job listings and applications using a Blu profile.",
+      "Identity and qualification checks, shown separately from self-declared details.",
+      "Free trade tools, including quotes, invoices, warranty certificates and wire sizing."
     ],
     "workflow": [
-      "A customer discovers a service and supplies booking details.",
-      "The Laravel platform records the request and its status in MySQL.",
-      "Providers and workers coordinate assignment and fulfillment through their product experiences.",
-      "Operations teams manage service records and follow the booking lifecycle."
+      "A worker creates a profile with their trade, district, qualifications and project photos.",
+      "Blu reviews submitted identity and qualification documents and marks what has been verified.",
+      "The worker shares their profile link or Blu Card, and appears in the directory.",
+      "Employers register a company, publish jobs and review applicants’ profiles."
     ],
-    "boundary": "This diagram covers the core service platform. Payment-provider availability depends on integration configuration; no specific online payment launch is claimed here.",
+    "boundary": "This summary covers the web platform. It describes the main parts of the system, not usage figures or every service it connects to.",
     "rows": [
       [
         [
-          "customer",
-          "Customer experience",
-          "Web / mobile"
+          "worker",
+          "Worker profiles",
+          "Next.js / Blu Card"
         ],
         [
-          "provider",
-          "Provider operations",
-          "Provider / worker apps"
+          "employer",
+          "Employer portal",
+          "Next.js / jobs"
         ]
       ],
       [
         [
           "api",
-          "Service platform",
-          "Laravel / authenticated APIs"
+          "Blu platform",
+          "Laravel / authenticated API"
         ]
       ],
       [
         [
           "db",
-          "Service data",
+          "Network data",
           "MySQL"
         ]
       ]
     ],
     "edges": [
       [
-        "customer",
+        "worker",
         "api"
       ],
       [
-        "provider",
+        "employer",
         "api"
       ],
       [
@@ -190,19 +193,19 @@
     ],
     "components": [
       [
-        "Customer interfaces",
-        "Service discovery and booking requests."
+        "Next.js web platform",
+        "Public profiles, directory, job listings, employer portal and trade tools."
       ],
       [
-        "Laravel platform",
-        "Booking, provider, worker and administrative workflows."
+        "Laravel API",
+        "Accounts, profiles, verification, companies, jobs and administration."
       ],
       [
         "MySQL",
-        "Persistent service and operational records."
+        "Profile, company, job and verification records."
       ]
     ],
-    "reviewed": "2026-10-04",
+    "reviewed": "2026-12-24",
     "source": "https://blu.lk/"
   },
   {
