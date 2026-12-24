@@ -111,7 +111,7 @@
 .portfolio-faq p{margin:0 0 12px;max-width:70ch;color:var(--ink-soft);font-size:.95rem}
 .portfolio-faq .text-link{display:inline-block;margin-bottom:18px}
 @media(max-width:850px){.editorial-experiments--row{grid-template-columns:1fr;gap:12px}}
-@media(max-width:600px){.engineering-portfolio .section{padding:3.25rem 0}.engineering-portfolio .hero-console{display:none}}
+@media(max-width:600px){.engineering-portfolio .section{padding:3.25rem 0}}
 @media(hover:none){.editorial-command kbd{display:none}}
 .engineering-portfolio .study-case-id{white-space:nowrap}
 .open-source-feature{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px 40px;align-items:center;margin-bottom:18px;padding:28px 26px;border:1px solid var(--signal);border-radius:16px;background:var(--signal-soft)}
