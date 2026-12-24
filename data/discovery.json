@@ -105,7 +105,7 @@
             },
             {
               "type": "p",
-              "text": "My previous internship at WSO2 concluded in November 2026. It is past experience, not my current employment. This website is my independent professional portfolio and does not list a current employer."
+              "text": "I interned at WSO2 until November 2026. I’ve also worked on [OpenRiti](https://openriti.dev), formerly OpenChoreo, across development, technical content and community. It is an open-source internal developer platform for Kubernetes and a CNCF Sandbox project."
             },
             {
               "type": "p",
@@ -119,7 +119,7 @@
           "blocks": [
             {
               "type": "p",
-              "text": "My academic background is in software engineering. My degree completion should be verified with the issuing institutions."
+              "text": "I’m studying software engineering and will complete my degree in 2027."
             },
             {
               "type": "table",
@@ -130,7 +130,7 @@
               "rows": [
                 [
                   "BEng (Hons) Software Engineering",
-                  "Undergraduate studies through Informatics Institute of Technology (IIT Sri Lanka) and the University of Westminster; degree award is not claimed here."
+                  "In progress, completing in 2027. Informatics Institute of Technology (IIT Sri Lanka) and the University of Westminster."
                 ]
               ]
             }
@@ -454,12 +454,12 @@
             {
               "type": "qa",
               "question": "What is Savi Saluwadana's current professional focus?",
-              "answer": "System architecture, backend engineering, mobile and full-stack development, distributed systems, cloud-native platforms and agentic AI. His WSO2 internship ended in November 2026; this portfolio does not identify a current employer."
+              "answer": "System architecture, backend engineering, mobile and full-stack development, distributed systems, cloud-native platforms and agentic AI. He interned at WSO2 until November 2026 and is completing his degree in 2027."
             },
             {
               "type": "qa",
               "question": "What is his educational background?",
-              "answer": "He is pursuing undergraduate software engineering studies through IIT Sri Lanka and the University of Westminster. See [education and technical qualifications](/about/#education) for precise status."
+              "answer": "He is studying for a BEng (Hons) in Software Engineering through IIT Sri Lanka and the University of Westminster, completing in 2027."
             },
             {
               "type": "qa",
@@ -484,7 +484,7 @@
           ]
         }
       ],
-      "reviewed": "2026-11-24"
+      "reviewed": "2026-12-24"
     },
     {
       "path": "/engineering/",
