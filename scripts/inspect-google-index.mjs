@@ -20,7 +20,7 @@ if(process.argv.includes('--self-test')){
 }
 const xml=await readFile(new URL('../sitemap.xml',import.meta.url),'utf8');
 const all=[...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
-const priority=['','about/','products/','engineering/','engineering/agentic-systems/','insights/','lab/','projects/saelior/','projects/eventmesh/'].map(p=>site+p);
+const priority=['','about/','products/','engineering/','engineering/agentic-systems/','insights/','lab/','projects/travrenzo/','projects/parallel/','products/blu/','projects/saelior/','projects/eventmesh/'].map(p=>site+p);
 const urls=[...new Set([...priority.filter(u=>all.includes(u)),...all])];
 if(urls.length>100||urls.some(u=>new URL(u).origin!==new URL(site).origin))throw Error('Invalid sitemap');
 if(process.argv.includes('--dry-run')){console.log('Inspection targets (no API calls): '+urls.length+'\n'+urls.join('\n'));process.exit(0);}

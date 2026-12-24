@@ -50,3 +50,7 @@ Featured development projects [Saelior](https://savisaluwadana.github.io/project
 ## Interactive engineering lab
 
 Open [the engineering lab](https://savisaluwadana.github.io/lab/) for deterministic models of retry idempotency, concurrent booking and agent authorization. Run `node --test lab/models.test.mjs` to reproduce model tests. These are simplified simulations, not production benchmarks.
+
+## Preview cards and fonts
+
+Every inner page has a 1200×630 preview card in `docs/cards/`, drawn by `scripts/build-social-cards.mjs` (requires Playwright). After adding a page or changing a heading, run the discovery build, the card script, then the discovery build again. Inter and JetBrains Mono are served from `fonts/` under the SIL Open Font License.

@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -72,8 +73,8 @@ const featured = [
   { id: 'property-os', stack: 'Go / PostgreSQL / MCP', question: 'Who authorizes an agent’s request?', answer: 'Property Management OS routes MCP tool calls through the same authenticated Go API as the web app. The API owns the permission check and the database write.' }
 ].map(study => ({ ...study, product: products.find(p => p.id === study.id) }));
 
-const pageTitle = 'Savi Saluwadana | Software Engineer & Agentic AI';
-const pageDescription = 'Software engineer in Sri Lanka exploring platform engineering, DevOps, distributed systems and agentic AI. Explore projects and technical articles.';
+const pageTitle = 'Savi Saluwadana | Backend & AI Agent Software Engineer';
+const pageDescription = 'Software engineer in Sri Lanka building Go backends and safe AI agents. See Blu.lk, Travrenzo and Parallel, plus articles on agents and system design.';
 const homeUpdated = '2026-12-24';
 const selectedList = {
   '@type': 'ItemList', '@id': base + '/#work', name: 'Selected work',
@@ -147,8 +148,8 @@ function diagram(p) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="diagram-title diagram-description" font-family="Inter, ui-sans-serif, system-ui, sans-serif"><title id="diagram-title">${esc(p.name)} architecture</title><desc id="diagram-description">${esc(p.edges.map(([a, b]) => `${positions.get(a).node[1]} connects to ${positions.get(b).node[1]}`).join('. ') + '.')}</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="var(--diagram-accent, #38bdf8)"/></marker></defs><g stroke="var(--diagram-accent, #38bdf8)" stroke-width="1.8" fill="none" marker-end="url(#arrow)">${lines}</g>${nodes}</svg>`;
 }
 
-const fontLink = `<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">`;
-const headAssets = `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>${fontLink}<script>try{const t=localStorage.getItem('theme');if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light';}catch{}</script>`;
+const fontLink = `<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>`;
+const headAssets = `${fontLink}<script>try{const t=localStorage.getItem('theme');if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light';}catch{}</script>`;
 // One header and footer for every page; the loop at the end of this file writes them into each document.
 const navItems = [['/products/', 'Projects', ['/products/', '/projects/']], ['/insights/', 'Writing', ['/insights/']], ['/lab/', 'Lab', ['/lab/']], ['/about/', 'About', ['/about/']], ['/contact.html', 'Contact', ['/contact.html']]];
 const headerFor = route => `<header class="site-header" data-header><div class="shell nav-shell"><a class="wordmark" href="/">Savi Saluwadana</a><button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav" data-menu-button><span></span><span></span></button><nav class="nav-links" id="primary-nav" aria-label="Primary navigation" data-nav>${navItems.map(([href, label, prefixes]) => `<a href="${href}"${prefixes.some(prefix => route.startsWith(prefix)) ? ` aria-current="${route === href ? 'page' : 'true'}"` : ''}>${label}</a>`).join('')}<button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme" aria-pressed="false"></button></nav></div></header>`;
@@ -230,13 +231,21 @@ await write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="ht
 const paths = ['/', '/contact.html', ...entryPaths, ...products.map(p => `/products/${p.id}/`)];
 await write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map(p => `  <url><loc>${base}${p}</loc><lastmod>${p === '/' ? homeUpdated : (insightPages.find(i => i.path === p)?.reviewed || references.find(r => r.path === p)?.reviewed || products.find(item => '/products/' + item.id + '/' === p)?.reviewed || updated)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 await write('sitemap.txt', paths.map(p => base + p).join('\n') + '\n');
+const cardName = route => route.replace(/^\/|\/$|\.html$/g, '').replaceAll('/', '-');
 // Static article pages also inherit the canonical identity when the profile changes.
 for (const route of paths) {
   const filename = route.slice(1) + (route.endsWith('/') ? 'index.html' : '');
   const html = await readFile(path.join(root, filename), 'utf8');
-  const updatedHtml = html
+  // Preview cards are drawn by scripts/build-social-cards.mjs.
+  const card = `docs/cards/${cardName(route)}.png`;
+  const hasCard = route !== '/' && existsSync(path.join(root, card));
+  const social = source => hasCard ? source
+    .replace(/((?:og|twitter):image" content=")[^"]*/g, `$1${base}/${card}`)
+    .replace('name="twitter:card" content="summary"', 'name="twitter:card" content="summary_large_image"') : source;
+  const updatedHtml = social(html)
     .replace(/<header class="site-header"[\s\S]*?<\/header>/, () => headerFor(route))
     .replace(/<footer class="site-footer"[\s\S]*?<\/footer>/, () => footer)
+    .replace(/<link rel="preconnect" href="https:\/\/fonts\.[^>]*>\s*/g, '')
     .replace(/<link href="https:\/\/fonts\.googleapis\.com\/css2[^>]*>/, () => fontLink)
     .replace(/(name="theme-color" content=")#(?:111111|0b1615)/g, '$1#000000')
     .replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (tag, json) => {

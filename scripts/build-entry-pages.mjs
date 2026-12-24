@@ -65,18 +65,25 @@ export async function buildEntryPages({ root, base, updated, schemaModified, pro
     throw new Error(`Unknown reference block: ${block.type}`);
   };
   const directory = {
-    path: '/products/', title: 'Projects by Industry & Architecture | Savi Saluwadana',
-    heading: 'Projects by industry.', label: 'Directory / Products & architecture',
+    path: '/products/', reviewed: '2026-12-24', title: 'Projects by Industry & Architecture | Savi Saluwadana',
+    heading: 'Projects', label: 'Products and architecture',
     description: `Explore ${products.length} software project overviews across ${content.groups.length} industry categories, including architecture decisions, source references and contribution boundaries.`,
-    intro: 'Explore projects by the industry and business problem they serve. Each overview documents its users, workflow, architecture, source references and current scope.',
-    sections: [{"id":"featured-development","title":"Featured development projects","blocks":[{"type":"p","text":"Two active development projects have dedicated architecture and scope summaries. They are separate from the documented product directory below."},{"type":"list","items":["[Saelior](/projects/saelior/) — agentic business operating platform in development.","[EventMesh](/projects/eventmesh/) — event discovery and matching software in development."]}]}, ...content.groups.map(group => ({
+    intro: 'The main projects first, then everything else by industry. Each page covers who it is for, how it works and how it is built.',
+    sections: [{ id: 'featured-development', title: 'Main projects', blocks: [{ type: 'table', headers: ['Project', 'What it is'], rows: [
+      ['[Blu.lk](/products/blu/)', 'A professional network where blue-collar workers get discovered and find jobs. Live.'],
+      ['[Travrenzo](/projects/travrenzo/)', 'WhatsApp AI agents for businesses, with handover to staff. Pre-release pilot.'],
+      ['[Parallel](/projects/parallel/)', 'A business simulation you can rewind, fork and play against an AI manager. Public source.'],
+      ['[Saelior](/projects/saelior/)', 'A platform where teams and AI agents share work and people review it. In development.'],
+      ['[FreshPick](/products/freshpick/)', 'Groceries on repeat for Colombo, with scheduled deliveries. Public source.'],
+      ['[EventMesh](/projects/eventmesh/)', 'Event discovery and bookings on a Go backend. Local pilot.']
+    ] }] }, ...content.groups.map(group => ({
       id: group.id, title: group.title,
       blocks: [{ type: 'p', text: group.description }, { type: 'table', headers: ['Product', 'Purpose and architecture'], rows: group.products.map(id => {
         const p = productById.get(id);
         return [`[${p.name}](/products/${p.id}/)`, `${p.scope} ${p.architecture}`];
       }) }]
-    }))].concat({ id: 'scope', title: 'Read each product in context', blocks: [
-      { type: 'p', text: 'This directory covers products I’ve built and worked on, including development projects, prototypes and frontend contributions. A listed product is not a claim that every capability is commercially deployed. Each product page states the documented boundary.' },
+    }))].concat({ id: 'scope', title: 'About this list', blocks: [
+      { type: 'p', text: 'These are products I’ve built or worked on, from live sites to prototypes. Each page says what works today and what is still in progress.' },
       { type: 'p', text: 'Read the [architecture reference](/engineering/) to compare agent permissions, desktop data, tenant isolation and transaction workflows. Visit [About Savi](/about/) for engineering focus and public profile links.' }
     ] })
   };
@@ -107,6 +114,7 @@ export async function buildEntryPages({ root, base, updated, schemaModified, pro
     else {
       const citations = page.sections.flatMap(s => s.blocks.filter(b => b.type === 'list').flatMap(b => b.items)).map(s => s.match(/\]\((https:[^)]+)\)/)?.[1]).filter(Boolean);
       pageNode.mainEntity = { '@id': `${canonical}#reference` };
+      if (page.path.startsWith('/projects/')) graph.push({ '@type': 'SoftwareApplication', '@id': `${canonical}#software`, name: page.name, url: canonical, description: page.description, applicationCategory: 'BusinessApplication', contributor: { '@id': person['@id'] }, mainEntityOfPage: { '@id': pageNode['@id'] }, ...(page.external ? { sameAs: [page.external.url] } : {}) });
       graph.push({ '@type': 'CreativeWork', '@id': `${canonical}#reference`, name: page.heading, url: canonical, description: page.description, author: { '@id': person['@id'] }, inLanguage: 'en', dateModified: reviewedSchema, citation: citations });
     }
     const md = `# ${page.heading}\n\n${page.intro}\n\nBy: Savi Saluwadana\nCanonical page: ${canonical}\nReviewed: ${reviewed}\n\n${page.sections.map(section => `## ${section.title}\n\n${section.blocks.map(blockMarkdown).join('\n\n')}`).join('\n\n')}\n`;
@@ -134,9 +142,9 @@ ${isSource ? '  <link rel="alternate" type="application/json" href="/public-work
   <a class="skip-link" href="#main">Skip to content</a>${header}
   <main class="product-page" id="main"><div class="shell">
     <nav class="product-breadcrumb" aria-label="Breadcrumb">${crumbs.map((crumb, i) => `${i ? '<span aria-hidden="true">/</span>' : ''}${i === crumbs.length - 1 ? `<span aria-current="page">${esc(crumb.name)}</span>` : `<a href="${esc(new URL(crumb.item).pathname)}">${esc(crumb.name)}</a>`}`).join('')}</nav>
-    <div class="product-header${isProfile ? ' profile-header' : ''}">${isProfile ? '<img src="https://avatars.githubusercontent.com/u/82082138?v=4&amp;s=460" alt="Savi Saluwadana" width="168" height="168"><div>' : ''}<p class="section-index">${esc(page.label)}</p><h1>${esc(page.heading)}</h1><p>${esc(page.intro)}</p><p class="product-source">${isProfile ? 'Software &amp; product engineer · Sri Lanka' : 'By Savi Saluwadana'} · Reviewed <time datetime="${reviewed}">${new Date(reviewed + 'T00:00:00Z').toLocaleDateString('en-GB', {day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</time></p><div class="project-links"><a class="text-link" href="/contact.html">Contact Savi</a><a class="text-link" href="${page.path}index.md">Markdown reference</a></div>${isProfile ? '</div>' : ''}</div>
+    <div class="product-header${isProfile ? ' profile-header' : ''}">${isProfile ? '<img src="https://avatars.githubusercontent.com/u/82082138?v=4&amp;s=460" alt="Savi Saluwadana" width="168" height="168"><div>' : ''}<p class="section-index">${esc(page.label)}</p><h1>${esc(page.heading)}</h1><p>${esc(page.intro)}</p><p class="product-source">${isProfile ? 'Software engineer · Sri Lanka' : 'By Savi Saluwadana'} · Reviewed <time datetime="${reviewed}">${new Date(reviewed + 'T00:00:00Z').toLocaleDateString('en-GB', {day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</time></p><div class="project-links">${page.external ? `<a class="btn btn--primary" href="${esc(page.external.url)}">${esc(page.external.label)}</a>` : ''}<a class="text-link" href="/contact.html">Contact Savi</a><a class="text-link" href="${page.path}index.md">Markdown reference</a></div>${isProfile ? '</div>' : ''}</div>
     <nav class="product-nav" aria-label="Page sections">${page.sections.map(section => `<a href="#${esc(section.id)}">${esc(section.title)}</a>`).join('')}</nav>
-    <div class="product-content${page.path === '/products/' ? ' project-directory' : ''}">${page.sections.map(section => `<section class="product-section" id="${esc(section.id)}" aria-labelledby="${esc(section.id)}-title"><h2 id="${esc(section.id)}-title">${esc(section.title)}</h2>${section.blocks.map(block => isProfile && ['engineering-focus', 'industries'].includes(section.id) && block.type === 'table' ? `<div class="profile-card-grid">${block.rows.map(([title, body]) => `<article class="profile-interest-card"><h3>${inline(title)}</h3><p>${inline(body)}</p></article>`).join('')}</div>` : blockHtml(block)).join('')}</section>`).join('\n')}</div>
+    <div class="product-content${page.path === '/products/' ? ' project-directory' : ''}">${page.sections.map(section => `<section class="product-section" id="${esc(section.id)}" aria-labelledby="${esc(section.id)}-title"><h2 id="${esc(section.id)}-title">${esc(section.title)}</h2>${section.blocks.map(block => (isProfile ? section.id === 'engineering-focus' : isDirectory && section.id === 'featured-development') && block.type === 'table' ? `<div class="profile-card-grid">${block.rows.map(([title, body]) => `<article class="profile-interest-card"><h3>${inline(title)}</h3><p>${inline(body)}</p></article>`).join('')}</div>` : blockHtml(block)).join('')}</section>`).join('\n')}</div>
   </div></main>${footer}<script src="/app.js" defer></script>${page.lab ? '<script type="module" src="/lab/ui.mjs"></script>' : ''}
 </body></html>\n`);
   }

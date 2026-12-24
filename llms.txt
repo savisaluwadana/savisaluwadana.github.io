@@ -1,6 +1,6 @@
 # Savi Saluwadana
 
-> Savi Saluwadana is a software engineer based in Sri Lanka interested in system architecture, backend and mobile development, distributed systems, cloud-native platforms and agentic AI. His portfolio explores software products across industries, technical writing and engineering experiments.
+> Savi Saluwadana is a software engineer in Sri Lanka who builds backend systems, multi-tenant products and tools that AI agents can use safely, mostly in Go, TypeScript and Rust. Projects include Blu.lk, a professional network for blue-collar workers, Travrenzo, WhatsApp AI agents for businesses, and Parallel, an open-source business simulation.
 
 This is a public portfolio with product-level architecture summaries. It does not claim that every project is commercially deployed or production-certified.
 
@@ -21,7 +21,7 @@ This is a public portfolio with product-level architecture summaries. It does no
 
 - [Product directory](https://savisaluwadana.github.io/products/): Explore 15 software project overviews across 10 industry categories, including architecture decisions, source references and contribution boundaries.
 - [Product directory in Markdown](https://savisaluwadana.github.io/products/index.md): Text equivalent of the same reference.
-- [About Savi Saluwadana](https://savisaluwadana.github.io/about/): Explore Savi Saluwadana's interests in system architecture, mobile and backend engineering, agentic AI, industry software, research and projects.
+- [About Savi Saluwadana](https://savisaluwadana.github.io/about/): Savi Saluwadana is a software engineer in Sri Lanka. Read about the products built, engineering strengths, experience, education and writing.
 - [About Savi Saluwadana in Markdown](https://savisaluwadana.github.io/about/index.md): Text equivalent of the same reference.
 - [Architecture reference](https://savisaluwadana.github.io/engineering/): Inspect project architecture decisions on APIs, data authority, local-first workflows, tenancy and transactions in Savi Saluwadana's software.
 - [Architecture reference in Markdown](https://savisaluwadana.github.io/engineering/index.md): Text equivalent of the same reference.
@@ -29,6 +29,10 @@ This is a public portfolio with product-level architecture summaries. It does no
 - [Agentic systems architecture in Markdown](https://savisaluwadana.github.io/engineering/agentic-systems/index.md): Text equivalent of the same reference.
 - [Public repositories and design notes](https://savisaluwadana.github.io/open-source/): Inspect public software repositories, licensing status, local setup, architecture, design trade-offs and unfinished work.
 - [Public repositories and design notes in Markdown](https://savisaluwadana.github.io/open-source/index.md): Text equivalent of the same reference.
+- [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/): Travrenzo is a customer platform for businesses: WhatsApp AI agents that answer enquiries, qualify leads and hand over to staff. In pre-release pilot.
+- [Travrenzo in Markdown](https://savisaluwadana.github.io/projects/travrenzo/index.md): Text equivalent of the same reference.
+- [Parallel](https://savisaluwadana.github.io/projects/parallel/): Parallel is an open-source business simulation in Go and Next.js. Run a shop in a Black Friday crisis, rewind, fork and compete with an AI manager.
+- [Parallel in Markdown](https://savisaluwadana.github.io/projects/parallel/index.md): Text equivalent of the same reference.
 - [Saelior](https://savisaluwadana.github.io/projects/saelior/): Explore Saelior, an agentic business platform in development, with department workflows, tool access and human oversight.
 - [Saelior in Markdown](https://savisaluwadana.github.io/projects/saelior/index.md): Text equivalent of the same reference.
 - [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/): Explore EventMesh, an event discovery and matching project with a Go backend, web interface and transaction-aware booking architecture.

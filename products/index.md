@@ -1,17 +1,21 @@
-# Projects by industry.
+# Projects
 
-Explore projects by the industry and business problem they serve. Each overview documents its users, workflow, architecture, source references and current scope.
+The main projects first, then everything else by industry. Each page covers who it is for, how it works and how it is built.
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/products/
-Reviewed: 2026-11-12
+Reviewed: 2026-12-24
 
-## Featured development projects
+## Main projects
 
-Two active development projects have dedicated architecture and scope summaries. They are separate from the documented product directory below.
-
-- [Saelior](https://savisaluwadana.github.io/projects/saelior/) — agentic business operating platform in development.
-- [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/) — event discovery and matching software in development.
+| Project | What it is |
+| --- | --- |
+| [Blu.lk](https://savisaluwadana.github.io/products/blu/) | A professional network where blue-collar workers get discovered and find jobs. Live. |
+| [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/) | WhatsApp AI agents for businesses, with handover to staff. Pre-release pilot. |
+| [Parallel](https://savisaluwadana.github.io/projects/parallel/) | A business simulation you can rewind, fork and play against an AI manager. Public source. |
+| [Saelior](https://savisaluwadana.github.io/projects/saelior/) | A platform where teams and AI agents share work and people review it. In development. |
+| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | Groceries on repeat for Colombo, with scheduled deliveries. Public source. |
+| [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/) | Event discovery and bookings on a Go backend. Local pilot. |
 
 ## Real estate & property
 
@@ -98,8 +102,8 @@ Developer publishing and evidence-led research software.
 | [RapidReach](https://savisaluwadana.github.io/products/rapidreach/) | Developer publishing and tool discovery with a small CMS. Next.js → MongoDB → object storage |
 | [Pain Intelligence Lab](https://savisaluwadana.github.io/products/pain-intelligence/) | Local research software for exploring repeated needs and evidence-backed project ideas. Next.js dashboard → Rust API → PostgreSQL; separate desktop app |
 
-## Read each product in context
+## About this list
 
-This directory covers products I’ve built and worked on, including development projects, prototypes and frontend contributions. A listed product is not a claim that every capability is commercially deployed. Each product page states the documented boundary.
+These are products I’ve built or worked on, from live sites to prototypes. Each page says what works today and what is still in progress.
 
 Read the [architecture reference](https://savisaluwadana.github.io/engineering/) to compare agent permissions, desktop data, tenant isolation and transaction workflows. Visit [About Savi](https://savisaluwadana.github.io/about/) for engineering focus and public profile links.

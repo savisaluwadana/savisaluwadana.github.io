@@ -5,6 +5,8 @@ https://savisaluwadana.github.io/about/
 https://savisaluwadana.github.io/engineering/
 https://savisaluwadana.github.io/engineering/agentic-systems/
 https://savisaluwadana.github.io/open-source/
+https://savisaluwadana.github.io/projects/travrenzo/
+https://savisaluwadana.github.io/projects/parallel/
 https://savisaluwadana.github.io/projects/saelior/
 https://savisaluwadana.github.io/projects/eventmesh/
 https://savisaluwadana.github.io/lab/

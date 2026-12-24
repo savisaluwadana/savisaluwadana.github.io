@@ -43,6 +43,9 @@ for (const [file, html] of cache) {
   assert.ok(description && !descriptions.has(description), `${file}: missing/duplicate description`);
   descriptions.add(description);
   assert.ok(html.includes('rel="alternate" type="application/atom+xml" href="/feed.xml"'), `${file}: missing feed discovery link`);
+  const card = html.match(/property="og:image" content="([^"]+)"/)?.[1];
+  assert.ok(card?.startsWith(origin + '/docs/') && (await stat(path.join(root, new URL(card).pathname))).isFile(), `${file}: preview card missing; run scripts/build-social-cards.mjs`);
+  assert.ok(!html.includes('fonts.googleapis.com'), `${file}: fonts must be self-hosted`);
   const outgoing = new Set();
   adjacency.set(file, outgoing);
   const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
@@ -108,7 +111,7 @@ for (const route of entryPaths) {
   assert.ok(md.includes(`${origin}${route}`), `${route}: Markdown canonical missing`);
   assert.ok((await readFile(path.join(root, 'llms.txt'), 'utf8')).includes(`${origin}${route}`), `${route}: missing from agent discovery index`);
 }
-for (const route of ['/projects/saelior/', '/projects/eventmesh/']) {
+for (const route of ['/projects/travrenzo/', '/projects/parallel/', '/projects/saelior/', '/projects/eventmesh/']) {
   assert.ok(home.includes('href="' + route + '"'), 'Missing homepage project profile: ' + route);
   assert.ok(directory.includes('href="' + route + '"'), 'Missing project directory link: ' + route);
   assert.ok(cache.get('about/index.html').includes('href="' + route + '"'), 'Missing biography project link: ' + route);
