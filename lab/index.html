@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0a0e14">
+  <meta name="color-scheme" content="dark light"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
   <meta name="author" content="Savi Saluwadana">
   <title>Interactive Engineering Lab | Savi Saluwadana</title><meta name="description" content="Run interactive models of idempotent retries, concurrent reservations and agent authorization. Inspect invariants, traces and limitations.">
   <link rel="canonical" href="https://savisaluwadana.github.io/lab/"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"><script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light';}catch{}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"><script>try{const t=localStorage.getItem('theme');if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light';}catch{}</script>
   <link rel="stylesheet" href="/base-styles.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/product-details.css">
   <link rel="describedby" type="text/plain" href="/llms.txt"><link rel="alternate" type="text/markdown" href="https://savisaluwadana.github.io/lab/index.md" title="Engineering laboratory in Markdown">
   <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="Savi Saluwadana — Engineering &amp; products">
@@ -45,6 +45,15 @@
           "@id": "https://savisaluwadana.github.io/open-source/#page"
         },
         {
+          "@id": "https://savisaluwadana.github.io/projects/saelior/#page"
+        },
+        {
+          "@id": "https://savisaluwadana.github.io/projects/eventmesh/#page"
+        },
+        {
+          "@id": "https://savisaluwadana.github.io/lab/#page"
+        },
+        {
           "@id": "https://savisaluwadana.github.io/insights/#page"
         },
         {
@@ -63,13 +72,19 @@
           "@id": "https://savisaluwadana.github.io/insights/postgres-multitenancy-boundaries/#page"
         },
         {
-          "@id": "https://savisaluwadana.github.io/projects/saelior/#page"
+          "@id": "https://savisaluwadana.github.io/insights/offline-first-sync/#page"
         },
         {
-          "@id": "https://savisaluwadana.github.io/projects/eventmesh/#page"
+          "@id": "https://savisaluwadana.github.io/insights/concurrent-booking/#page"
         },
         {
-          "@id": "https://savisaluwadana.github.io/lab/#page"
+          "@id": "https://savisaluwadana.github.io/insights/ai-agent-harness-architecture/#page"
+        },
+        {
+          "@id": "https://savisaluwadana.github.io/insights/bounded-agent-loop/#page"
+        },
+        {
+          "@id": "https://savisaluwadana.github.io/insights/agent-evaluation-observability/#page"
         }
       ]
     },
@@ -183,11 +198,11 @@
   <main class="product-page" id="main"><div class="shell">
     <nav class="product-breadcrumb" aria-label="Breadcrumb"><a href="/">Savi Saluwadana</a><span aria-hidden="true">/</span><span aria-current="page">Engineering Lab</span></nav>
     <div class="product-header"><p class="section-index">Engineering / Reproducible models</p><h1>Engineering laboratory</h1><p>Explore three small, deterministic software engineering models. Change inputs, compare unsafe and protected designs, and inspect the resulting decisions. These are educational simulations, not production benchmarks or measured service performance.</p><p class="product-source">By Savi Saluwadana · Reviewed <time datetime="2026-11-24">24 November 2026</time></p><div class="project-links"><a class="text-link" href="/contact.html">Contact Savi</a><a class="text-link" href="/lab/index.md">Markdown reference</a></div></div>
+    
     <nav class="product-nav" aria-label="Page sections"><a href="#retries">01 / Idempotent retry and duplicate delivery</a><a href="#reservations">02 / Concurrent reservation capacity</a><a href="#permissions">03 / Agent authorization and human approval</a><a href="#reproduce">Reproduce and extend</a></nav>
     <div class="product-content"><section class="product-section" id="retries" aria-labelledby="retries-title"><h2 id="retries-title">01 / Idempotent retry and duplicate delivery</h2><p>At-least-once delivery may send the same request more than once. Compare a handler that applies every request with one that remembers processed request identities. The invariant is exactly one side effect per unique request.</p><p>Try five requests with two retries. With deduplication, 15 deliveries produce five effects and ten suppressed replays. Without it, 15 effects are applied.</p><form class="lab-control" data-lab-model="retry"><div class="lab-fields"><label>Unique requests <input name="requests" type="number" min="1" max="20" value="5" required></label><label>Extra delivery attempts <input name="retries" type="number" min="0" max="5" value="2" required></label><label class="lab-check"><input type="checkbox" name="deduplicate" checked> Enforce idempotency</label></div><button class="lab-run" type="submit">Run retry model</button><p class="lab-output" data-lab-output role="status">Enable JavaScript to run the model.</p><details><summary>Execution trace</summary><pre data-lab-trace></pre></details></form><p>The model uses an in-memory set, not an atomic database transaction. Production code must address persistence, transaction boundaries, concurrent claims and the retention lifetime of idempotency keys. Read <a href="/insights/durable-agentic-workflows/">durable agentic workflows</a>.</p></section>
 <section class="product-section" id="reservations" aria-labelledby="reservations-title"><h2 id="reservations-title">02 / Concurrent reservation capacity</h2><p>A check-then-write race can occur when all contenders read the same available capacity before any update becomes visible. Compare that deliberately unsafe schedule with serialized capacity checks and writes. The invariant is that accepted reservations never exceed capacity.</p><p>Try three seats and eight contenders. The unsafe schedule accepts eight and oversells by five; the serialized model accepts three and rejects five.</p><form class="lab-control" data-lab-model="booking"><div class="lab-fields"><label>Available seats <input name="capacity" type="number" min="1" max="10" value="3" required></label><label>Concurrent contenders <input name="contenders" type="number" min="1" max="30" value="8" required></label><label class="lab-check"><input type="checkbox" name="serialized" checked> Serialize capacity check and write</label></div><button class="lab-run" type="submit">Run reservation model</button><p class="lab-output" data-lab-output role="status">Enable JavaScript to run the model.</p><details><summary>Decision trace</summary><pre data-lab-trace></pre></details></form><p>This is an abstract worst-case interleaving, not a concurrent database benchmark. Real implementations need transactional locking or conditional writes, retry handling and isolation testing. See <a href="/projects/eventmesh/">EventMesh</a> for related architectural concerns.</p></section>
 <section class="product-section" id="permissions" aria-labelledby="permissions-title"><h2 id="permissions-title">03 / Agent authorization and human approval</h2><p>An agent request must be authorized by application policy, not by the model&#39;s intention. In this simplified policy, viewers can read, operators can read and write, and admins can also transfer after human approval. Cross-tenant operations are always denied.</p><p>Try an admin transfer with and without approval, or any cross-tenant action. The decision trace exposes each policy check; all checks must pass.</p><form class="lab-control" data-lab-model="agent"><div class="lab-fields"><label>Application role <select name="role"><option>viewer</option><option>operator</option><option>admin</option></select></label><label>Requested action <select name="action"><option>read</option><option>write</option><option>transfer</option></select></label><label class="lab-check"><input type="checkbox" name="sameTenant" checked> Same tenant</label><label class="lab-check"><input type="checkbox" name="approved"> Human approved</label></div><button class="lab-run" type="submit">Evaluate request</button><p class="lab-output" data-lab-output role="status">Enable JavaScript to run the model.</p><details><summary>Policy decision trace</summary><pre data-lab-trace></pre></details></form><p>This teaching model omits real identity verification, resource-level permissions, approval expiration and replay protection. It is not a security library. Read <a href="/insights/mcp-permission-boundaries/">MCP permission boundaries</a>.</p></section>
 <section class="product-section" id="reproduce" aria-labelledby="reproduce-title"><h2 id="reproduce-title">Reproduce and extend</h2><p>The browser and automated tests use the same pure JavaScript models. Inspect the <a href="/lab/models.mjs">model source</a>, <a href="/lab/models.test.mjs">test source</a> and <a href="https://github.com/savisaluwadana/savisaluwadana.github.io">portfolio repository</a>. From a local clone with Node.js 22, run node --test lab/models.test.mjs.</p><p>Tests cover bounded inputs, protected and deliberately unsafe cases, and role/action/tenant/approval combinations. These tests establish properties of the simplified models only. Real-service throughput, latency, recovery and distributed failure experiments remain separate work.</p></section></div>
-  </div></main><footer class="site-footer"><div class="shell footer-layout"><div><strong>Savi Saluwadana</strong><span>Systems architecture · Go APIs · Software built in public</span></div><div><span><a href="/">Portfolio</a> · <a href="/products/">Systems</a> · <a href="/engineering/">Architecture</a> · <a href="/engineering/agentic-systems/">Agentic systems</a> · <a href="/insights/">Writing</a> · <a href="/open-source/">Public source</a> · <a href="/about/">About</a> · <a href="/feed.xml">Feed</a> · <a href="/llms.txt">llms.txt</a></span><span>© <span data-year>2026</span> · Static HTML &amp; build-time SVG</span></div></div></footer><script src="/app.js" defer></script>
-<script type="module" src="/lab/ui.mjs"></script>
+  </div></main><footer class="site-footer"><div class="shell footer-layout"><div><strong>Savi Saluwadana</strong><span>Systems architecture · Go APIs · Software built in public</span></div><div><span><a href="/">Portfolio</a> · <a href="/products/">Systems</a> · <a href="/engineering/">Architecture</a> · <a href="/engineering/agentic-systems/">Agentic systems</a> · <a href="/insights/">Writing</a> · <a href="/open-source/">Public source</a> · <a href="/about/">About</a> · <a href="/feed.xml">Feed</a> · <a href="/llms.txt">llms.txt</a></span><span>© <span data-year>2026</span> · Static HTML &amp; build-time SVG</span></div></div></footer><script src="/app.js" defer></script><script type="module" src="/lab/ui.mjs"></script>
 </body></html>

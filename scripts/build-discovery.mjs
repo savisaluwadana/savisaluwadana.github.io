@@ -84,23 +84,20 @@ const selectedList = {
 let home = await readFile(path.join(root, 'index.html'), 'utf8');
 const industryGroups = JSON.parse(await readFile(path.join(root, 'data/discovery.json'), 'utf8')).groups;
 home = home.replace(/<div class="directory-strip"[\s\S]*?<div class="directory-links">[\s\S]*?<\/div>\s*<\/div>/, `<div class="directory-strip" aria-label="Browse projects by industry">\n          <span class="directory-strip-label">Browse projects by industry:</span>\n          <div class="directory-links">\n            ${industryGroups.map(g => `<a href="/products/#${esc(g.id)}">${esc(g.title)} (${g.products.length})</a>`).join('\n            ')}\n          </div>\n        </div>`).replace(/All \d+ documented systems/g, `All ${products.length} documented systems`);
-const cards = featured.map(({ product, stack, question, answer }, index) => `
-          <article class="study-card" id="${esc(product.id)}">
-            <div class="study-top">
-              <span class="study-case-id">CASE 0${index + 1}</span>
-              <div class="study-badges">
-                <span class="badge">${esc(stack)}</span>
-                ${product.source ? '<span class="badge badge--signal">Public repo</span>' : ''}
-              </div>
+const cards = featured.map(({ product, question, answer }) => `
+          <article class="study" id="${esc(product.id)}">
+            <div>
+              <h3><a href="/products/${esc(product.id)}/">${esc(question)}</a></h3>
+              <p class="study-label">${esc(product.name)}</p>
             </div>
-            <p class="study-label">${esc(product.name)}</p>
-            <h3><a href="/products/${esc(product.id)}/">${esc(question)}</a></h3>
-            <p class="study-answer">${esc(answer)}</p>
-            <p class="study-arch mono">${esc(product.architecture)}</p>
-            ${product.tradeoff ? `<p class="study-tradeoff"><strong>Trade-off:</strong> ${esc(product.tradeoff)}</p>` : ''}
-            <div class="study-foot">
-              <a href="/products/${esc(product.id)}/" aria-label="Read the ${esc(product.name)} architecture">Architecture &amp; diagram →</a>
-              ${product.href ? `<a href="${esc(product.href)}" target="_blank" rel="noreferrer">Source ↗</a>` : ''}
+            <div>
+              <p class="study-answer">${esc(answer)}</p>
+              ${product.tradeoff ? `<p class="study-tradeoff"><strong>What it cost:</strong> ${esc(product.tradeoff)}</p>` : ''}
+              <p class="study-arch">${esc(product.architecture)}</p>
+              <div class="study-foot">
+                <a href="/products/${esc(product.id)}/" aria-label="Read the ${esc(product.name)} architecture">Architecture and diagram</a>
+                ${product.href ? `<a href="${esc(product.href)}" target="_blank" rel="noreferrer">Source ↗</a>` : ''}
+              </div>
             </div>
           </article>`).join('\n');
 home = replaceRegion(home, 'PRODUCTS', cards);
@@ -160,7 +157,7 @@ function diagram(p) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="diagram-title diagram-description" font-family="Inter, ui-sans-serif, system-ui, sans-serif"><title id="diagram-title">${esc(p.name)} architecture</title><desc id="diagram-description">${esc(p.edges.map(([a, b]) => `${positions.get(a).node[1]} connects to ${positions.get(b).node[1]}`).join('. ') + '.')}</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="var(--diagram-accent, #38bdf8)"/></marker></defs><g stroke="var(--diagram-accent, #38bdf8)" stroke-width="1.8" fill="none" marker-end="url(#arrow)">${lines}</g>${nodes}</svg>`;
 }
 
-const headAssets = `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"><script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light';}catch{}</script>`;
+const headAssets = `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"><script>try{const t=localStorage.getItem('theme');if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light';}catch{}</script>`;
 const header = `<header class="site-header" data-header><div class="shell nav-shell"><a class="wordmark" href="/" aria-label="Savi Saluwadana home">Savi Saluwadana <span class="wordmark-tag">// arch</span></a><button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav" data-menu-button><span></span><span></span></button><nav class="nav-links" id="primary-nav" aria-label="Primary navigation" data-nav><a href="/products/">Systems</a><a href="/engineering/">Architecture</a><a href="/insights/">Writing</a><a href="/open-source/">Public source</a><a href="/about/">About</a><a class="nav-contact" href="/contact.html">Contact</a><button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme" aria-pressed="false">Light</button></nav></div></header>`;
 const footer = `<footer class="site-footer"><div class="shell footer-layout"><div><strong>Savi Saluwadana</strong><span>Systems architecture · Go APIs · Software built in public</span></div><div><span><a href="/">Portfolio</a> · <a href="/products/">Systems</a> · <a href="/engineering/">Architecture</a> · <a href="/engineering/agentic-systems/">Agentic systems</a> · <a href="/insights/">Writing</a> · <a href="/open-source/">Public source</a> · <a href="/about/">About</a> · <a href="/feed.xml">Feed</a> · <a href="/llms.txt">llms.txt</a></span><span>© <span data-year>2026</span> · Static HTML &amp; build-time SVG</span></div></div></footer>`;
 let markdown = `# Savi Saluwadana\n\n${person.description}\n\nWebsite: ${base}/\nGitHub: ${person.sameAs[0]}\nLinkedIn: ${person.sameAs[1]}\nContact: ${base}/contact.html\nEmail: savisaluwadana@gmail.com\n\n## Engineering focus\n\n${person.knowsAbout.map(s => `- ${s}`).join('\n')}\n\n## Products and engineering work\n\n`;
@@ -177,7 +174,7 @@ for (const p of products) {
   const html = `<!doctype html>
 <html lang="en"><head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0a0e14">
+  <meta name="color-scheme" content="dark light"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
   <meta name="author" content="Savi Saluwadana">
   <title>${esc(p.name)} — Overview &amp; Architecture | Savi Saluwadana</title>

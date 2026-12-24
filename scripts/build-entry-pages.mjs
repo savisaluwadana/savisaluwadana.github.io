@@ -115,7 +115,7 @@ export async function buildEntryPages({ root, base, updated, schemaModified, pro
     await write(page.path.slice(1) + 'index.html', `<!doctype html>
 <html lang="en"><head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0a0e14">
+  <meta name="color-scheme" content="dark light"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
   <meta name="author" content="Savi Saluwadana">
   <title>${esc(page.title)}</title><meta name="description" content="${esc(page.description)}">

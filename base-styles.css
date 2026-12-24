@@ -542,9 +542,13 @@ code, pre, .mono { font-family: var(--font-mono); }
 :root[data-theme="light"] .btn--primary,:root[data-theme="light"] .btn--primary:hover{color:#fff}
 :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 
-/* Premium visual tokens, shared across the static site. */
-:root{--bg:#080909;--surface:#101212;--surface-2:#191c1b;--surface-code:#0c0e0e;--ink:#f4f5f3;--ink-soft:#c4cbc7;--muted:#a0aaa5;--border:#292e2c;--border-strong:#4a5550;--accent:#eaf4ee;--accent-strong:#fff;--signal:#8ce6b2;--signal-soft:#152820;--diagram-node-bg:#131817;--diagram-border:#63736b;--diagram-ink:#f4f5f3;--diagram-muted:#b2c2b9;--diagram-accent:#8ce6b2;--header-bg:rgba(8,9,9,.92);--grid-line:#181d1a;--radius:16px;--radius-sm:8px}
-:root[data-theme="light"]{--bg:#f7f8f6;--surface:#fff;--surface-2:#edf0ed;--surface-code:#eef1ee;--ink:#111815;--ink-soft:#38443d;--muted:#53635a;--border:#dce2dd;--border-strong:#a0b0a6;--signal:#17633c;--signal-soft:#e1f1e7;--diagram-node-bg:#fff;--diagram-border:#64766b;--diagram-ink:#17231c;--diagram-muted:#455b4e;--diagram-accent:#17633c;--header-bg:rgba(247,248,246,.95)}
+/* Site palette. Change colours here and every page follows. */
+:root{color-scheme:dark;--bg:#111111;--surface:#181818;--surface-2:#1f1f1f;--surface-code:#161616;--ink:#f5f5f5;--ink-soft:#c8c8c8;--muted:#a3a3a3;--border:#2e2e2e;--border-strong:#555555;--accent:#f5f5f5;--accent-strong:#ffffff;--accent-soft:#292929;--signal:#f5f5f5;--signal-soft:#1f1f1f;--diagram-node-bg:#1f1f1f;--diagram-border:#707070;--diagram-ink:#f5f5f5;--diagram-muted:#bdbdbd;--diagram-accent:#f5f5f5;--header-bg:rgba(17,17,17,.94);--grid-line:#1c1c1c;--radius:14px;--radius-sm:8px}
+:root[data-theme="light"]{color-scheme:light;--bg:#ffffff;--surface:#f8f8f8;--surface-2:#f2f2f2;--surface-code:#f8f8f8;--ink:#111111;--ink-soft:#404040;--muted:#636363;--border:#e3e3e3;--border-strong:#b0b0b0;--accent:#111111;--accent-strong:#000000;--accent-soft:#ebebeb;--signal:#111111;--signal-soft:#f2f2f2;--diagram-node-bg:#ffffff;--diagram-border:#8a8a8a;--diagram-ink:#111111;--diagram-muted:#555555;--diagram-accent:#111111;--header-bg:rgba(255,255,255,.95);--grid-line:#f0f0f0}
+/* Theme switch: a sun in dark mode, a moon in light mode. */
+.theme-toggle{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E");display:inline-grid;place-content:center;gap:0;line-height:0;width:40px;height:40px;padding:0;font-size:0;color:var(--ink)}
+:root[data-theme="light"] .theme-toggle{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z'/%3E%3C/svg%3E")}
+.theme-toggle::before{content:"";width:18px;height:18px;background:currentColor;-webkit-mask:var(--icon) center/contain no-repeat;mask:var(--icon) center/contain no-repeat}
 .site-header .nav-links a{letter-spacing:-.01em}.site-header .nav-contact{border-radius:8px}
 .note-card,.contact-form{box-shadow:0 1px 0 rgba(255,255,255,.035) inset}
 .note-card:hover{border-color:var(--signal)}
