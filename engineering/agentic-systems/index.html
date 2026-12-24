@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0a0e14">
+  <meta name="color-scheme" content="dark light"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
   <meta name="author" content="Savi Saluwadana">
   <title>Agentic Systems Architecture | Savi Saluwadana</title><meta name="description" content="Inspect agent tool boundaries, application permissions and local research workflows documented in Savi Saluwadana's projects.">
   <link rel="canonical" href="https://savisaluwadana.github.io/engineering/agentic-systems/"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"><script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light';}catch{}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"><script>try{const t=localStorage.getItem('theme');if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light';}catch{}</script>
   <link rel="stylesheet" href="/base-styles.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/product-details.css">
   <link rel="describedby" type="text/plain" href="/llms.txt"><link rel="alternate" type="text/markdown" href="https://savisaluwadana.github.io/engineering/agentic-systems/index.md" title="Agentic systems: tools, state and human review. in Markdown">
   <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="Savi Saluwadana — Engineering &amp; products">
@@ -45,6 +45,15 @@
           "@id": "https://savisaluwadana.github.io/open-source/#page"
         },
         {
+          "@id": "https://savisaluwadana.github.io/projects/saelior/#page"
+        },
+        {
+          "@id": "https://savisaluwadana.github.io/projects/eventmesh/#page"
+        },
+        {
+          "@id": "https://savisaluwadana.github.io/lab/#page"
+        },
+        {
           "@id": "https://savisaluwadana.github.io/insights/#page"
         },
         {
@@ -61,6 +70,21 @@
         },
         {
           "@id": "https://savisaluwadana.github.io/insights/postgres-multitenancy-boundaries/#page"
+        },
+        {
+          "@id": "https://savisaluwadana.github.io/insights/offline-first-sync/#page"
+        },
+        {
+          "@id": "https://savisaluwadana.github.io/insights/concurrent-booking/#page"
+        },
+        {
+          "@id": "https://savisaluwadana.github.io/insights/ai-agent-harness-architecture/#page"
+        },
+        {
+          "@id": "https://savisaluwadana.github.io/insights/bounded-agent-loop/#page"
+        },
+        {
+          "@id": "https://savisaluwadana.github.io/insights/agent-evaluation-observability/#page"
         }
       ]
     },
@@ -183,6 +207,7 @@
   <main class="product-page" id="main"><div class="shell">
     <nav class="product-breadcrumb" aria-label="Breadcrumb"><a href="/">Savi Saluwadana</a><span aria-hidden="true">/</span><a href="/engineering/">Engineering</a><span aria-hidden="true">/</span><span aria-current="page">Agentic systems</span></nav>
     <div class="product-header"><p class="section-index">Engineering / Agentic systems</p><h1>Agentic systems: tools, state and human review.</h1><p>An agent becomes useful when its tools connect to a real workflow. These project walkthroughs show where an agent enters the system, where state is recorded, and which service controls the resulting action.</p><p class="product-source">By Savi Saluwadana · Reviewed <time datetime="2026-11-12">12 November 2026</time></p><div class="project-links"><a class="text-link" href="/contact.html">Contact Savi</a><a class="text-link" href="/engineering/agentic-systems/index.md">Markdown reference</a></div></div>
+    
     <nav class="product-nav" aria-label="Page sections"><a href="#entry-points">Different agent entry points</a><a href="#rental-request">Follow a rental-operations request</a><a href="#research-task">Follow an evidence-led research task</a><a href="#developer-workflows">Human approval and external actions</a><a href="#development-interests">What I want to develop further</a><a href="#sources">Inspect the current implementation</a></nav>
     <div class="product-content"><section class="product-section" id="entry-points" aria-labelledby="entry-points-title"><h2 id="entry-points-title">Different agent entry points</h2><p>The model, tool interface and domain service have different responsibilities. The model can propose an action, while the application still needs to determine whether that action is permitted and what record it changes. The examples below expose those boundaries rather than treating every AI feature as the same architecture.</p><div class="product-table-wrap"><table class="product-table"><thead><tr><th scope="col">Project</th><th scope="col">Agent boundary</th><th scope="col">What controls the result</th></tr></thead><tbody><tr><th scope="row"><a href="/products/property-os/">Property Management OS</a></th><td>MCP tools call the authenticated Go API.</td><td>Organization scope and domain rules remain in the API. PostgreSQL stores business records and notification intents.</td></tr><tr><th scope="row"><a href="/products/pain-intelligence/">Pain Intelligence Lab</a></th><td>A connected MCP host performs semantic research and synthesis.</td><td>The Rust API records evidence and research state in PostgreSQL; research findings still need validation. The application does not call model APIs directly.</td></tr><tr><th scope="row"><a href="/products/ad-performance-agent/">Ad Performance Analysis Agent</a></th><td>Gemini assists with summaries after CSV analysis.</td><td>Threshold logic computes flags. Account connectors are mocks, so this prototype is not a durable live-account ingestion system.</td></tr></tbody></table></div></section>
 <section class="product-section" id="rental-request" aria-labelledby="rental-request-title"><h2 id="rental-request-title">Follow a rental-operations request</h2><p>In <a href="/products/property-os/">Property Management OS</a>, an agent uses the same authenticated HTTP boundary as another client. Adding a tool interface does not create an alternative route around tenant permissions or domain rules.</p><ol><li>A manager or agent requests an operation through the authenticated API.</li><li>The Go modular monolith applies organization scope and domain rules.</li><li>PostgreSQL stores records and notification intents; documents use S3-compatible storage.</li><li>A Go worker consumes the outbox and delivers notifications through configured providers.</li></ol><p>The recorded domain operation and notification delivery have separate responsibilities. The database holds the record and notification intent; an outbox worker performs delivery through a configured provider. That separation is useful when inspecting whether a business action was accepted versus whether its notification was delivered.</p><p>The documented MCP scope matters: advanced financial writes and other domains should be checked against the implemented tools. The existence of an API endpoint is not evidence that an agent has permission to perform every operation.</p></section>
