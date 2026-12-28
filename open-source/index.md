@@ -6,6 +6,13 @@ By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/open-source/
 Reviewed: 2026-11-12
 
+## Merged open-source contributions
+
+| Project | What I changed | Merged pull requests |
+| --- | --- | --- |
+| [Platform Mesh](https://github.com/platform-mesh/platform-mesh) | I fixed how the backup operator reports restore errors, checks shard readiness and sets the initial backup status. | [#919](https://github.com/platform-mesh/platform-mesh/pull/919) · [#920](https://github.com/platform-mesh/platform-mesh/pull/920) · [#921](https://github.com/platform-mesh/platform-mesh/pull/921) |
+| [ThunderID](https://github.com/thunder-id/thunderid) | I fixed inline code wrapping in the documentation so long snippets stay within the page on narrow screens. | [#7417](https://github.com/thunder-id/thunderid/pull/7417) |
+
 ## Public repositories you can inspect
 
 These seven repositories are publicly accessible. The project pages link to setup steps, design decisions, trade-offs and unfinished work. Only the research project currently has a confirmed open-source licence.
