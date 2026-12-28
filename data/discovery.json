@@ -572,6 +572,32 @@
       "intro": "I build software with source code and design decisions that others can inspect. Public repository access does not automatically grant an open-source licence.",
       "sections": [
         {
+          "id": "contributions",
+          "title": "Merged open-source contributions",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Project",
+                "What I changed",
+                "Merged pull requests"
+              ],
+              "rows": [
+                [
+                  "[Platform Mesh](https://github.com/platform-mesh/platform-mesh)",
+                  "I fixed how the backup operator reports restore errors, checks shard readiness and sets the initial backup status.",
+                  "[#919](https://github.com/platform-mesh/platform-mesh/pull/919) · [#920](https://github.com/platform-mesh/platform-mesh/pull/920) · [#921](https://github.com/platform-mesh/platform-mesh/pull/921)"
+                ],
+                [
+                  "[ThunderID](https://github.com/thunder-id/thunderid)",
+                  "I fixed inline code wrapping in the documentation so long snippets stay within the page on narrow screens.",
+                  "[#7417](https://github.com/thunder-id/thunderid/pull/7417)"
+                ]
+              ]
+            }
+          ]
+        },
+        {
           "id": "repositories",
           "title": "Public repositories you can inspect",
           "blocks": [
