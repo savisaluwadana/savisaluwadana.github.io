@@ -1,6 +1,6 @@
 # Savi Saluwadana
 
-Savi Saluwadana is a software engineer in Sri Lanka who builds backend systems, multi-tenant products and tools that AI agents can use safely, mostly in Go, TypeScript and Rust. Projects include Blu.lk, a professional network for blue-collar workers, Travrenzo, WhatsApp AI agents for businesses, and Parallel, an open-source business simulation.
+Savi Saluwadana is a software engineer in Sri Lanka working on platform engineering and agentic AI. Savi contributes to OpenRiti, OpenTelemetry and Platform Mesh, is co-founder and CTO of FreshPick, and builds Saelior, Travrenzo and Blu.lk.
 
 Website: https://savisaluwadana.github.io/
 GitHub: https://github.com/savisaluwadana
@@ -10,14 +10,21 @@ Email: savisaluwadana@gmail.com
 
 ## Engineering focus
 
+- Platform Engineering
+- Agentic AI
+- AI Agents
+- Internal Developer Platforms
+- Kubernetes
+- Model Context Protocol
+- OpenTelemetry
+- Observability
+- Open Source Software
 - Software Architecture
 - System Design
 - Backend Engineering
 - Mobile Application Development
 - Full-Stack Development
 - Distributed Systems
-- Agentic AI
-- Model Context Protocol
 - Workflow Orchestration
 - AI Evaluation
 - Cloud-Native Engineering
@@ -40,13 +47,12 @@ Email: savisaluwadana@gmail.com
 - MySQL
 - SQLite
 - Prisma
-- Platform Engineering (Learning)
 
 ## Products and engineering work
 
 - [Avara Real Estate](https://savisaluwadana.github.io/products/avara/): A Sri Lankan property platform evolving toward account-optional discovery, neighbourhood information and living-cost estimates, alongside existing listings, bookings and host workflows.
 - [Blu.lk](https://savisaluwadana.github.io/products/blu/): A professional network and discovery platform for Sri Lanka’s blue-collar workers. Tradespeople build a public profile, show their work and find jobs, and employers search for them by trade and district. Built end to end by Savi Saluwadana.
-- [FreshPick / FreshOnTime](https://savisaluwadana.github.io/products/freshpick/): A premium food-commerce platform for Colombo bringing together fresh groceries, local products, prepared meals, recurring delivery and business ordering in one customer experience.
+- [FreshPick](https://savisaluwadana.github.io/products/freshpick/): A food discovery platform that starts in Sri Lanka. People find restaurants, coffee shops, bakeries and food makers, and businesses claim their page and take orders or bookings on WhatsApp. Savi Saluwadana is co-founder and CTO.
 - [TimelyHelp.lk](https://savisaluwadana.github.io/products/timelyhelp/): A mental-healthcare platform for discovering licensed practitioners, booking secure consultations and managing digital care journeys. I worked on the product and frontend experience across practitioner discovery, account flows, checkout, dashboards and consultation surfaces.
 - [Property Management OS](https://savisaluwadana.github.io/products/property-os/): A rental operations platform covering properties, units, tenants, leases, rent, maintenance, documents, notifications and controlled agent-assisted operations.
 - [RapidReach](https://savisaluwadana.github.io/products/rapidreach/): A developer publication and tool-discovery product with editorial workflows, comments, likes, search, tool profiles, media uploads and a deliberately small CMS.
@@ -63,12 +69,13 @@ Email: savisaluwadana@gmail.com
 ## Profile and architecture references
 
 - [Product directory](https://savisaluwadana.github.io/products/): Explore 15 software project overviews across 10 industry categories, including architecture decisions, source references and contribution boundaries.
-- [About Savi Saluwadana](https://savisaluwadana.github.io/about/): Savi Saluwadana is a software engineer in Sri Lanka. Read about the products built, engineering strengths, experience, education and writing.
+- [About Savi Saluwadana](https://savisaluwadana.github.io/about/): Savi Saluwadana is a software engineer in Sri Lanka working on platform engineering and agentic AI. Projects, open source, experience and education.
 - [Architecture reference](https://savisaluwadana.github.io/engineering/): Inspect project architecture decisions on APIs, data authority, local-first workflows, tenancy and transactions in Savi Saluwadana's software.
 - [Agentic systems architecture](https://savisaluwadana.github.io/engineering/agentic-systems/): Inspect agent tool boundaries, application permissions and local research workflows documented in Savi Saluwadana's projects.
-- [Public repositories and design notes](https://savisaluwadana.github.io/open-source/): Inspect public software repositories, licensing status, local setup, architecture, design trade-offs and unfinished work.
-- [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/): Travrenzo is a customer platform for businesses: WhatsApp AI agents that answer enquiries, qualify leads and hand over to staff. In pre-release pilot.
+- [Open-source contributions and public code](https://savisaluwadana.github.io/open-source/): Savi Saluwadana contributes to OpenRiti, OpenTelemetry, Platform Mesh and ThunderID. See the projects and the public code you can inspect.
+- [Freelance platform engineering and agentic AI](https://savisaluwadana.github.io/freelance/): Savi Saluwadana is open to freelance work in platform engineering, AI agents, MCP tools, Kubernetes, Go and full-stack products. Based in Sri Lanka.
+- [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/): Travrenzo is an agentic e-commerce platform for retailers: a branded store and an AI agent that checks real stock and hands over to staff. Pre-release.
 - [Parallel](https://savisaluwadana.github.io/projects/parallel/): Parallel is an open-source business simulation in Go and Next.js. Run a shop in a Black Friday crisis, rewind, fork and compete with an AI manager.
-- [Saelior](https://savisaluwadana.github.io/projects/saelior/): Explore Saelior, an agentic business platform in development, with department workflows, tool access and human oversight.
+- [Saelior](https://savisaluwadana.github.io/projects/saelior/): Saelior is Savi Saluwadana’s agentic business platform, in development. AI agents run approved workflows and people approve the decisions that matter.
 - [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/): Explore EventMesh, an event discovery and matching project with a Go backend, web interface and transaction-aware booking architecture.
 - [Engineering Lab](https://savisaluwadana.github.io/lab/): Run interactive models of idempotent retries, concurrent reservations and agent authorization. Inspect invariants, traces and limitations.

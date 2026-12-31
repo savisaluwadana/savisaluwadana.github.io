@@ -37,12 +37,12 @@
   ],
   "freshpick": [
     [
-      "/insights/durable-agentic-workflows/",
-      "Durable workflows and side effects"
+      "/insights/mcp-permission-boundaries/",
+      "MCP permission boundaries"
     ],
     [
-      "/lab/#retries",
-      "Idempotent delivery simulation"
+      "/insights/durable-agentic-workflows/",
+      "Approvals and side effects"
     ]
   ],
   "pain-intelligence": [

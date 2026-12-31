@@ -4,17 +4,17 @@ The main projects first, then everything else by industry. Each page covers who 
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/products/
-Reviewed: 2026-12-24
+Reviewed: 2026-12-31
 
 ## Main projects
 
 | Project | What it is |
 | --- | --- |
-| [Blu.lk](https://savisaluwadana.github.io/products/blu/) | A professional network where blue-collar workers get discovered and find jobs. Live. |
-| [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/) | WhatsApp AI agents for businesses, with handover to staff. Pre-release pilot. |
+| [Saelior](https://savisaluwadana.github.io/projects/saelior/) | An agentic business platform where AI agents run approved workflows and people sign off. In development. |
+| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | Food discovery for Sri Lanka, with claimable business pages and WhatsApp orders. Live. |
+| [Blu.lk](https://savisaluwadana.github.io/products/blu/) | A professional network where blue-collar workers share their work and find jobs. Live. |
+| [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/) | Agentic commerce for retailers, with handover to staff. Pre-release pilot. |
 | [Parallel](https://savisaluwadana.github.io/projects/parallel/) | A business simulation you can rewind, fork and play against an AI manager. Public source. |
-| [Saelior](https://savisaluwadana.github.io/projects/saelior/) | A platform where teams and AI agents share work and people review it. In development. |
-| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | Groceries on repeat for Colombo, with scheduled deliveries. Public source. |
 | [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/) | Event discovery and bookings on a Go backend. Local pilot. |
 
 ## Real estate & property
@@ -37,11 +37,11 @@ Practitioner discovery, consultations and clinic operations.
 
 ## Food, retail & hospitality
 
-Food commerce, checkout, inventory and restaurant operations.
+Food discovery, checkout, inventory and restaurant operations.
 
 | Product | Purpose and architecture |
 | --- | --- |
-| [FreshPick / FreshOnTime](https://savisaluwadana.github.io/products/freshpick/) | Food commerce, producer onboarding and scheduled recurring deliveries in Colombo. Next.js → Prisma / PostgreSQL → recurring delivery + media storage |
+| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | Food discovery, claimable business pages and WhatsApp orders and bookings in Sri Lanka. Next.js → Prisma / PostgreSQL → WhatsApp handoff + media storage |
 | [NexusPOS](https://savisaluwadana.github.io/products/nexus-pos/) | Checkout and store operations with an optional Electron desktop shell. Next.js / React → Prisma → MongoDB + Electron |
 | [Plate Restaurant OS](https://savisaluwadana.github.io/products/restaurantos/) | Restaurant point of sale and coordinated order operations. Next.js → authenticated API routes → MongoDB |
 

@@ -1,26 +1,28 @@
-# Public repositories and design notes.
+# Open source.
 
-I build software with source code and design decisions that others can inspect. Public repository access does not automatically grant an open-source licence.
+I contribute to open-source projects in platform engineering, observability and identity, and I keep some of my own code public so others can inspect it.
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/open-source/
-Reviewed: 2026-11-12
+Reviewed: 2026-12-31
 
-## Merged open-source contributions
+## Projects I contribute to
 
-| Project | What I changed | Merged pull requests |
+| Project | Role | What it is |
 | --- | --- | --- |
-| [Platform Mesh](https://github.com/platform-mesh/platform-mesh) | I fixed how the backup operator reports restore errors, checks shard readiness and sets the initial backup status. | [#919](https://github.com/platform-mesh/platform-mesh/pull/919) · [#920](https://github.com/platform-mesh/platform-mesh/pull/920) · [#921](https://github.com/platform-mesh/platform-mesh/pull/921) |
-| [ThunderID](https://github.com/thunder-id/thunderid) | I fixed inline code wrapping in the documentation so long snippets stay within the page on narrow screens. | [#7417](https://github.com/thunder-id/thunderid/pull/7417) |
+| [OpenRiti](https://openriti.dev/) | [Contributor](https://github.com/openriti-platform/website/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana) | An open-source developer platform for running apps and AI agents on Kubernetes. A CNCF Sandbox project, formerly OpenChoreo. |
+| [OpenTelemetry](https://opentelemetry.io/) | [Contributor](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana) | The open standard for collecting traces, metrics and logs. |
+| [Platform Mesh](https://github.com/platform-mesh/platform-mesh) | [Contributor](https://github.com/platform-mesh/platform-mesh/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana) | A multi-tenant developer platform with a Kubernetes-style control plane. |
+| [ThunderID](https://github.com/thunder-id/thunderid) | [Contributor](https://github.com/thunder-id/thunderid/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana) | Open-source identity and access management for people, AI agents and machines. |
 
 ## Public repositories you can inspect
 
-These seven repositories are publicly accessible. The project pages link to setup steps, design decisions, trade-offs and unfinished work. Only the research project currently has a confirmed open-source licence.
+These seven repositories are publicly accessible. Public access does not automatically grant an open-source licence, and only the research project currently has a confirmed one. The project pages link to setup steps, design decisions, trade-offs and unfinished work.
 
 | Project and source | What to inspect | Licence | Run locally |
 | --- | --- | --- | --- |
 | [Avara Real Estate](https://github.com/RealEstateSassApplication/AvaraRealEstate) · [Architecture overview](https://savisaluwadana.github.io/products/avara/) | Sri Lankan property discovery and intelligence, with existing transaction and host workflows. Next.js API → MongoDB; separate S3 and PayHere integrations | Proprietary, all rights reserved | Configure MongoDB and environment variables; npm install; npm run dev |
-| [FreshPick / FreshOnTime](https://github.com/FreshOnTime/newfreshontimewebsite) · [Architecture overview](https://savisaluwadana.github.io/products/freshpick/) | Food commerce, producer onboarding and scheduled recurring deliveries in Colombo. Next.js → Prisma / PostgreSQL → recurring delivery + media storage | No licence identified | Set development environment variables; npm ci; npm run db:migrate; npm run dev |
+| [FreshPick](https://github.com/FreshOnTime/newfreshontimewebsite) · [Architecture overview](https://savisaluwadana.github.io/products/freshpick/) | Food discovery, claimable business pages and WhatsApp orders and bookings in Sri Lanka. Next.js → Prisma / PostgreSQL → WhatsApp handoff + media storage | No licence identified | Set development environment variables; npm ci; npm run db:migrate; npm run dev |
 | [Property Management OS](https://github.com/RealEstateSassApplication/property-management-OS) · [Architecture overview](https://savisaluwadana.github.io/products/property-os/) | Multi-tenant rental operations and controlled agent-assisted work. Next.js → Go modular monolith → PostgreSQL → Outbox worker → MCP | No licence identified | Set values from .env.example; docker compose up --build |
 | [RapidReach](https://github.com/savisaluwadana/RapidReachBloWebsite) · [Architecture overview](https://savisaluwadana.github.io/products/rapidreach/) | Developer publishing and tool discovery with a small CMS. Next.js → MongoDB → object storage | No licence identified | Configure MongoDB in .env.local; npm install; npm run dev |
 | [Advance HRIS](https://github.com/SilverLine-Ravija/Advance-HIRS-System) · [Architecture overview](https://savisaluwadana.github.io/products/advance-hris/) | Hybrid web and local-first desktop HR operations. Next.js Web + Wails / React Desktop → Go API → PostgreSQL | No licence identified | Configure .env from example; docker compose up --build (demo setup) |

@@ -87,7 +87,11 @@
         "A directory of professionals, searchable by trade and district.",
         "Company pages, job listings and applications using a Blu profile.",
         "Identity and qualification checks, shown separately from self-declared details.",
-        "Free trade tools, including quotes, invoices, warranty certificates and wire sizing."
+        "A work updates feed with before and after posts, filtered by trade.",
+        "The Blu Journal, with trade guides and home care advice.",
+        "A hardware store finder covering all 25 districts.",
+        "Free trade tools, including quotes, invoices, warranty certificates and wire sizing.",
+        "The site in English, Sinhala and Tamil."
       ],
       "workflow": [
         "A worker creates a profile with their trade, district, qualifications and project photos.",
@@ -99,7 +103,7 @@
       "components": [
         [
           "Next.js web platform",
-          "Public profiles, directory, job listings, employer portal and trade tools."
+          "Public profiles, directory, work updates, Blu Journal, job listings, employer portal and trade tools."
         ],
         [
           "Laravel API",
@@ -110,68 +114,75 @@
           "Profile, company, job and verification records."
         ]
       ],
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-31",
       "source": "https://blu.lk/",
       "url": "https://savisaluwadana.github.io/products/blu/",
       "markdown": "https://savisaluwadana.github.io/products/blu/index.md"
     },
     {
       "id": "freshpick",
-      "name": "FreshPick / FreshOnTime",
-      "category": "Food commerce platform",
-      "type": "Commerce + recurring delivery",
-      "description": "A premium food-commerce platform for Colombo bringing together fresh groceries, local products, prepared meals, recurring delivery and business ordering in one customer experience.",
-      "architecture": "Next.js → Prisma / PostgreSQL → recurring delivery + media storage",
+      "name": "FreshPick",
+      "category": "Food discovery platform",
+      "type": "Food discovery and business listings",
+      "description": "A food discovery platform that starts in Sri Lanka. People find restaurants, coffee shops, bakeries and food makers, and businesses claim their page and take orders or bookings on WhatsApp. Savi Saluwadana is co-founder and CTO.",
+      "architecture": "Next.js → Prisma / PostgreSQL → WhatsApp handoff + media storage",
       "tags": [
         "Next.js",
         "PostgreSQL",
         "Prisma",
-        "Recurring delivery",
-        "B2B",
+        "Food discovery",
+        "WhatsApp",
         "MCP"
       ],
-      "footer": "The direction goes beyond a grocery catalog: curation, repeat purchasing, convenience, recommendations and long-term customer relationships are part of the product system.",
+      "footer": "FreshPick helps people find independent food businesses and gives each business a page it can run itself.",
       "href": "https://github.com/FreshOnTime/newfreshontimewebsite",
-      "users": "Grocery shoppers, local producers, business buyers and administrators.",
-      "scope": "Food commerce, producer onboarding and scheduled recurring deliveries in Colombo.",
+      "users": "People looking for food, independent food businesses and administrators.",
+      "scope": "Food discovery, claimable business pages and WhatsApp orders and bookings in Sri Lanka.",
       "features": [
-        "Catalog browsing, product discovery and customer shopping.",
-        "Producer onboarding, admin operations and business enquiries.",
-        "Subscription baskets and recurring-order delivery scheduling.",
-        "Public read-only catalog tools through MCP."
+        "Search for food, businesses, products and stories, filtered by town or area.",
+        "Listings for coffee shops, bakeries, restaurants, food brands and food trucks.",
+        "Business owners can claim an existing listing and manage the page themselves.",
+        "Orders and bookings sent to the business on WhatsApp, if the owner turns them on.",
+        "A Business Studio for menus, products and articles.",
+        "Product search for AI agents through MCP."
       ],
       "workflow": [
-        "A shopper chooses catalog items or a recurring basket.",
-        "Next.js validates the request and domain services persist orders through Prisma.",
-        "PostgreSQL holds catalog, order and delivery state; scheduling advances due deliveries.",
-        "Media and transactional messages use their configured storage and email integrations."
+        "FreshPick reviews and publishes an independent listing, or a business applies for its own page.",
+        "The owner claims the listing and adds a WhatsApp number and any corrections.",
+        "A person reviews the claim, then the page moves to the owner’s account.",
+        "A customer sends an order or booking request on WhatsApp, and the owner confirms it directly."
       ],
-      "boundary": "Customer checkout and subscription baskets currently use cash on delivery. Automatic recurring card charging is not implemented. Subscription baskets and recurring grocery orders are distinct workflows.",
+      "boundary": "FreshPick does not sell food, take payments or deliver. A saved request is not a confirmed order until the business confirms it. The earlier grocery and recurring-delivery service is no longer the public product.",
       "components": [
         [
           "Next.js",
-          "Storefront, producer and admin interfaces, API routes and public MCP catalog access."
+          "Public listings, Business Studio, admin review and API routes."
         ],
         [
           "Prisma + PostgreSQL",
-          "Catalog, order, subscription and delivery records."
+          "Listing, claim, request and account records."
         ],
         [
-          "Scheduled workflows",
-          "Recurring deliveries and transactional communications."
+          "WhatsApp handoff",
+          "Opens a prepared message from the customer to the business."
+        ],
+        [
+          "MCP server",
+          "Lets AI agents search the product catalogue."
         ],
         [
           "Storage adapter",
-          "Durable product and editorial images."
+          "Business, product and article images."
         ]
       ],
-      "reviewed": "2026-11-12",
+      "reviewed": "2026-12-31",
       "source": "https://github.com/FreshOnTime/newfreshontimewebsite/blob/main/README.md",
       "run": "Set development environment variables; npm ci; npm run db:migrate; npm run dev",
       "licenseLabel": "No licence identified",
-      "designDecision": "Next.js route handlers enforce commerce rules using Prisma and PostgreSQL.",
-      "tradeoff": "One app keeps order transitions together; background jobs and integrations need separate scheduling.",
-      "unfinished": "Automatic recurring card charging is not implemented; agentic commerce is planned.",
+      "designDecision": "Details sent with a claim are held for review and never written straight to the public listing.",
+      "tradeoff": "A person checks every claim, which protects businesses but takes longer than automatic approval.",
+      "unfinished": "Paid plans are activated by hand. Automated billing is not live.",
+      "site": "https://freshpick.lk/",
       "url": "https://savisaluwadana.github.io/products/freshpick/",
       "markdown": "https://savisaluwadana.github.io/products/freshpick/index.md"
     },

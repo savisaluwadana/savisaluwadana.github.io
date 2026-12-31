@@ -2,7 +2,7 @@
 
 Static GitHub Pages portfolio: public source, project architecture, design decisions and platform engineering interests.
 
-Visit [Savi Saluwadana’s portfolio](https://savisaluwadana.github.io/), [engineering profile](https://savisaluwadana.github.io/about/), [agentic systems architecture](https://savisaluwadana.github.io/engineering/agentic-systems/) and [public source index](https://savisaluwadana.github.io/open-source/).
+Visit [Savi Saluwadana’s portfolio](https://savisaluwadana.github.io/), [engineering profile](https://savisaluwadana.github.io/about/), [agentic systems architecture](https://savisaluwadana.github.io/engineering/agentic-systems/), [open-source contributions](https://savisaluwadana.github.io/open-source/) and [freelance work](https://savisaluwadana.github.io/freelance/).
 
 The site is strictly black and white. The homepage opens with a live network simulation (`home.mjs`) where visitors take servers down and requests reroute, followed by a checkerboard of selected projects. Proposed projects are not featured in the selected work grid. Existing source-backed case studies and permanent product pages are preserved. Product cards link to permanent overview pages with workflows, source-grounded SVG diagrams, component responsibilities and current-scope notes. The site currently contains 15 product pages across ten industry categories.
 

@@ -1,6 +1,6 @@
 # Savi Saluwadana
 
-Savi Saluwadana is a software engineer in Sri Lanka who builds backend systems, multi-tenant products and tools that AI agents can use safely, mostly in Go, TypeScript and Rust. Projects include Blu.lk, a professional network for blue-collar workers, Travrenzo, WhatsApp AI agents for businesses, and Parallel, an open-source business simulation.
+Savi Saluwadana is a software engineer in Sri Lanka working on platform engineering and agentic AI. Savi contributes to OpenRiti, OpenTelemetry and Platform Mesh, is co-founder and CTO of FreshPick, and builds Saelior, Travrenzo and Blu.lk.
 
 Website: https://savisaluwadana.github.io/
 GitHub: https://github.com/savisaluwadana
@@ -10,14 +10,21 @@ Email: savisaluwadana@gmail.com
 
 ## Engineering focus
 
+- Platform Engineering
+- Agentic AI
+- AI Agents
+- Internal Developer Platforms
+- Kubernetes
+- Model Context Protocol
+- OpenTelemetry
+- Observability
+- Open Source Software
 - Software Architecture
 - System Design
 - Backend Engineering
 - Mobile Application Development
 - Full-Stack Development
 - Distributed Systems
-- Agentic AI
-- Model Context Protocol
 - Workflow Orchestration
 - AI Evaluation
 - Cloud-Native Engineering
@@ -40,13 +47,12 @@ Email: savisaluwadana@gmail.com
 - MySQL
 - SQLite
 - Prisma
-- Platform Engineering (Learning)
 
 ## Products and engineering work
 
 - [Avara Real Estate](https://savisaluwadana.github.io/products/avara/): A Sri Lankan property platform evolving toward account-optional discovery, neighbourhood information and living-cost estimates, alongside existing listings, bookings and host workflows.
 - [Blu.lk](https://savisaluwadana.github.io/products/blu/): A professional network and discovery platform for Sri Lanka’s blue-collar workers. Tradespeople build a public profile, show their work and find jobs, and employers search for them by trade and district. Built end to end by Savi Saluwadana.
-- [FreshPick / FreshOnTime](https://savisaluwadana.github.io/products/freshpick/): A premium food-commerce platform for Colombo bringing together fresh groceries, local products, prepared meals, recurring delivery and business ordering in one customer experience.
+- [FreshPick](https://savisaluwadana.github.io/products/freshpick/): A food discovery platform that starts in Sri Lanka. People find restaurants, coffee shops, bakeries and food makers, and businesses claim their page and take orders or bookings on WhatsApp. Savi Saluwadana is co-founder and CTO.
 - [TimelyHelp.lk](https://savisaluwadana.github.io/products/timelyhelp/): A mental-healthcare platform for discovering licensed practitioners, booking secure consultations and managing digital care journeys. I worked on the product and frontend experience across practitioner discovery, account flows, checkout, dashboards and consultation surfaces.
 - [Property Management OS](https://savisaluwadana.github.io/products/property-os/): A rental operations platform covering properties, units, tenants, leases, rent, maintenance, documents, notifications and controlled agent-assisted operations.
 - [RapidReach](https://savisaluwadana.github.io/products/rapidreach/): A developer publication and tool-discovery product with editorial workflows, comments, likes, search, tool profiles, media uploads and a deliberately small CMS.
@@ -63,13 +69,14 @@ Email: savisaluwadana@gmail.com
 ## Profile and architecture references
 
 - [Product directory](https://savisaluwadana.github.io/products/): Explore 15 software project overviews across 10 industry categories, including architecture decisions, source references and contribution boundaries.
-- [About Savi Saluwadana](https://savisaluwadana.github.io/about/): Savi Saluwadana is a software engineer in Sri Lanka. Read about the products built, engineering strengths, experience, education and writing.
+- [About Savi Saluwadana](https://savisaluwadana.github.io/about/): Savi Saluwadana is a software engineer in Sri Lanka working on platform engineering and agentic AI. Projects, open source, experience and education.
 - [Architecture reference](https://savisaluwadana.github.io/engineering/): Inspect project architecture decisions on APIs, data authority, local-first workflows, tenancy and transactions in Savi Saluwadana's software.
 - [Agentic systems architecture](https://savisaluwadana.github.io/engineering/agentic-systems/): Inspect agent tool boundaries, application permissions and local research workflows documented in Savi Saluwadana's projects.
-- [Public repositories and design notes](https://savisaluwadana.github.io/open-source/): Inspect public software repositories, licensing status, local setup, architecture, design trade-offs and unfinished work.
-- [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/): Travrenzo is a customer platform for businesses: WhatsApp AI agents that answer enquiries, qualify leads and hand over to staff. In pre-release pilot.
+- [Open-source contributions and public code](https://savisaluwadana.github.io/open-source/): Savi Saluwadana contributes to OpenRiti, OpenTelemetry, Platform Mesh and ThunderID. See the projects and the public code you can inspect.
+- [Freelance platform engineering and agentic AI](https://savisaluwadana.github.io/freelance/): Savi Saluwadana is open to freelance work in platform engineering, AI agents, MCP tools, Kubernetes, Go and full-stack products. Based in Sri Lanka.
+- [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/): Travrenzo is an agentic e-commerce platform for retailers: a branded store and an AI agent that checks real stock and hands over to staff. Pre-release.
 - [Parallel](https://savisaluwadana.github.io/projects/parallel/): Parallel is an open-source business simulation in Go and Next.js. Run a shop in a Black Friday crisis, rewind, fork and compete with an AI manager.
-- [Saelior](https://savisaluwadana.github.io/projects/saelior/): Explore Saelior, an agentic business platform in development, with department workflows, tool access and human oversight.
+- [Saelior](https://savisaluwadana.github.io/projects/saelior/): Saelior is Savi Saluwadana’s agentic business platform, in development. AI agents run approved workflows and people approve the decisions that matter.
 - [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/): Explore EventMesh, an event discovery and matching project with a Go backend, web interface and transaction-aware booking architecture.
 - [Engineering Lab](https://savisaluwadana.github.io/lab/): Run interactive models of idempotent retries, concurrent reservations and agent authorization. Inspect invariants, traces and limitations.
 
@@ -80,17 +87,17 @@ The main projects first, then everything else by industry. Each page covers who 
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/products/
-Reviewed: 2026-12-24
+Reviewed: 2026-12-31
 
 ## Main projects
 
 | Project | What it is |
 | --- | --- |
-| [Blu.lk](https://savisaluwadana.github.io/products/blu/) | A professional network where blue-collar workers get discovered and find jobs. Live. |
-| [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/) | WhatsApp AI agents for businesses, with handover to staff. Pre-release pilot. |
+| [Saelior](https://savisaluwadana.github.io/projects/saelior/) | An agentic business platform where AI agents run approved workflows and people sign off. In development. |
+| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | Food discovery for Sri Lanka, with claimable business pages and WhatsApp orders. Live. |
+| [Blu.lk](https://savisaluwadana.github.io/products/blu/) | A professional network where blue-collar workers share their work and find jobs. Live. |
+| [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/) | Agentic commerce for retailers, with handover to staff. Pre-release pilot. |
 | [Parallel](https://savisaluwadana.github.io/projects/parallel/) | A business simulation you can rewind, fork and play against an AI manager. Public source. |
-| [Saelior](https://savisaluwadana.github.io/projects/saelior/) | A platform where teams and AI agents share work and people review it. In development. |
-| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | Groceries on repeat for Colombo, with scheduled deliveries. Public source. |
 | [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/) | Event discovery and bookings on a Go backend. Local pilot. |
 
 ## Real estate & property
@@ -113,11 +120,11 @@ Practitioner discovery, consultations and clinic operations.
 
 ## Food, retail & hospitality
 
-Food commerce, checkout, inventory and restaurant operations.
+Food discovery, checkout, inventory and restaurant operations.
 
 | Product | Purpose and architecture |
 | --- | --- |
-| [FreshPick / FreshOnTime](https://savisaluwadana.github.io/products/freshpick/) | Food commerce, producer onboarding and scheduled recurring deliveries in Colombo. Next.js → Prisma / PostgreSQL → recurring delivery + media storage |
+| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | Food discovery, claimable business pages and WhatsApp orders and bookings in Sri Lanka. Next.js → Prisma / PostgreSQL → WhatsApp handoff + media storage |
 | [NexusPOS](https://savisaluwadana.github.io/products/nexus-pos/) | Checkout and store operations with an optional Electron desktop shell. Next.js / React → Prisma → MongoDB + Electron |
 | [Plate Restaurant OS](https://savisaluwadana.github.io/products/restaurantos/) | Restaurant point of sale and coordinated order operations. Next.js → authenticated API routes → MongoDB |
 
@@ -189,44 +196,54 @@ Read the [architecture reference](https://savisaluwadana.github.io/engineering/)
 
 # Savi Saluwadana
 
-I’m a software engineer in Sri Lanka. I build backend systems, multi-tenant products and tools that AI agents can use safely, and I like owning them end to end: the data model, the API, the client and the deployment.
+I’m a software engineer in Sri Lanka working on platform engineering and agentic AI. I contribute to open-source cloud-native projects, and I build products end to end: the data model, the API, the client and the deployment.
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/about/
-Reviewed: 2026-12-24
+Reviewed: 2026-12-31
 
-## What I’ve built
+## What I’m building
 
 | Project | What it is |
 | --- | --- |
-| [Blu.lk](https://savisaluwadana.github.io/products/blu/) | A professional network where Sri Lanka’s blue-collar workers build a profile, get discovered and find jobs. I built the whole system with Next.js, Laravel and MySQL. Live at [blu.lk](https://blu.lk/). |
-| [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/) | WhatsApp AI agents that answer business enquiries and hand over to staff. FastAPI, Next.js, PostgreSQL and Redis. In pre-release pilot. |
+| [Saelior](https://savisaluwadana.github.io/projects/saelior/) | An agentic business platform where AI agents run approved workflows and people sign off the decisions that matter. In development. |
+| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | A food discovery platform where businesses claim their page and take orders on WhatsApp. I’m co-founder and CTO. Live at [freshpick.lk](https://freshpick.lk/). |
+| [Blu.lk](https://savisaluwadana.github.io/products/blu/) | A professional network where Sri Lanka’s blue-collar workers build a profile, share their work and find jobs. I built the whole system with Next.js, Laravel and MySQL. Live at [blu.lk](https://blu.lk/). |
+| [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/) | Agentic commerce for retailers: an online store with an AI agent that checks real stock and hands over to staff. In pre-release pilot. |
 | [Parallel](https://savisaluwadana.github.io/projects/parallel/) | A business simulation you can rewind, fork and play against an AI manager. Go and Next.js, open source. |
-| [Saelior](https://savisaluwadana.github.io/projects/saelior/) | A platform where teams and AI agents share work and people review it. In development. |
-| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | Grocery commerce for Colombo with recurring deliveries and business ordering. |
 | [Property Management OS](https://savisaluwadana.github.io/products/property-os/) | Rental operations on a Go backend, with AI agents working through the same permissions as people. |
 | [Advance HRIS](https://savisaluwadana.github.io/products/advance-hris/) | HR software with a desktop app that keeps working offline and syncs later. |
 | [EventMesh](https://savisaluwadana.github.io/projects/eventmesh/) | Event discovery and bookings on a Go backend. Local pilot. |
 
 See [all projects](https://savisaluwadana.github.io/products/) or the [public source code](https://savisaluwadana.github.io/open-source/).
 
+## Open source
+
+| Project | Role | What it is |
+| --- | --- | --- |
+| [OpenRiti](https://openriti.dev/) | [Contributor](https://github.com/openriti-platform/website/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana) | An open-source developer platform for running apps and AI agents on Kubernetes. A CNCF Sandbox project, formerly OpenChoreo. |
+| [OpenTelemetry](https://opentelemetry.io/) | [Contributor](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana) | The open standard for collecting traces, metrics and logs. |
+| [Platform Mesh](https://github.com/platform-mesh/platform-mesh) | [Contributor](https://github.com/platform-mesh/platform-mesh/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana) | A multi-tenant developer platform with a Kubernetes-style control plane. |
+| [ThunderID](https://github.com/thunder-id/thunderid) | [Contributor](https://github.com/thunder-id/thunderid/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana) | Open-source identity and access management for people, AI agents and machines. |
+
 ## What I’m good at
 
 | Area | Detail |
 | --- | --- |
+| Platform engineering | Kubernetes developer platforms, containers, CI/CD and observability that help other developers ship. See [paved roads](https://savisaluwadana.github.io/insights/platform-engineering-paved-road/). |
+| Agentic AI | Agents that use tools through real permissions, know when to stop and ask a person when it matters. See [agentic systems](https://savisaluwadana.github.io/engineering/agentic-systems/). |
 | Backend systems | APIs in Go, TypeScript and Rust: authentication, transactions, background work and data that stays consistent when requests collide. |
 | Multi-tenant products | Keeping each customer’s data separate from the database up. See [PostgreSQL multi-tenancy](https://savisaluwadana.github.io/insights/postgres-multitenancy-boundaries/). |
-| Safe AI agents | Agents that use tools through real permissions, know when to stop and ask a person when it matters. See [agentic systems](https://savisaluwadana.github.io/engineering/agentic-systems/). |
 | Failure and recovery | Retries that don’t charge twice, offline sync and workflows that survive a crash. Try it in the [lab](https://savisaluwadana.github.io/lab/). |
 | Full-stack delivery | Next.js, React and Flutter clients on top of the APIs I design. |
-| Platform engineering | Containers, Kubernetes, CI/CD and tools that help other developers ship. See [paved roads](https://savisaluwadana.github.io/insights/platform-engineering-paved-road/). |
 
 ## Experience
 
 | Where | What I did |
 | --- | --- |
+| [FreshPick](https://freshpick.lk/about) | Co-founder and CTO. |
 | WSO2 (now Choreo Labs) | Intern, until November 2026. |
-| [OpenRiti](https://openriti.dev/) | Development, technical content and community for an open-source developer platform on Kubernetes, a CNCF Sandbox project formerly called OpenChoreo. |
+| [Freelance](https://savisaluwadana.github.io/freelance/) | Open to platform engineering and agentic AI projects. |
 
 ## Education
 
@@ -255,15 +272,23 @@ For work or collaboration, use the [contact page](https://savisaluwadana.github.
 
 ### Who is Savi Saluwadana?
 
-Savi Saluwadana is a software engineer in Sri Lanka who builds backend systems, multi-tenant products and tools that AI agents can use safely, mostly in Go, TypeScript and Rust.
+Savi Saluwadana is a software engineer in Sri Lanka working on platform engineering and agentic AI. Savi contributes to OpenRiti, OpenTelemetry and Platform Mesh, is co-founder and CTO of FreshPick, and builds Saelior, Travrenzo and Blu.lk.
+
+### What does Savi Saluwadana work on?
+
+Platform engineering and agentic AI: developer platforms on Kubernetes, and AI agents that use tools through real permissions and ask a person when it matters. The work is mostly in Go, TypeScript and Rust.
+
+### Which open-source projects does Savi Saluwadana contribute to?
+
+[OpenRiti](https://openriti.dev/), [OpenTelemetry](https://opentelemetry.io/), [Platform Mesh](https://github.com/platform-mesh/platform-mesh) and [ThunderID](https://github.com/thunder-id/thunderid). See [open source](https://savisaluwadana.github.io/open-source/).
 
 ### What has Savi Saluwadana built?
 
-Projects include [Blu.lk](https://savisaluwadana.github.io/products/blu/), a professional network for blue-collar workers, [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/), WhatsApp AI agents for businesses, and [Parallel](https://savisaluwadana.github.io/projects/parallel/), an open-source business simulation.
+[Saelior](https://savisaluwadana.github.io/projects/saelior/), an agentic business platform. [FreshPick](https://savisaluwadana.github.io/products/freshpick/), a food discovery platform. [Blu.lk](https://savisaluwadana.github.io/products/blu/), a professional network for blue-collar workers. [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/), agentic commerce for retailers.
 
-### How can I contact Savi about engineering work?
+### Is Savi Saluwadana available for freelance work?
 
-Email savisaluwadana@gmail.com or use the [contact page](https://savisaluwadana.github.io/contact.html).
+Yes, for platform engineering, agentic AI and backend projects. See [freelance work](https://savisaluwadana.github.io/freelance/) or email savisaluwadana@gmail.com.
 
 
 ---
@@ -274,7 +299,7 @@ A reference to the boundaries behind my product work: where authority lives, how
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/engineering/
-Reviewed: 2026-11-12
+Reviewed: 2026-12-31
 
 ## AI agents and MCP access boundaries
 
@@ -303,15 +328,15 @@ A SaaS interface and a tenant-isolated backend are separate architectural concer
 
 The reference point is the server-side rule: who can read or change a record, which organization owns it, and which transaction maintains its integrity. A dashboard or plan selector does not establish those guarantees by itself.
 
-## Bookings, recurring orders and payment workflows
+## Bookings, requests and payment workflows
 
 | Project | Documented transaction boundary |
 | --- | --- |
 | [Avara Real Estate](https://savisaluwadana.github.io/products/avara/) | Property and booking workflows connect to PayHere payment callbacks and S3 media. Payment and storage integrations need deployment-specific configuration. |
-| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | Next.js and PostgreSQL support food commerce and scheduled recurring delivery. Checkout and subscription baskets currently use cash on delivery; automatic recurring card charging is not implemented. |
+| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | A customer’s order or booking request is saved, then opened as a WhatsApp message to the business. It counts as confirmed only when the owner marks it confirmed. FreshPick takes no payment. |
 | [EventOS](https://savisaluwadana.github.io/products/eventos/) | Matching and event procurement use a Next.js/PostgreSQL application. Payment evidence is submitted and reconciled manually in the current MVP. |
 
-A booking, a recurring order and a payment represent different state changes. Keeping those boundaries explicit makes the architecture easier to inspect and prevents a delivery schedule from being mistaken for automated billing.
+A booking, a request and a payment represent different state changes. Keeping those boundaries explicit makes the architecture easier to inspect and prevents a saved request from being mistaken for a confirmed order.
 
 ## Read the source and current scope
 
@@ -399,29 +424,31 @@ See the [broader architecture reference](https://savisaluwadana.github.io/engine
 
 ---
 
-# Public repositories and design notes.
+# Open source.
 
-I build software with source code and design decisions that others can inspect. Public repository access does not automatically grant an open-source licence.
+I contribute to open-source projects in platform engineering, observability and identity, and I keep some of my own code public so others can inspect it.
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/open-source/
-Reviewed: 2026-11-12
+Reviewed: 2026-12-31
 
-## Merged open-source contributions
+## Projects I contribute to
 
-| Project | What I changed | Merged pull requests |
+| Project | Role | What it is |
 | --- | --- | --- |
-| [Platform Mesh](https://github.com/platform-mesh/platform-mesh) | I fixed how the backup operator reports restore errors, checks shard readiness and sets the initial backup status. | [#919](https://github.com/platform-mesh/platform-mesh/pull/919) · [#920](https://github.com/platform-mesh/platform-mesh/pull/920) · [#921](https://github.com/platform-mesh/platform-mesh/pull/921) |
-| [ThunderID](https://github.com/thunder-id/thunderid) | I fixed inline code wrapping in the documentation so long snippets stay within the page on narrow screens. | [#7417](https://github.com/thunder-id/thunderid/pull/7417) |
+| [OpenRiti](https://openriti.dev/) | [Contributor](https://github.com/openriti-platform/website/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana) | An open-source developer platform for running apps and AI agents on Kubernetes. A CNCF Sandbox project, formerly OpenChoreo. |
+| [OpenTelemetry](https://opentelemetry.io/) | [Contributor](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana) | The open standard for collecting traces, metrics and logs. |
+| [Platform Mesh](https://github.com/platform-mesh/platform-mesh) | [Contributor](https://github.com/platform-mesh/platform-mesh/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana) | A multi-tenant developer platform with a Kubernetes-style control plane. |
+| [ThunderID](https://github.com/thunder-id/thunderid) | [Contributor](https://github.com/thunder-id/thunderid/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana) | Open-source identity and access management for people, AI agents and machines. |
 
 ## Public repositories you can inspect
 
-These seven repositories are publicly accessible. The project pages link to setup steps, design decisions, trade-offs and unfinished work. Only the research project currently has a confirmed open-source licence.
+These seven repositories are publicly accessible. Public access does not automatically grant an open-source licence, and only the research project currently has a confirmed one. The project pages link to setup steps, design decisions, trade-offs and unfinished work.
 
 | Project and source | What to inspect | Licence | Run locally |
 | --- | --- | --- | --- |
 | [Avara Real Estate](https://github.com/RealEstateSassApplication/AvaraRealEstate) · [Architecture overview](https://savisaluwadana.github.io/products/avara/) | Sri Lankan property discovery and intelligence, with existing transaction and host workflows. Next.js API → MongoDB; separate S3 and PayHere integrations | Proprietary, all rights reserved | Configure MongoDB and environment variables; npm install; npm run dev |
-| [FreshPick / FreshOnTime](https://github.com/FreshOnTime/newfreshontimewebsite) · [Architecture overview](https://savisaluwadana.github.io/products/freshpick/) | Food commerce, producer onboarding and scheduled recurring deliveries in Colombo. Next.js → Prisma / PostgreSQL → recurring delivery + media storage | No licence identified | Set development environment variables; npm ci; npm run db:migrate; npm run dev |
+| [FreshPick](https://github.com/FreshOnTime/newfreshontimewebsite) · [Architecture overview](https://savisaluwadana.github.io/products/freshpick/) | Food discovery, claimable business pages and WhatsApp orders and bookings in Sri Lanka. Next.js → Prisma / PostgreSQL → WhatsApp handoff + media storage | No licence identified | Set development environment variables; npm ci; npm run db:migrate; npm run dev |
 | [Property Management OS](https://github.com/RealEstateSassApplication/property-management-OS) · [Architecture overview](https://savisaluwadana.github.io/products/property-os/) | Multi-tenant rental operations and controlled agent-assisted work. Next.js → Go modular monolith → PostgreSQL → Outbox worker → MCP | No licence identified | Set values from .env.example; docker compose up --build |
 | [RapidReach](https://github.com/savisaluwadana/RapidReachBloWebsite) · [Architecture overview](https://savisaluwadana.github.io/products/rapidreach/) | Developer publishing and tool discovery with a small CMS. Next.js → MongoDB → object storage | No licence identified | Configure MongoDB in .env.local; npm install; npm run dev |
 | [Advance HRIS](https://github.com/SilverLine-Ravija/Advance-HIRS-System) · [Architecture overview](https://savisaluwadana.github.io/products/advance-hris/) | Hybrid web and local-first desktop HR operations. Next.js Web + Wails / React Desktop → Go API → PostgreSQL | No licence identified | Configure .env from example; docker compose up --build (demo setup) |
@@ -447,27 +474,74 @@ For a specific change, start with the repository's README and issue tracker. You
 
 ---
 
+# Freelance platform engineering and agentic AI.
+
+I’m open to freelance projects with teams that need an AI agent they can trust, a better way to ship software, or a product built end to end. I’m based in Sri Lanka and work remotely.
+
+By: Savi Saluwadana
+Canonical page: https://savisaluwadana.github.io/freelance/
+Reviewed: 2026-12-31
+
+## What I can help with
+
+| Area | Typical project |
+| --- | --- |
+| Agentic AI | AI agents that work inside your existing systems, MCP servers for your own tools, and approval steps so a person signs off the risky actions. |
+| Platform engineering | Kubernetes setup, CI/CD pipelines, internal developer platforms and observability with OpenTelemetry. |
+| Backend and product | Multi-tenant SaaS, APIs in Go or TypeScript, and full products with a Next.js front end. |
+
+## Work you can look at
+
+| Area | Where to look |
+| --- | --- |
+| Agentic AI | [Property Management OS](https://savisaluwadana.github.io/products/property-os/), where agents go through the same permissions as people. [Saelior](https://savisaluwadana.github.io/projects/saelior/) is in development and [Travrenzo](https://savisaluwadana.github.io/projects/travrenzo/) is in pilot. |
+| Platform engineering | Contributor to [OpenRiti, OpenTelemetry and Platform Mesh](https://savisaluwadana.github.io/open-source/). |
+| Backend and product | [Blu.lk](https://savisaluwadana.github.io/products/blu/) and [FreshPick](https://savisaluwadana.github.io/products/freshpick/), both live. |
+
+I also write about [MCP permission boundaries](https://savisaluwadana.github.io/insights/mcp-permission-boundaries/), [durable agentic workflows](https://savisaluwadana.github.io/insights/durable-agentic-workflows/) and [platform engineering](https://savisaluwadana.github.io/insights/platform-engineering-paved-road/).
+
+## How to start
+
+Email savisaluwadana@gmail.com or use the [contact page](https://savisaluwadana.github.io/contact.html). Tell me the problem, what you have today and when you need it.
+
+## Quick answers
+
+### What kind of freelance work does Savi Saluwadana take?
+
+Platform engineering, agentic AI and backend or full-stack product work.
+
+### Can Savi add an AI agent to software we already use?
+
+Yes, if that software has an API or a database the agent can safely reach. The agent gets its own permissions, and a person approves the actions you choose.
+
+### Where is Savi based?
+
+Sri Lanka, working remotely.
+
+
+---
+
 # Travrenzo
 
-Travrenzo is a customer-engagement platform for businesses, starting with WhatsApp. An AI agent answers product questions and collects lead or booking details, then hands the conversation to a person when it needs judgement.
+Travrenzo is an agentic e-commerce platform, starting with clothing and fashion retailers. It gives a shop its own online store and an AI agent that checks real stock and prices, prepares the cart and hands the conversation to staff when it needs a person.
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/projects/travrenzo/
-Reviewed: 2026-12-24
+Reviewed: 2026-12-31
 
 ## The problem
 
-Small businesses take orders, questions and bookings over chat. The same questions repeat all day, good leads wait too long, and a generic bot guesses when it should ask a person.
+Small retailers sell through chat. The same questions about size, stock and price repeat all day, good leads wait too long, and a generic bot guesses when it should check the stock or ask a person.
 
 ## How it is built
 
 | Part | Responsibility |
 | --- | --- |
-| WhatsApp agents | Answer enquiries using the business’s own catalogue and policies. |
+| Shopping agent | Answers questions from the shop’s own catalogue, recommends products and prepares carts. Customers confirm orders themselves. |
 | FastAPI gateway | Receives messages and runs the agent for the right business. |
 | Tenant MCP tools | Give each business’s agent access only to the tools approved for that business. |
 | PostgreSQL and Redis | Store business data and conversation state. |
-| Next.js dashboard | Lets staff follow conversations and take over. |
+| Next.js store and workspace | The shop’s storefront, plus one place for staff to manage products, orders and conversations. |
 
 ## When a person takes over
 
@@ -477,7 +551,7 @@ Related reading: [MCP permission boundaries](https://savisaluwadana.github.io/in
 
 ## Current status and evidence
 
-Travrenzo is in pre-release, with WhatsApp pilots scoped individually. Instagram and website chat are planned, not available. The source code is private.
+The platform is in pre-release and offered as a pilot. Website chat is in the development build, WhatsApp is a test channel and Instagram is planned. The source code is private.
 
 Visit the [Travrenzo website](https://www.travrenzo.com/) for the product overview.
 
@@ -526,15 +600,30 @@ The [source code is on GitHub](https://github.com/savisaluwadana/KiroFrankenstei
 
 # Saelior
 
-Saelior is an agentic business operating platform in development. It explores how departments can coordinate AI-assisted tasks, workflows and human decisions within a shared business context.
+Saelior is my agentic business platform, in development. The idea: you say what you want done, Saelior finds the approved workflow for it and attaches an AI agent, and people approve the decisions that matter.
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/projects/saelior/
-Reviewed: 2026-11-24
+Reviewed: 2026-12-31
 
 ## The problem
 
 Business work often crosses departmental boundaries. Information, approvals and operational tools are fragmented across systems. Saelior explores how agents and structured workflows can coordinate work without removing human accountability.
+
+## How it is meant to work
+
+| Step | What happens |
+| --- | --- |
+| Ask | Someone describes the result they need, such as fewer invoice corrections. |
+| Match | Saelior looks for a workflow the business has already approved. |
+| Run | It sets up the workflow and attaches an agent with the right context and permitted tools. |
+| Approve | A person reviews the decisions that matter, and each result can be traced back to its decision. |
+
+This describes the design. The demos on the website use fictional data and do not run live agents.
+
+## What you can try today
+
+The [Saelior website](https://saelior.com/) has a Studio for designing agent workflows on a node canvas and exporting them as PDF, SVG, JSON or Markdown.
 
 ## Architecture direction
 
@@ -558,7 +647,7 @@ Read [agentic systems architecture](https://savisaluwadana.github.io/engineering
 
 ## Current status and evidence
 
-The platform is in development. The public website presents the product vision and illustrative workflows; these do not establish production availability, customer adoption or commercial outcomes.
+The platform is in development. The public website presents the product direction and illustrative workflows; it does not show live customers or production use.
 
 Visit the [official Saelior website](https://saelior.com/) for the public product overview. Source code is not listed as public in this portfolio.
 
@@ -1332,7 +1421,7 @@ Source: https://github.com/RealEstateSassApplication/AvaraRealEstate/blob/main/R
 
 By / portfolio contribution: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/products/blu/
-Reviewed: 2026-12-24
+Reviewed: 2026-12-31
 
 A professional network and discovery platform for Sri Lanka’s blue-collar workers. Tradespeople build a public profile, show their work and find jobs, and employers search for them by trade and district. Built end to end by Savi Saluwadana.
 
@@ -1349,7 +1438,11 @@ A professional network, talent directory and job board for skilled workers in Sr
 - A directory of professionals, searchable by trade and district.
 - Company pages, job listings and applications using a Blu profile.
 - Identity and qualification checks, shown separately from self-declared details.
+- A work updates feed with before and after posts, filtered by trade.
+- The Blu Journal, with trade guides and home care advice.
+- A hardware store finder covering all 25 districts.
 - Free trade tools, including quotes, invoices, warranty certificates and wire sizing.
+- The site in English, Sinhala and Tamil.
 
 ## Workflow
 
@@ -1362,7 +1455,7 @@ A professional network, talent directory and job board for skilled workers in Sr
 
 Next.js web platform → Laravel API → MySQL
 
-- Next.js web platform: Public profiles, directory, job listings, employer portal and trade tools.
+- Next.js web platform: Public profiles, directory, work updates, Blu Journal, job listings, employer portal and trade tools.
 - Laravel API: Accounts, profiles, verification, companies, jobs and administration.
 - MySQL: Profile, company, job and verification records.
 
@@ -1375,46 +1468,49 @@ Source: https://blu.lk/
 
 ---
 
-# FreshPick / FreshOnTime
+# FreshPick
 
 By / portfolio contribution: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/products/freshpick/
-Reviewed: 2026-11-12
+Reviewed: 2026-12-31
 
-A premium food-commerce platform for Colombo bringing together fresh groceries, local products, prepared meals, recurring delivery and business ordering in one customer experience.
+A food discovery platform that starts in Sri Lanka. People find restaurants, coffee shops, bakeries and food makers, and businesses claim their page and take orders or bookings on WhatsApp. Savi Saluwadana is co-founder and CTO.
 
 ## Users and purpose
 
-Grocery shoppers, local producers, business buyers and administrators.
+People looking for food, independent food businesses and administrators.
 
-Food commerce, producer onboarding and scheduled recurring deliveries in Colombo.
+Food discovery, claimable business pages and WhatsApp orders and bookings in Sri Lanka.
 
 ## Capabilities
 
-- Catalog browsing, product discovery and customer shopping.
-- Producer onboarding, admin operations and business enquiries.
-- Subscription baskets and recurring-order delivery scheduling.
-- Public read-only catalog tools through MCP.
+- Search for food, businesses, products and stories, filtered by town or area.
+- Listings for coffee shops, bakeries, restaurants, food brands and food trucks.
+- Business owners can claim an existing listing and manage the page themselves.
+- Orders and bookings sent to the business on WhatsApp, if the owner turns them on.
+- A Business Studio for menus, products and articles.
+- Product search for AI agents through MCP.
 
 ## Workflow
 
-1. A shopper chooses catalog items or a recurring basket.
-2. Next.js validates the request and domain services persist orders through Prisma.
-3. PostgreSQL holds catalog, order and delivery state; scheduling advances due deliveries.
-4. Media and transactional messages use their configured storage and email integrations.
+1. FreshPick reviews and publishes an independent listing, or a business applies for its own page.
+2. The owner claims the listing and adds a WhatsApp number and any corrections.
+3. A person reviews the claim, then the page moves to the owner’s account.
+4. A customer sends an order or booking request on WhatsApp, and the owner confirms it directly.
 
 ## Architecture
 
-Next.js → Prisma / PostgreSQL → recurring delivery + media storage
+Next.js → Prisma / PostgreSQL → WhatsApp handoff + media storage
 
-- Next.js: Storefront, producer and admin interfaces, API routes and public MCP catalog access.
-- Prisma + PostgreSQL: Catalog, order, subscription and delivery records.
-- Scheduled workflows: Recurring deliveries and transactional communications.
-- Storage adapter: Durable product and editorial images.
+- Next.js: Public listings, Business Studio, admin review and API routes.
+- Prisma + PostgreSQL: Listing, claim, request and account records.
+- WhatsApp handoff: Opens a prepared message from the customer to the business.
+- MCP server: Lets AI agents search the product catalogue.
+- Storage adapter: Business, product and article images.
 
 ## Current scope
 
-Customer checkout and subscription baskets currently use cash on delivery. Automatic recurring card charging is not implemented. Subscription baskets and recurring grocery orders are distinct workflows.
+FreshPick does not sell food, take payments or deliver. A saved request is not a confirmed order until the business confirms it. The earlier grocery and recurring-delivery service is no longer the public product.
 
 ## Run locally
 
@@ -1422,13 +1518,13 @@ Set development environment variables; npm ci; npm run db:migrate; npm run dev
 
 ## Design decision and trade-off
 
-Next.js route handlers enforce commerce rules using Prisma and PostgreSQL.
+Details sent with a claim are held for review and never written straight to the public listing.
 
-Trade-off: One app keeps order transitions together; background jobs and integrations need separate scheduling.
+Trade-off: A person checks every claim, which protects businesses but takes longer than automatic approval.
 
 ## Unfinished
 
-Automatic recurring card charging is not implemented; agentic commerce is planned.
+Paid plans are activated by hand. Automated billing is not live.
 
 Licence: No licence identified
 

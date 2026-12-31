@@ -65,16 +65,16 @@ export async function buildEntryPages({ root, base, updated, schemaModified, pro
     throw new Error(`Unknown reference block: ${block.type}`);
   };
   const directory = {
-    path: '/products/', reviewed: '2026-12-24', title: 'Projects by Industry & Architecture | Savi Saluwadana',
+    path: '/products/', reviewed: '2026-12-31', title: 'Projects by Industry & Architecture | Savi Saluwadana',
     heading: 'Projects', label: 'Products and architecture',
     description: `Explore ${products.length} software project overviews across ${content.groups.length} industry categories, including architecture decisions, source references and contribution boundaries.`,
     intro: 'The main projects first, then everything else by industry. Each page covers who it is for, how it works and how it is built.',
     sections: [{ id: 'featured-development', title: 'Main projects', blocks: [{ type: 'table', headers: ['Project', 'What it is'], rows: [
-      ['[Blu.lk](/products/blu/)', 'A professional network where blue-collar workers get discovered and find jobs. Live.'],
-      ['[Travrenzo](/projects/travrenzo/)', 'WhatsApp AI agents for businesses, with handover to staff. Pre-release pilot.'],
+      ['[Saelior](/projects/saelior/)', 'An agentic business platform where AI agents run approved workflows and people sign off. In development.'],
+      ['[FreshPick](/products/freshpick/)', 'Food discovery for Sri Lanka, with claimable business pages and WhatsApp orders. Live.'],
+      ['[Blu.lk](/products/blu/)', 'A professional network where blue-collar workers share their work and find jobs. Live.'],
+      ['[Travrenzo](/projects/travrenzo/)', 'Agentic commerce for retailers, with handover to staff. Pre-release pilot.'],
       ['[Parallel](/projects/parallel/)', 'A business simulation you can rewind, fork and play against an AI manager. Public source.'],
-      ['[Saelior](/projects/saelior/)', 'A platform where teams and AI agents share work and people review it. In development.'],
-      ['[FreshPick](/products/freshpick/)', 'Groceries on repeat for Colombo, with scheduled deliveries. Public source.'],
       ['[EventMesh](/projects/eventmesh/)', 'Event discovery and bookings on a Go backend. Local pilot.']
     ] }] }, ...content.groups.map(group => ({
       id: group.id, title: group.title,
@@ -114,6 +114,7 @@ export async function buildEntryPages({ root, base, updated, schemaModified, pro
     else {
       const citations = page.sections.flatMap(s => s.blocks.filter(b => b.type === 'list').flatMap(b => b.items)).map(s => s.match(/\]\((https:[^)]+)\)/)?.[1]).filter(Boolean);
       pageNode.mainEntity = { '@id': `${canonical}#reference` };
+      if (page.service) graph.push(...page.service.map((name, i) => ({ '@type': 'Service', '@id': `${canonical}#service-${i + 1}`, name, serviceType: name, url: canonical, provider: { '@id': person['@id'] } })));
       if (page.path.startsWith('/projects/')) graph.push({ '@type': 'SoftwareApplication', '@id': `${canonical}#software`, name: page.name, url: canonical, description: page.description, applicationCategory: 'BusinessApplication', contributor: { '@id': person['@id'] }, mainEntityOfPage: { '@id': pageNode['@id'] }, ...(page.external ? { sameAs: [page.external.url] } : {}) });
       graph.push({ '@type': 'CreativeWork', '@id': `${canonical}#reference`, name: page.heading, url: canonical, description: page.description, author: { '@id': person['@id'] }, inLanguage: 'en', dateModified: reviewedSchema, citation: citations });
     }

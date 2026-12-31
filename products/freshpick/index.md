@@ -1,43 +1,46 @@
-# FreshPick / FreshOnTime
+# FreshPick
 
 By / portfolio contribution: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/products/freshpick/
-Reviewed: 2026-11-12
+Reviewed: 2026-12-31
 
-A premium food-commerce platform for Colombo bringing together fresh groceries, local products, prepared meals, recurring delivery and business ordering in one customer experience.
+A food discovery platform that starts in Sri Lanka. People find restaurants, coffee shops, bakeries and food makers, and businesses claim their page and take orders or bookings on WhatsApp. Savi Saluwadana is co-founder and CTO.
 
 ## Users and purpose
 
-Grocery shoppers, local producers, business buyers and administrators.
+People looking for food, independent food businesses and administrators.
 
-Food commerce, producer onboarding and scheduled recurring deliveries in Colombo.
+Food discovery, claimable business pages and WhatsApp orders and bookings in Sri Lanka.
 
 ## Capabilities
 
-- Catalog browsing, product discovery and customer shopping.
-- Producer onboarding, admin operations and business enquiries.
-- Subscription baskets and recurring-order delivery scheduling.
-- Public read-only catalog tools through MCP.
+- Search for food, businesses, products and stories, filtered by town or area.
+- Listings for coffee shops, bakeries, restaurants, food brands and food trucks.
+- Business owners can claim an existing listing and manage the page themselves.
+- Orders and bookings sent to the business on WhatsApp, if the owner turns them on.
+- A Business Studio for menus, products and articles.
+- Product search for AI agents through MCP.
 
 ## Workflow
 
-1. A shopper chooses catalog items or a recurring basket.
-2. Next.js validates the request and domain services persist orders through Prisma.
-3. PostgreSQL holds catalog, order and delivery state; scheduling advances due deliveries.
-4. Media and transactional messages use their configured storage and email integrations.
+1. FreshPick reviews and publishes an independent listing, or a business applies for its own page.
+2. The owner claims the listing and adds a WhatsApp number and any corrections.
+3. A person reviews the claim, then the page moves to the owner’s account.
+4. A customer sends an order or booking request on WhatsApp, and the owner confirms it directly.
 
 ## Architecture
 
-Next.js → Prisma / PostgreSQL → recurring delivery + media storage
+Next.js → Prisma / PostgreSQL → WhatsApp handoff + media storage
 
-- Next.js: Storefront, producer and admin interfaces, API routes and public MCP catalog access.
-- Prisma + PostgreSQL: Catalog, order, subscription and delivery records.
-- Scheduled workflows: Recurring deliveries and transactional communications.
-- Storage adapter: Durable product and editorial images.
+- Next.js: Public listings, Business Studio, admin review and API routes.
+- Prisma + PostgreSQL: Listing, claim, request and account records.
+- WhatsApp handoff: Opens a prepared message from the customer to the business.
+- MCP server: Lets AI agents search the product catalogue.
+- Storage adapter: Business, product and article images.
 
 ## Current scope
 
-Customer checkout and subscription baskets currently use cash on delivery. Automatic recurring card charging is not implemented. Subscription baskets and recurring grocery orders are distinct workflows.
+FreshPick does not sell food, take payments or deliver. A saved request is not a confirmed order until the business confirms it. The earlier grocery and recurring-delivery service is no longer the public product.
 
 ## Run locally
 
@@ -45,13 +48,13 @@ Set development environment variables; npm ci; npm run db:migrate; npm run dev
 
 ## Design decision and trade-off
 
-Next.js route handlers enforce commerce rules using Prisma and PostgreSQL.
+Details sent with a claim are held for review and never written straight to the public listing.
 
-Trade-off: One app keeps order transitions together; background jobs and integrations need separate scheduling.
+Trade-off: A person checks every claim, which protects businesses but takes longer than automatic approval.
 
 ## Unfinished
 
-Automatic recurring card charging is not implemented; agentic commerce is planned.
+Paid plans are activated by hand. Automated billing is not live.
 
 Licence: No licence identified
 
