@@ -2,7 +2,7 @@
 
 By / portfolio contribution: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/products/blu/
-Reviewed: 2026-12-24
+Reviewed: 2026-12-31
 
 A professional network and discovery platform for Sri Lanka’s blue-collar workers. Tradespeople build a public profile, show their work and find jobs, and employers search for them by trade and district. Built end to end by Savi Saluwadana.
 
@@ -19,7 +19,11 @@ A professional network, talent directory and job board for skilled workers in Sr
 - A directory of professionals, searchable by trade and district.
 - Company pages, job listings and applications using a Blu profile.
 - Identity and qualification checks, shown separately from self-declared details.
+- A work updates feed with before and after posts, filtered by trade.
+- The Blu Journal, with trade guides and home care advice.
+- A hardware store finder covering all 25 districts.
 - Free trade tools, including quotes, invoices, warranty certificates and wire sizing.
+- The site in English, Sinhala and Tamil.
 
 ## Workflow
 
@@ -32,7 +36,7 @@ A professional network, talent directory and job board for skilled workers in Sr
 
 Next.js web platform → Laravel API → MySQL
 
-- Next.js web platform: Public profiles, directory, job listings, employer portal and trade tools.
+- Next.js web platform: Public profiles, directory, work updates, Blu Journal, job listings, employer portal and trade tools.
 - Laravel API: Accounts, profiles, verification, companies, jobs and administration.
 - MySQL: Profile, company, job and verification records.
 

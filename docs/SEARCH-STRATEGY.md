@@ -10,6 +10,8 @@ These are hypotheses, not measured keyword volume or live positions. Do not crea
 | --- | --- | --- |
 | Savi Saluwadana / software engineer Sri Lanka | / | Professional identity, selected work, navigation |
 | Savi Saluwadana biography, education and interests | /about/ | Owner-authored biography, past internship, education status and official profiles |
+| Savi Saluwadana open source, OpenRiti / OpenTelemetry / Platform Mesh contributor | /open-source/ | Projects, role and merged pull requests |
+| Freelance platform engineer / freelance AI agent developer | /freelance/ | Services, related work and contact |
 | Savi Saluwadana projects | /products/ | Project scope and industry links |
 | Software architecture portfolio | /engineering/ | Application and data boundaries |
 | Agentic AI architecture examples | /engineering/agentic-systems/ | Tool and workflow authority |

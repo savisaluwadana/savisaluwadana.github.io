@@ -1,24 +1,24 @@
 # Travrenzo
 
-Travrenzo is a customer-engagement platform for businesses, starting with WhatsApp. An AI agent answers product questions and collects lead or booking details, then hands the conversation to a person when it needs judgement.
+Travrenzo is an agentic e-commerce platform, starting with clothing and fashion retailers. It gives a shop its own online store and an AI agent that checks real stock and prices, prepares the cart and hands the conversation to staff when it needs a person.
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/projects/travrenzo/
-Reviewed: 2026-12-24
+Reviewed: 2026-12-31
 
 ## The problem
 
-Small businesses take orders, questions and bookings over chat. The same questions repeat all day, good leads wait too long, and a generic bot guesses when it should ask a person.
+Small retailers sell through chat. The same questions about size, stock and price repeat all day, good leads wait too long, and a generic bot guesses when it should check the stock or ask a person.
 
 ## How it is built
 
 | Part | Responsibility |
 | --- | --- |
-| WhatsApp agents | Answer enquiries using the business’s own catalogue and policies. |
+| Shopping agent | Answers questions from the shop’s own catalogue, recommends products and prepares carts. Customers confirm orders themselves. |
 | FastAPI gateway | Receives messages and runs the agent for the right business. |
 | Tenant MCP tools | Give each business’s agent access only to the tools approved for that business. |
 | PostgreSQL and Redis | Store business data and conversation state. |
-| Next.js dashboard | Lets staff follow conversations and take over. |
+| Next.js store and workspace | The shop’s storefront, plus one place for staff to manage products, orders and conversations. |
 
 ## When a person takes over
 
@@ -28,6 +28,6 @@ Related reading: [MCP permission boundaries](https://savisaluwadana.github.io/in
 
 ## Current status and evidence
 
-Travrenzo is in pre-release, with WhatsApp pilots scoped individually. Instagram and website chat are planned, not available. The source code is private.
+The platform is in pre-release and offered as a pilot. Website chat is in the development build, WhatsApp is a test channel and Instagram is planned. The source code is private.
 
 Visit the [Travrenzo website](https://www.travrenzo.com/) for the product overview.

@@ -1,14 +1,29 @@
 # Saelior
 
-Saelior is an agentic business operating platform in development. It explores how departments can coordinate AI-assisted tasks, workflows and human decisions within a shared business context.
+Saelior is my agentic business platform, in development. The idea: you say what you want done, Saelior finds the approved workflow for it and attaches an AI agent, and people approve the decisions that matter.
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/projects/saelior/
-Reviewed: 2026-11-24
+Reviewed: 2026-12-31
 
 ## The problem
 
 Business work often crosses departmental boundaries. Information, approvals and operational tools are fragmented across systems. Saelior explores how agents and structured workflows can coordinate work without removing human accountability.
+
+## How it is meant to work
+
+| Step | What happens |
+| --- | --- |
+| Ask | Someone describes the result they need, such as fewer invoice corrections. |
+| Match | Saelior looks for a workflow the business has already approved. |
+| Run | It sets up the workflow and attaches an agent with the right context and permitted tools. |
+| Approve | A person reviews the decisions that matter, and each result can be traced back to its decision. |
+
+This describes the design. The demos on the website use fictional data and do not run live agents.
+
+## What you can try today
+
+The [Saelior website](https://saelior.com/) has a Studio for designing agent workflows on a node canvas and exporting them as PDF, SVG, JSON or Markdown.
 
 ## Architecture direction
 
@@ -32,6 +47,6 @@ Read [agentic systems architecture](https://savisaluwadana.github.io/engineering
 
 ## Current status and evidence
 
-The platform is in development. The public website presents the product vision and illustrative workflows; these do not establish production availability, customer adoption or commercial outcomes.
+The platform is in development. The public website presents the product direction and illustrative workflows; it does not show live customers or production use.
 
 Visit the [official Saelior website](https://saelior.com/) for the public product overview. Source code is not listed as public in this portfolio.

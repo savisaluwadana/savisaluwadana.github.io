@@ -21,7 +21,7 @@
     {
       "id": "food-retail",
       "title": "Food, retail & hospitality",
-      "description": "Food commerce, checkout, inventory and restaurant operations.",
+      "description": "Food discovery, checkout, inventory and restaurant operations.",
       "products": [
         "freshpick",
         "nexus-pos",
@@ -89,15 +89,15 @@
   "pages": [
     {
       "path": "/about/",
-      "title": "About Savi Saluwadana | Software Engineer, Sri Lanka",
+      "title": "About Savi Saluwadana | Platform & Agentic AI Engineer",
       "heading": "Savi Saluwadana",
       "label": "About",
-      "description": "Savi Saluwadana is a software engineer in Sri Lanka. Read about the products built, engineering strengths, experience, education and writing.",
-      "intro": "I’m a software engineer in Sri Lanka. I build backend systems, multi-tenant products and tools that AI agents can use safely, and I like owning them end to end: the data model, the API, the client and the deployment.",
+      "description": "Savi Saluwadana is a software engineer in Sri Lanka working on platform engineering and agentic AI. Projects, open source, experience and education.",
+      "intro": "I’m a software engineer in Sri Lanka working on platform engineering and agentic AI. I contribute to open-source cloud-native projects, and I build products end to end: the data model, the API, the client and the deployment.",
       "sections": [
         {
           "id": "product-work",
-          "title": "What I’ve built",
+          "title": "What I’m building",
           "blocks": [
             {
               "type": "table",
@@ -107,24 +107,24 @@
               ],
               "rows": [
                 [
+                  "[Saelior](/projects/saelior/)",
+                  "An agentic business platform where AI agents run approved workflows and people sign off the decisions that matter. In development."
+                ],
+                [
+                  "[FreshPick](/products/freshpick/)",
+                  "A food discovery platform where businesses claim their page and take orders on WhatsApp. I’m co-founder and CTO. Live at [freshpick.lk](https://freshpick.lk/)."
+                ],
+                [
                   "[Blu.lk](/products/blu/)",
-                  "A professional network where Sri Lanka’s blue-collar workers build a profile, get discovered and find jobs. I built the whole system with Next.js, Laravel and MySQL. Live at [blu.lk](https://blu.lk/)."
+                  "A professional network where Sri Lanka’s blue-collar workers build a profile, share their work and find jobs. I built the whole system with Next.js, Laravel and MySQL. Live at [blu.lk](https://blu.lk/)."
                 ],
                 [
                   "[Travrenzo](/projects/travrenzo/)",
-                  "WhatsApp AI agents that answer business enquiries and hand over to staff. FastAPI, Next.js, PostgreSQL and Redis. In pre-release pilot."
+                  "Agentic commerce for retailers: an online store with an AI agent that checks real stock and hands over to staff. In pre-release pilot."
                 ],
                 [
                   "[Parallel](/projects/parallel/)",
                   "A business simulation you can rewind, fork and play against an AI manager. Go and Next.js, open source."
-                ],
-                [
-                  "[Saelior](/projects/saelior/)",
-                  "A platform where teams and AI agents share work and people review it. In development."
-                ],
-                [
-                  "[FreshPick](/products/freshpick/)",
-                  "Grocery commerce for Colombo with recurring deliveries and business ordering."
                 ],
                 [
                   "[Property Management OS](/products/property-os/)",
@@ -147,6 +147,42 @@
           ]
         },
         {
+          "id": "open-source",
+          "title": "Open source",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Project",
+                "Role",
+                "What it is"
+              ],
+              "rows": [
+                [
+                  "[OpenRiti](https://openriti.dev/)",
+                  "[Contributor](https://github.com/openriti-platform/website/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana)",
+                  "An open-source developer platform for running apps and AI agents on Kubernetes. A CNCF Sandbox project, formerly OpenChoreo."
+                ],
+                [
+                  "[OpenTelemetry](https://opentelemetry.io/)",
+                  "[Contributor](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana)",
+                  "The open standard for collecting traces, metrics and logs."
+                ],
+                [
+                  "[Platform Mesh](https://github.com/platform-mesh/platform-mesh)",
+                  "[Contributor](https://github.com/platform-mesh/platform-mesh/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana)",
+                  "A multi-tenant developer platform with a Kubernetes-style control plane."
+                ],
+                [
+                  "[ThunderID](https://github.com/thunder-id/thunderid)",
+                  "[Contributor](https://github.com/thunder-id/thunderid/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana)",
+                  "Open-source identity and access management for people, AI agents and machines."
+                ]
+              ]
+            }
+          ]
+        },
+        {
           "id": "engineering-focus",
           "title": "What I’m good at",
           "blocks": [
@@ -158,6 +194,14 @@
               ],
               "rows": [
                 [
+                  "Platform engineering",
+                  "Kubernetes developer platforms, containers, CI/CD and observability that help other developers ship. See [paved roads](/insights/platform-engineering-paved-road/)."
+                ],
+                [
+                  "Agentic AI",
+                  "Agents that use tools through real permissions, know when to stop and ask a person when it matters. See [agentic systems](/engineering/agentic-systems/)."
+                ],
+                [
                   "Backend systems",
                   "APIs in Go, TypeScript and Rust: authentication, transactions, background work and data that stays consistent when requests collide."
                 ],
@@ -166,20 +210,12 @@
                   "Keeping each customer’s data separate from the database up. See [PostgreSQL multi-tenancy](/insights/postgres-multitenancy-boundaries/)."
                 ],
                 [
-                  "Safe AI agents",
-                  "Agents that use tools through real permissions, know when to stop and ask a person when it matters. See [agentic systems](/engineering/agentic-systems/)."
-                ],
-                [
                   "Failure and recovery",
                   "Retries that don’t charge twice, offline sync and workflows that survive a crash. Try it in the [lab](/lab/)."
                 ],
                 [
                   "Full-stack delivery",
                   "Next.js, React and Flutter clients on top of the APIs I design."
-                ],
-                [
-                  "Platform engineering",
-                  "Containers, Kubernetes, CI/CD and tools that help other developers ship. See [paved roads](/insights/platform-engineering-paved-road/)."
                 ]
               ]
             }
@@ -197,12 +233,16 @@
               ],
               "rows": [
                 [
+                  "[FreshPick](https://freshpick.lk/about)",
+                  "Co-founder and CTO."
+                ],
+                [
                   "WSO2 (now Choreo Labs)",
                   "Intern, until November 2026."
                 ],
                 [
-                  "[OpenRiti](https://openriti.dev)",
-                  "Development, technical content and community for an open-source developer platform on Kubernetes, a CNCF Sandbox project formerly called OpenChoreo."
+                  "[Freelance](/freelance/)",
+                  "Open to platform engineering and agentic AI projects."
                 ]
               ]
             }
@@ -269,22 +309,32 @@
             {
               "type": "qa",
               "question": "Who is Savi Saluwadana?",
-              "answer": "Savi Saluwadana is a software engineer in Sri Lanka who builds backend systems, multi-tenant products and tools that AI agents can use safely, mostly in Go, TypeScript and Rust."
+              "answer": "Savi Saluwadana is a software engineer in Sri Lanka working on platform engineering and agentic AI. Savi contributes to OpenRiti, OpenTelemetry and Platform Mesh, is co-founder and CTO of FreshPick, and builds Saelior, Travrenzo and Blu.lk."
+            },
+            {
+              "type": "qa",
+              "question": "What does Savi Saluwadana work on?",
+              "answer": "Platform engineering and agentic AI: developer platforms on Kubernetes, and AI agents that use tools through real permissions and ask a person when it matters. The work is mostly in Go, TypeScript and Rust."
+            },
+            {
+              "type": "qa",
+              "question": "Which open-source projects does Savi Saluwadana contribute to?",
+              "answer": "[OpenRiti](https://openriti.dev/), [OpenTelemetry](https://opentelemetry.io/), [Platform Mesh](https://github.com/platform-mesh/platform-mesh) and [ThunderID](https://github.com/thunder-id/thunderid). See [open source](/open-source/)."
             },
             {
               "type": "qa",
               "question": "What has Savi Saluwadana built?",
-              "answer": "Projects include [Blu.lk](/products/blu/), a professional network for blue-collar workers, [Travrenzo](/projects/travrenzo/), WhatsApp AI agents for businesses, and [Parallel](/projects/parallel/), an open-source business simulation."
+              "answer": "[Saelior](/projects/saelior/), an agentic business platform. [FreshPick](/products/freshpick/), a food discovery platform. [Blu.lk](/products/blu/), a professional network for blue-collar workers. [Travrenzo](/projects/travrenzo/), agentic commerce for retailers."
             },
             {
               "type": "qa",
-              "question": "How can I contact Savi about engineering work?",
-              "answer": "Email savisaluwadana@gmail.com or use the [contact page](/contact.html)."
+              "question": "Is Savi Saluwadana available for freelance work?",
+              "answer": "Yes, for platform engineering, agentic AI and backend projects. See [freelance work](/freelance/) or email savisaluwadana@gmail.com."
             }
           ]
         }
       ],
-      "reviewed": "2026-12-24"
+      "reviewed": "2026-12-31"
     },
     {
       "path": "/engineering/",
@@ -363,7 +413,7 @@
         },
         {
           "id": "transactions",
-          "title": "Bookings, recurring orders and payment workflows",
+          "title": "Bookings, requests and payment workflows",
           "blocks": [
             {
               "type": "table",
@@ -378,7 +428,7 @@
                 ],
                 [
                   "[FreshPick](/products/freshpick/)",
-                  "Next.js and PostgreSQL support food commerce and scheduled recurring delivery. Checkout and subscription baskets currently use cash on delivery; automatic recurring card charging is not implemented."
+                  "A customer’s order or booking request is saved, then opened as a WhatsApp message to the business. It counts as confirmed only when the owner marks it confirmed. FreshPick takes no payment."
                 ],
                 [
                   "[EventOS](/products/eventos/)",
@@ -388,7 +438,7 @@
             },
             {
               "type": "p",
-              "text": "A booking, a recurring order and a payment represent different state changes. Keeping those boundaries explicit makes the architecture easier to inspect and prevents a delivery schedule from being mistaken for automated billing."
+              "text": "A booking, a request and a payment represent different state changes. Keeping those boundaries explicit makes the architecture easier to inspect and prevents a saved request from being mistaken for a confirmed order."
             }
           ]
         },
@@ -413,7 +463,8 @@
             }
           ]
         }
-      ]
+      ],
+      "reviewed": "2026-12-31"
     },
     {
       "path": "/engineering/agentic-systems/",
@@ -563,35 +614,45 @@
     },
     {
       "path": "/open-source/",
-      "name": "Public repositories and design notes",
-      "breadcrumb": "Public source",
-      "title": "Public Repositories and Source Notes | Savi Saluwadana",
-      "heading": "Public repositories and design notes.",
-      "label": "Source / Public engineering work",
-      "description": "Inspect public software repositories, licensing status, local setup, architecture, design trade-offs and unfinished work.",
-      "intro": "I build software with source code and design decisions that others can inspect. Public repository access does not automatically grant an open-source licence.",
+      "name": "Open-source contributions and public code",
+      "breadcrumb": "Open source",
+      "title": "Open Source Contributions | Savi Saluwadana",
+      "heading": "Open source.",
+      "label": "Open source / Public code",
+      "description": "Savi Saluwadana contributes to OpenRiti, OpenTelemetry, Platform Mesh and ThunderID. See the projects and the public code you can inspect.",
+      "intro": "I contribute to open-source projects in platform engineering, observability and identity, and I keep some of my own code public so others can inspect it.",
       "sections": [
         {
           "id": "contributions",
-          "title": "Merged open-source contributions",
+          "title": "Projects I contribute to",
           "blocks": [
             {
               "type": "table",
               "headers": [
                 "Project",
-                "What I changed",
-                "Merged pull requests"
+                "Role",
+                "What it is"
               ],
               "rows": [
                 [
+                  "[OpenRiti](https://openriti.dev/)",
+                  "[Contributor](https://github.com/openriti-platform/website/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana)",
+                  "An open-source developer platform for running apps and AI agents on Kubernetes. A CNCF Sandbox project, formerly OpenChoreo."
+                ],
+                [
+                  "[OpenTelemetry](https://opentelemetry.io/)",
+                  "[Contributor](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana)",
+                  "The open standard for collecting traces, metrics and logs."
+                ],
+                [
                   "[Platform Mesh](https://github.com/platform-mesh/platform-mesh)",
-                  "I fixed how the backup operator reports restore errors, checks shard readiness and sets the initial backup status.",
-                  "[#919](https://github.com/platform-mesh/platform-mesh/pull/919) · [#920](https://github.com/platform-mesh/platform-mesh/pull/920) · [#921](https://github.com/platform-mesh/platform-mesh/pull/921)"
+                  "[Contributor](https://github.com/platform-mesh/platform-mesh/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana)",
+                  "A multi-tenant developer platform with a Kubernetes-style control plane."
                 ],
                 [
                   "[ThunderID](https://github.com/thunder-id/thunderid)",
-                  "I fixed inline code wrapping in the documentation so long snippets stay within the page on narrow screens.",
-                  "[#7417](https://github.com/thunder-id/thunderid/pull/7417)"
+                  "[Contributor](https://github.com/thunder-id/thunderid/pulls?q=is%3Apr+is%3Amerged+author%3Asavisaluwadana)",
+                  "Open-source identity and access management for people, AI agents and machines."
                 ]
               ]
             }
@@ -603,7 +664,7 @@
           "blocks": [
             {
               "type": "p",
-              "text": "These seven repositories are publicly accessible. The project pages link to setup steps, design decisions, trade-offs and unfinished work. Only the research project currently has a confirmed open-source licence."
+              "text": "These seven repositories are publicly accessible. Public access does not automatically grant an open-source licence, and only the research project currently has a confirmed one. The project pages link to setup steps, design decisions, trade-offs and unfinished work."
             },
             {
               "type": "public-repositories"
@@ -648,18 +709,126 @@
             }
           ]
         }
+      ],
+      "reviewed": "2026-12-31"
+    },
+    {
+      "path": "/freelance/",
+      "name": "Freelance platform engineering and agentic AI",
+      "breadcrumb": "Freelance",
+      "title": "Freelance Platform & Agentic AI Engineer | Savi Saluwadana",
+      "heading": "Freelance platform engineering and agentic AI.",
+      "label": "Freelance",
+      "reviewed": "2026-12-31",
+      "service": [
+        "Agentic AI development",
+        "Platform engineering",
+        "Backend and product development"
+      ],
+      "description": "Savi Saluwadana is open to freelance work in platform engineering, AI agents, MCP tools, Kubernetes, Go and full-stack products. Based in Sri Lanka.",
+      "intro": "I’m open to freelance projects with teams that need an AI agent they can trust, a better way to ship software, or a product built end to end. I’m based in Sri Lanka and work remotely.",
+      "sections": [
+        {
+          "id": "services",
+          "title": "What I can help with",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Area",
+                "Typical project"
+              ],
+              "rows": [
+                [
+                  "Agentic AI",
+                  "AI agents that work inside your existing systems, MCP servers for your own tools, and approval steps so a person signs off the risky actions."
+                ],
+                [
+                  "Platform engineering",
+                  "Kubernetes setup, CI/CD pipelines, internal developer platforms and observability with OpenTelemetry."
+                ],
+                [
+                  "Backend and product",
+                  "Multi-tenant SaaS, APIs in Go or TypeScript, and full products with a Next.js front end."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "proof",
+          "title": "Work you can look at",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Area",
+                "Where to look"
+              ],
+              "rows": [
+                [
+                  "Agentic AI",
+                  "[Property Management OS](/products/property-os/), where agents go through the same permissions as people. [Saelior](/projects/saelior/) is in development and [Travrenzo](/projects/travrenzo/) is in pilot."
+                ],
+                [
+                  "Platform engineering",
+                  "Contributor to [OpenRiti, OpenTelemetry and Platform Mesh](/open-source/)."
+                ],
+                [
+                  "Backend and product",
+                  "[Blu.lk](/products/blu/) and [FreshPick](/products/freshpick/), both live."
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "I also write about [MCP permission boundaries](/insights/mcp-permission-boundaries/), [durable agentic workflows](/insights/durable-agentic-workflows/) and [platform engineering](/insights/platform-engineering-paved-road/)."
+            }
+          ]
+        },
+        {
+          "id": "start",
+          "title": "How to start",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Email savisaluwadana@gmail.com or use the [contact page](/contact.html). Tell me the problem, what you have today and when you need it."
+            }
+          ]
+        },
+        {
+          "id": "questions",
+          "title": "Quick answers",
+          "blocks": [
+            {
+              "type": "qa",
+              "question": "What kind of freelance work does Savi Saluwadana take?",
+              "answer": "Platform engineering, agentic AI and backend or full-stack product work."
+            },
+            {
+              "type": "qa",
+              "question": "Can Savi add an AI agent to software we already use?",
+              "answer": "Yes, if that software has an API or a database the agent can safely reach. The agent gets its own permissions, and a person approves the actions you choose."
+            },
+            {
+              "type": "qa",
+              "question": "Where is Savi based?",
+              "answer": "Sri Lanka, working remotely."
+            }
+          ]
+        }
       ]
     },
     {
       "path": "/projects/travrenzo/",
       "name": "Travrenzo",
       "breadcrumb": "Travrenzo",
-      "title": "Travrenzo | WhatsApp AI Agents for Business",
+      "title": "Travrenzo | Agentic Commerce for Retailers",
       "heading": "Travrenzo",
-      "label": "Project / Business AI",
-      "description": "Travrenzo is a customer platform for businesses: WhatsApp AI agents that answer enquiries, qualify leads and hand over to staff. In pre-release pilot.",
-      "intro": "Travrenzo is a customer-engagement platform for businesses, starting with WhatsApp. An AI agent answers product questions and collects lead or booking details, then hands the conversation to a person when it needs judgement.",
-      "reviewed": "2026-12-24",
+      "label": "Project / Agentic commerce",
+      "description": "Travrenzo is an agentic e-commerce platform for retailers: a branded store and an AI agent that checks real stock and hands over to staff. Pre-release.",
+      "intro": "Travrenzo is an agentic e-commerce platform, starting with clothing and fashion retailers. It gives a shop its own online store and an AI agent that checks real stock and prices, prepares the cart and hands the conversation to staff when it needs a person.",
+      "reviewed": "2026-12-31",
       "sections": [
         {
           "id": "problem",
@@ -667,7 +836,7 @@
           "blocks": [
             {
               "type": "p",
-              "text": "Small businesses take orders, questions and bookings over chat. The same questions repeat all day, good leads wait too long, and a generic bot guesses when it should ask a person."
+              "text": "Small retailers sell through chat. The same questions about size, stock and price repeat all day, good leads wait too long, and a generic bot guesses when it should check the stock or ask a person."
             }
           ]
         },
@@ -683,8 +852,8 @@
               ],
               "rows": [
                 [
-                  "WhatsApp agents",
-                  "Answer enquiries using the business’s own catalogue and policies."
+                  "Shopping agent",
+                  "Answers questions from the shop’s own catalogue, recommends products and prepares carts. Customers confirm orders themselves."
                 ],
                 [
                   "FastAPI gateway",
@@ -699,8 +868,8 @@
                   "Store business data and conversation state."
                 ],
                 [
-                  "Next.js dashboard",
-                  "Lets staff follow conversations and take over."
+                  "Next.js store and workspace",
+                  "The shop’s storefront, plus one place for staff to manage products, orders and conversations."
                 ]
               ]
             }
@@ -726,7 +895,7 @@
           "blocks": [
             {
               "type": "p",
-              "text": "Travrenzo is in pre-release, with WhatsApp pilots scoped individually. Instagram and website chat are planned, not available. The source code is private."
+              "text": "The platform is in pre-release and offered as a pilot. Website chat is in the development build, WhatsApp is a test channel and Instagram is planned. The source code is private."
             },
             {
               "type": "p",
@@ -841,10 +1010,10 @@
       "breadcrumb": "Saelior",
       "title": "Saelior | Agentic Business Platform",
       "heading": "Saelior",
-      "label": "Project / Enterprise AI & automation",
-      "description": "Explore Saelior, an agentic business platform in development, with department workflows, tool access and human oversight.",
-      "intro": "Saelior is an agentic business operating platform in development. It explores how departments can coordinate AI-assisted tasks, workflows and human decisions within a shared business context.",
-      "reviewed": "2026-11-24",
+      "label": "Project / Agentic AI platform",
+      "description": "Saelior is Savi Saluwadana’s agentic business platform, in development. AI agents run approved workflows and people approve the decisions that matter.",
+      "intro": "Saelior is my agentic business platform, in development. The idea: you say what you want done, Saelior finds the approved workflow for it and attaches an AI agent, and people approve the decisions that matter.",
+      "reviewed": "2026-12-31",
       "sections": [
         {
           "id": "problem",
@@ -853,6 +1022,51 @@
             {
               "type": "p",
               "text": "Business work often crosses departmental boundaries. Information, approvals and operational tools are fragmented across systems. Saelior explores how agents and structured workflows can coordinate work without removing human accountability."
+            }
+          ]
+        },
+        {
+          "id": "how-it-works",
+          "title": "How it is meant to work",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Step",
+                "What happens"
+              ],
+              "rows": [
+                [
+                  "Ask",
+                  "Someone describes the result they need, such as fewer invoice corrections."
+                ],
+                [
+                  "Match",
+                  "Saelior looks for a workflow the business has already approved."
+                ],
+                [
+                  "Run",
+                  "It sets up the workflow and attaches an agent with the right context and permitted tools."
+                ],
+                [
+                  "Approve",
+                  "A person reviews the decisions that matter, and each result can be traced back to its decision."
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "This describes the design. The demos on the website use fictional data and do not run live agents."
+            }
+          ]
+        },
+        {
+          "id": "studio",
+          "title": "What you can try today",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The [Saelior website](https://saelior.com/) has a Studio for designing agent workflows on a node canvas and exporting them as PDF, SVG, JSON or Markdown."
             }
           ]
         },
@@ -916,7 +1130,7 @@
           "blocks": [
             {
               "type": "p",
-              "text": "The platform is in development. The public website presents the product vision and illustrative workflows; these do not establish production availability, customer adoption or commercial outcomes."
+              "text": "The platform is in development. The public website presents the product direction and illustrative workflows; it does not show live customers or production use."
             },
             {
               "type": "p",

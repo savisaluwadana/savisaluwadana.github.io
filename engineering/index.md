@@ -4,7 +4,7 @@ A reference to the boundaries behind my product work: where authority lives, how
 
 By: Savi Saluwadana
 Canonical page: https://savisaluwadana.github.io/engineering/
-Reviewed: 2026-11-12
+Reviewed: 2026-12-31
 
 ## AI agents and MCP access boundaries
 
@@ -33,15 +33,15 @@ A SaaS interface and a tenant-isolated backend are separate architectural concer
 
 The reference point is the server-side rule: who can read or change a record, which organization owns it, and which transaction maintains its integrity. A dashboard or plan selector does not establish those guarantees by itself.
 
-## Bookings, recurring orders and payment workflows
+## Bookings, requests and payment workflows
 
 | Project | Documented transaction boundary |
 | --- | --- |
 | [Avara Real Estate](https://savisaluwadana.github.io/products/avara/) | Property and booking workflows connect to PayHere payment callbacks and S3 media. Payment and storage integrations need deployment-specific configuration. |
-| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | Next.js and PostgreSQL support food commerce and scheduled recurring delivery. Checkout and subscription baskets currently use cash on delivery; automatic recurring card charging is not implemented. |
+| [FreshPick](https://savisaluwadana.github.io/products/freshpick/) | A customer’s order or booking request is saved, then opened as a WhatsApp message to the business. It counts as confirmed only when the owner marks it confirmed. FreshPick takes no payment. |
 | [EventOS](https://savisaluwadana.github.io/products/eventos/) | Matching and event procurement use a Next.js/PostgreSQL application. Payment evidence is submitted and reconciled manually in the current MVP. |
 
-A booking, a recurring order and a payment represent different state changes. Keeping those boundaries explicit makes the architecture easier to inspect and prevents a delivery schedule from being mistaken for automated billing.
+A booking, a request and a payment represent different state changes. Keeping those boundaries explicit makes the architecture easier to inspect and prevents a saved request from being mistaken for a confirmed order.
 
 ## Read the source and current scope
 

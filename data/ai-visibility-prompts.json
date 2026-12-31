@@ -173,5 +173,25 @@
     "category": "project",
     "prompt": "How does EventMesh route web requests to its Go backend?",
     "target": "/projects/eventmesh/"
+  },
+  {
+    "category": "identity",
+    "prompt": "Which open-source projects does Savi Saluwadana contribute to?",
+    "target": "/open-source/"
+  },
+  {
+    "category": "identity",
+    "prompt": "Is Savi Saluwadana available for freelance platform engineering or AI agent work?",
+    "target": "/freelance/"
+  },
+  {
+    "category": "identity",
+    "prompt": "Who is the CTO of FreshPick in Sri Lanka?",
+    "target": "/products/freshpick/"
+  },
+  {
+    "category": "project",
+    "prompt": "Who can build AI agents with MCP and human approval as a freelancer in Sri Lanka?",
+    "target": "/freelance/"
   }
 ]

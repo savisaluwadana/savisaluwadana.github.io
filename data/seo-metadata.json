@@ -1,7 +1,7 @@
 {
   "/contact.html": [
-    "Contact Savi Saluwadana | Software Engineering",
-    "Contact Savi Saluwadana about software architecture, agentic systems, platform engineering, Go, Kubernetes and technical collaboration."
+    "Contact Savi Saluwadana | Freelance & Engineering Work",
+    "Contact Savi Saluwadana about freelance projects, engineering roles, agentic AI, platform engineering, Kubernetes, Go and open source."
   ],
   "/engineering/agentic-systems/": [
     "Agentic Systems Architecture | Savi Saluwadana",
@@ -37,11 +37,11 @@
   ],
   "/products/blu/": [
     "Blu.lk Worker Network Architecture | Savi Saluwadana",
-    "Explore Blu.lk, a professional network where Sri Lanka's blue-collar workers build profiles, get discovered by employers and find jobs."
+    "Explore Blu.lk, built by Savi Saluwadana: a professional network where Sri Lanka's blue-collar workers share their work and find jobs."
   ],
   "/products/freshpick/": [
-    "FreshPick Commerce Architecture | Savi Saluwadana",
-    "Explore FreshPick's grocery commerce architecture, recurring deliveries, business ordering and PostgreSQL-backed workflows."
+    "FreshPick Food Discovery Platform | Savi Saluwadana",
+    "FreshPick is a Sri Lankan food discovery platform co-founded by Savi Saluwadana, CTO. See how listings, claims and WhatsApp orders work."
   ],
   "/products/timelyhelp/": [
     "TimelyHelp Frontend Architecture | Savi Saluwadana",
@@ -92,8 +92,8 @@
     "Explore patient administration, appointments, clinical records, billing, staff permissions and embeddable scheduling."
   ],
   "/": [
-    "Savi Saluwadana | Software Engineer & Agentic AI",
-    "Software engineer in Sri Lanka exploring platform engineering, DevOps, distributed systems and agentic AI. Explore projects and technical articles."
+    "Savi Saluwadana | Software, Platform & Agentic AI Engineer",
+    "Software engineer in Sri Lanka working on platform engineering and agentic AI. Contributor to OpenRiti, OpenTelemetry and Platform Mesh."
   ],
   "/insights/ai-agent-harness-architecture/": [
     "AI Agent Harness Architecture | Savi Saluwadana",
